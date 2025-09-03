@@ -1,0 +1,27 @@
+{# templates/alacritty.toml.j2 #}
+# rsdx-rngr color system
+# variant: {{ variant_name }}
+
+[colors.primary]
+background = "{{ palette.primary_background }}"
+foreground = "{{ palette.primary_foreground }}"
+
+[colors.normal]
+black   = "{{ palette.normal_black }}"
+red     = "{{ palette.normal_red }}"
+green   = "{{ palette.normal_green }}"
+yellow  = "{{ palette.normal_yellow }}"
+blue    = "{{ palette.normal_blue }}"
+magenta = "{{ palette.normal_magenta }}"
+cyan    = "{{ palette.normal_cyan }}"
+white   = "{{ palette.normal_white }}"
+
+[colors.bright]
+black   = "{{ palette.bright_black }}"
+red     = "{{ palette.bright_red }}"
+green   = "{{ palette.bright_green }}"
+yellow  = "{{ palette.bright_yellow }}"
+blue    = "{{ palette.bright_blue }}"
+magenta = "{{ palette.bright_magenta }}"
+cyan    = "{{ palette.bright_cyan }}"
+white   = "{{ palette.bright_white }}"

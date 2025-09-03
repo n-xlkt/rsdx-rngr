@@ -1,0 +1,11 @@
+# pyproject.toml
+# configures project and tells build tools where to find source code
+
+[project]
+name = "rsdx_rngr"
+version = "0.1.0"
+description = "Definition and generation tools for rsdx-rngr color system."
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

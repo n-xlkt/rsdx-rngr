@@ -1,0 +1,27 @@
+
+# rsdx-rngr color system
+# variant: kxxn
+
+[colors.primary]
+background = "#bcd2b7"
+foreground = "#273823"
+
+[colors.normal]
+black   = "#262a25"
+red     = "#ab7d8d"
+green   = "#799673"
+yellow  = "#998b62"
+blue    = "#6892ac"
+magenta = "#8788b0"
+cyan    = "#609893"
+white   = "#c6cdc5"
+
+[colors.bright]
+black   = "#888e87"
+red     = "#5d3d48"
+green   = "#3a4e35"
+yellow  = "#514729"
+blue    = "#2d4c5e"
+magenta = "#444461"
+cyan    = "#26504c"
+white   = "#f6fcf5"
