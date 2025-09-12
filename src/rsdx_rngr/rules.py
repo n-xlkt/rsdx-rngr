@@ -74,16 +74,16 @@ VARIANTS_CONFIG = {
         "bg_idx": 8,
         "fg_family": "green",
         "fg_idx": 3,
-        "normal_idx": 6,
-        "bright_idx": 4,
+        "normal_idx": 4,
+        "bright_idx": 6,
     },
     "kxxn": {
         "bg_family": "green",
         "bg_idx": 3,
         "fg_family": "green",
         "fg_idx": 8,
-        "normal_idx": 7,
-        "bright_idx": 5,
+        "normal_idx": 5,
+        "bright_idx": 7,
     },
 }
 
