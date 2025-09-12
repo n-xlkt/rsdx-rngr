@@ -47,10 +47,23 @@ def generate_variant_palette(config, macro_palette):
     normal_idx = config["normal_idx"]
     bright_idx = config["bright_idx"]
 
-    p["normal_black"] = macro_palette["gray"][9]["hex"]
-    p["normal_white"] = macro_palette["gray"][3]["hex"]
-    p["bright_black"] = macro_palette["gray"][5]["hex"]
-    p["bright_white"] = macro_palette["gray"][0]["hex"]
+    # --- symmetrical black & white ANSI color gen ---
+    is_dark_theme = config["bg_idx"] > 5
+
+    if is_dark_theme:
+        # for dark themes, white uses main accent indices
+        p["normal_white"] = macro_palette["gray"][normal_idx]["hex"]
+        p["bright_white"] = macro_palette["gray"][bright_idx]["hex"]
+        # black uses the symmetrical opposites of the opposites
+        p["normal_black"] = macro_palette["gray"][11 - bright_idx]["hex"]
+        p["bright_black"] = macro_palette["gray"][11 - normal_idx]["hex"]
+    else:
+        # for light themes, black uses main accent indices
+        p["normal_black"] = macro_palette["gray"][bright_idx]["hex"]
+        p["bright_black"] = macro_palette["gray"][normal_idx]["hex"]
+        # white uses the symmetrical opposites of the opposites
+        p["normal_white"] = macro_palette["gray"][11 - normal_idx]["hex"]
+        p["bright_white"] = macro_palette["gray"][11 - bright_idx]["hex"]
 
     for name in ["red", "green", "yellow", "blue", "magenta", "cyan"]:
         p[f"normal_{name}"] = macro_palette[name][normal_idx]["hex"]

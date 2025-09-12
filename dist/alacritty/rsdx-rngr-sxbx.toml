@@ -7,6 +7,16 @@ background = "#f6fcf5"
 foreground = "#0b0f0a"
 
 [colors.normal]
+black   = "#444943"
+red     = "#392029"
+green   = "#1e2e1b"
+yellow  = "#302810"
+blue    = "#142c3a"
+magenta = "#26263c"
+cyan    = "#0c2f2c"
+white   = "#d3d9d2"
+
+[colors.bright]
 black   = "#262a25"
 red     = "#5d3d48"
 green   = "#3a4e35"
@@ -14,14 +24,4 @@ yellow  = "#514729"
 blue    = "#2d4c5e"
 magenta = "#444461"
 cyan    = "#26504c"
-white   = "#c6cdc5"
-
-[colors.bright]
-black   = "#888e87"
-red     = "#392029"
-green   = "#1e2e1b"
-yellow  = "#302810"
-blue    = "#142c3a"
-magenta = "#26263c"
-cyan    = "#0c2f2c"
-white   = "#f6fcf5"
+white   = "#adb3ac"
