@@ -7,21 +7,21 @@ background = "#273823"
 foreground = "#bcd2b7"
 
 [colors.normal]
-black   = "#262a25"
-red     = "#cba5b2"
-green   = "#a1b99c"
-yellow  = "#bcb18f"
-blue    = "#95b6cc"
-magenta = "#adaecf"
-cyan    = "#8fbbb7"
-white   = "#c6cdc5"
-
-[colors.bright]
-black   = "#888e87"
+black   = "#444943"
 red     = "#855a6a"
 green   = "#577251"
 yellow  = "#756840"
 blue    = "#466f87"
 magenta = "#64648b"
 cyan    = "#3c746f"
-white   = "#f6fcf5"
+white   = "#656b64"
+
+[colors.bright]
+black   = "#888e87"
+red     = "#cba5b2"
+green   = "#a1b99c"
+yellow  = "#bcb18f"
+blue    = "#95b6cc"
+magenta = "#adaecf"
+cyan    = "#8fbbb7"
+white   = "#adb3ac"

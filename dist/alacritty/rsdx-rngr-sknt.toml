@@ -8,20 +8,20 @@ foreground = "#f6fcf5"
 
 [colors.normal]
 black   = "#262a25"
-red     = "#eecdd8"
-green   = "#cadec6"
-yellow  = "#e1d7ba"
-blue    = "#bfdcef"
-magenta = "#d4d5f2"
-cyan    = "#bbe1dc"
-white   = "#c6cdc5"
-
-[colors.bright]
-black   = "#888e87"
 red     = "#cba5b2"
 green   = "#a1b99c"
 yellow  = "#bcb18f"
 blue    = "#95b6cc"
 magenta = "#adaecf"
 cyan    = "#8fbbb7"
-white   = "#f6fcf5"
+white   = "#adb3ac"
+
+[colors.bright]
+black   = "#444943"
+red     = "#eecdd8"
+green   = "#cadec6"
+yellow  = "#e1d7ba"
+blue    = "#bfdcef"
+magenta = "#d4d5f2"
+cyan    = "#bbe1dc"
+white   = "#d3d9d2"
