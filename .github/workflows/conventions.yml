@@ -1,0 +1,121 @@
+name: conventions
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+concurrency:
+  group: "${{ github.workflow }}-${{ github.ref }}"
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  branch-name:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: the branch must be <type>/<slug>
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: .github/scripts/check-branch.sh "$BRANCH"
+
+  pr-title:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: the title must follow Conventional Commits
+        # The squash merge uses the title as the commit message, so the title
+        # obeys the same rules. Untrusted input goes through the environment.
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: .github/scripts/check-subject.sh "$TITLE"
+
+  pr-body:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: every required section must be filled in
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          fail=0
+          for heading in "What changed" "Why" "Evidence" "Contract impact"; do
+            section=$(printf '%s' "$BODY" \
+              | awk -v h="## $heading" '
+                  $0 == h { grab = 1; next }
+                  /^## / { grab = 0 }
+                  grab { print }
+                ' \
+              | sed -e 's/<!--.*-->//' -e '/<!--/,/-->/d' -e 's/```//g' \
+              | tr -d '[:space:]')
+            if [[ -z "$section" ]]; then
+              echo "::error::the '$heading' section is empty."
+              fail=1
+            fi
+          done
+          if printf '%s' "$BODY" | grep -qE '^\s*-\s\[ \]'; then
+            echo "::error::an unchecked box remains in the checklist."
+            fail=1
+          fi
+          exit $fail
+
+  commits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: cocogitto/cocogitto-action@v3
+        with:
+          check-latest-tag-only: false
+
+  whitespace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: editorconfig-checker/action-editorconfig-checker@main
+      - run: editorconfig-checker
+      - uses: DavidAnson/markdownlint-cli2-action@v20
+        with:
+          globs: "**/*.md"
+      - name: language rules
+        run: python3 .github/scripts/check-language.py
+
+  documents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: every relative link must resolve
+        run: |
+          fail=0
+          while IFS=: read -r file target; do
+            [[ -e "$(dirname "$file")/$target" ]] && continue
+            echo "::error file=$file::broken link to '$target'"
+            fail=1
+          done < <(
+            grep -rHoE '\]\([^)#]+\.(md|toml|py|lua|yml|txt|sh)\)' --include='*.md' . \
+              | grep -v '](http' \
+              | sed -E 's/\]\((.*)\)$/\1/'
+          )
+          exit $fail
+      - name: the README index must list every document
+        run: |
+          # -type f skips AGENTS.md and CLAUDE.md, which are symlinks to
+          # CONTRIBUTING.md rather than documents of their own.
+          present=$(find . -maxdepth 1 -type f -name '*.md' ! -name 'README.md' \
+            -exec basename {} \; | sort)
+          fail=0
+          for doc in $present; do
+            if ! grep -qF "$doc" README.md; then
+              echo "::error file=README.md::$doc is not in the document index."
+              fail=1
+            fi
+          done
+          exit $fail

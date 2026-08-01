@@ -1,22 +1,21 @@
-# src/rsdx_rngr/formats/alacritty.py
-# logic for formatting a palette into the Alacritty TOML format
+"""Render a variant palette as an Alacritty TOML color block."""
 
-from jinja2 import Environment, FileSystemLoader
+from jinja2 import Environment, PackageLoader
+
+NAME = "alacritty"
+EXTENSION = ".toml"
+
+# S701 wants autoescape on. That rule targets HTML. This template emits TOML,
+# where HTML escaping corrupts the output: a `&` in a comment becomes `&amp;`.
+# The only values the template receives are hex colors the factory generates.
+_ENVIRONMENT = Environment(
+    loader=PackageLoader("rsdx_rngr", "templates"),
+    autoescape=False,  # noqa: S701
+    keep_trailing_newline=True,
+)
 
 
-def format(variant_name, palette):
-    """
-    renders the Alacritty template with the provided palette data
-
-    args:
-        variant_name (str): The name of the theme variant (e.g., "rpls")
-        palette (dict): The generated color palette for the variant
-
-    returns:
-        str: The formatted string content for the .toml file
-    """
-    # run from root so Jinja2 can find 'templates/' dir
-    env = Environment(loader=FileSystemLoader("templates/"))
-    template = env.get_template("alacritty.toml.j2")
-
+def render(variant_name: str, palette: dict[str, str]) -> str:
+    """Return the Alacritty file content for one variant."""
+    template = _ENVIRONMENT.get_template("alacritty.toml.j2")
     return template.render(variant_name=variant_name, palette=palette)

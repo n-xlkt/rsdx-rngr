@@ -1,7 +1,30 @@
-# src/rsdx_rngr/rules.py
-# programmatic rules for the rsdx-rngr color system
+"""Calculated rules for the rsdx-rngr color system.
 
-# --- 1. Calculate Hues (Sequential Chaining) ---
+Every value here is a design decision. The ramps and the hue chain are computed
+rather than tabulated, so a change to one constant propagates by construction.
+"""
+
+from itertools import accumulate
+from typing import Literal, TypedDict
+
+Polarity = Literal["dark", "light"]
+Contrast = Literal["high", "mid", "low"]
+
+
+class VariantConfig(TypedDict):
+    """The resolved indices for one variant."""
+
+    contrast: Contrast
+    polarity: Polarity
+    bg_family: str
+    bg_idx: int
+    fg_family: str
+    fg_idx: int
+    normal_idx: int
+    bright_idx: int
+
+
+# The chain is sequential: each hue is an interval below the previous one.
 HUES = {}
 HUES["green"] = 140
 HUES["yellow"] = HUES["green"] - 48
@@ -12,79 +35,81 @@ HUES["magenta"] = HUES["pink"] - 48
 HUES["blue"] = HUES["magenta"] - 48
 HUES["cyan"] = HUES["blue"] - 48
 
-# --- 2. Calculate Hued Lightness Ramp ---
-LIGHTNESS_RAMP_HUES = []
-lightness_deltas = [-4, -4, -4, -8, -12, -12, -12, -8, -4, -4, -4]
-current_lightness = 96
-LIGHTNESS_RAMP_HUES.append(current_lightness / 100.0)
-for delta in lightness_deltas:
-    current_lightness += delta
-    LIGHTNESS_RAMP_HUES.append(current_lightness / 100.0)
+_LIGHTNESS_DELTAS = [-4, -4, -4, -8, -12, -12, -12, -8, -4, -4, -4]
+LIGHTNESS_RAMP_HUES = [
+    value / 100.0 for value in accumulate(_LIGHTNESS_DELTAS, initial=96)
+]
 
-# --- 3. Calculate Hued Chroma Ramp ---
-CHROMA_RAMP_HUES = []
-chroma_half_ramp_integers = [12, 36, 40, 44, 48, 60]
-full_ramp_integers = chroma_half_ramp_integers + list(
-    reversed(chroma_half_ramp_integers)
-)
-for value in full_ramp_integers:
-    CHROMA_RAMP_HUES.append(value / 1000.0)
+# The chroma ramp is a palindrome: it rises to the mid tones and falls back.
+_CHROMA_HALF_RAMP = [12, 36, 40, 44, 48, 60]
+CHROMA_RAMP_HUES = [
+    value / 1000.0 for value in _CHROMA_HALF_RAMP + _CHROMA_HALF_RAMP[::-1]
+]
 
-# --- 4. Calculate Gray Lightness Ramp ---
+# Gray needs a wider span than the hues, because it carries the primary pair.
 LIGHTNESS_RAMP_GRAY = list(LIGHTNESS_RAMP_HUES)
 LIGHTNESS_RAMP_GRAY[0] = 0.9856
 LIGHTNESS_RAMP_GRAY[11] = 0.160
 
-# --- 5. Variant & Constant Definitions ---
+SHADES_PER_FAMILY = 12
+LAST_SHADE = SHADES_PER_FAMILY - 1
+
+# Each tier is an inset from both ends of the ramp. The dark member takes its
+# background from the far end, and the light member mirrors it. Inversion is
+# therefore structural: a light variant cannot disagree with its dark partner.
+TIER_INSET = {"high": 0, "mid": 2, "low": 3}
+
+# How far the normal accent sits from the background, measured toward the
+# foreground. A high-contrast variant carries its accents further out.
+#
+# The low tier must not use 2. The mirrored ANSI tier lands on LAST - bright,
+# so a depth that makes normal + bright equal LAST collapses black onto white.
+# tests/core/test_variant_palette.py holds that check.
+TIER_NORMAL_DEPTH = {"high": 7, "mid": 4, "low": 3}
+
+# The bright accent always sits one step beyond the normal accent, away from the
+# background. The sign of the step comes from the polarity, so bright always
+# holds more contrast than normal. A transposition cannot be expressed.
+ACCENT_GAP = 1
+
+TIER_FAMILY = {"high": "gray", "mid": "gray", "low": "green"}
+
+VARIANT_CODENAMES: dict[tuple[Contrast, Polarity], str] = {
+    ("high", "dark"): "sknt",
+    ("high", "light"): "sxbx",
+    ("mid", "dark"): "rpls",
+    ("mid", "light"): "zrdn",
+    ("low", "dark"): "xybr",
+    ("low", "light"): "kxxn",
+}
+
+
+def _derive_variant(contrast: Contrast, polarity: Polarity) -> VariantConfig:
+    """Return one variant configuration from its contrast tier and polarity."""
+    inset = TIER_INSET[contrast]
+    family = TIER_FAMILY[contrast]
+    is_dark = polarity == "dark"
+
+    # Toward the foreground is toward the opposite end of the ramp.
+    step = -1 if is_dark else 1
+    bg_idx = LAST_SHADE - inset if is_dark else inset
+    normal_depth = TIER_NORMAL_DEPTH[contrast]
+
+    return {
+        "contrast": contrast,
+        "polarity": polarity,
+        "bg_family": family,
+        "bg_idx": bg_idx,
+        "fg_family": family,
+        "fg_idx": LAST_SHADE - bg_idx,
+        "normal_idx": bg_idx + normal_depth * step,
+        "bright_idx": bg_idx + (normal_depth + ACCENT_GAP) * step,
+    }
+
+
 VARIANTS_CONFIG = {
-    "sknt": {
-        "bg_family": "gray",
-        "bg_idx": 11,
-        "fg_family": "gray",
-        "fg_idx": 0,
-        "normal_idx": 4,
-        "bright_idx": 2,
-    },
-    "sxbx": {
-        "bg_family": "gray",
-        "bg_idx": 0,
-        "fg_family": "gray",
-        "fg_idx": 11,
-        "normal_idx": 9,
-        "bright_idx": 7,
-    },
-    "rpls": {
-        "bg_family": "gray",
-        "bg_idx": 9,
-        "fg_family": "gray",
-        "fg_idx": 2,
-        "normal_idx": 5,
-        "bright_idx": 3,
-    },
-    "zrdn": {
-        "bg_family": "gray",
-        "bg_idx": 2,
-        "fg_family": "gray",
-        "fg_idx": 9,
-        "normal_idx": 6,
-        "bright_idx": 8,
-    },
-    "xybr": {
-        "bg_family": "green",
-        "bg_idx": 8,
-        "fg_family": "green",
-        "fg_idx": 3,
-        "normal_idx": 4,
-        "bright_idx": 6,
-    },
-    "kxxn": {
-        "bg_family": "green",
-        "bg_idx": 3,
-        "fg_family": "green",
-        "fg_idx": 8,
-        "normal_idx": 5,
-        "bright_idx": 7,
-    },
+    codename: _derive_variant(contrast, polarity)
+    for (contrast, polarity), codename in VARIANT_CODENAMES.items()
 }
 
 COLOR_FAMILIES = [

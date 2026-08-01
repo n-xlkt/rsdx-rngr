@@ -1,0 +1,32 @@
+tag_prefix = "v"
+branch_whitelist = ["main"]
+ignore_merge_commits = true
+
+pre_bump_hooks = [
+  "uv run ruff check .",
+  "uv run ty check",
+  "uv run lint-imports",
+  "uv run pytest",
+  "uv run rsdx-rngr --format alacritty",
+  "git diff --exit-code dist/",
+]
+
+post_bump_hooks = ["git push", "git push origin v{{version}}"]
+
+[changelog]
+path = "CHANGELOG.md"
+template = "remote"
+remote = "github.com"
+repository = "rsdx-rngr"
+owner = "n-xlkt"
+authors = [{ signature = "n-xlkt", username = "n-xlkt" }]
+
+# Types that reach the changelog. A test or toolchain change does not.
+[commit_types]
+perf = { changelog_title = "Performance" }
+refactor = { changelog_title = "Refactoring" }
+docs = { changelog_title = "Documentation" }
+test = { changelog_title = "Tests", omit_from_changelog = true }
+build = { changelog_title = "Build", omit_from_changelog = true }
+ci = { changelog_title = "Continuous integration", omit_from_changelog = true }
+chore = { changelog_title = "Miscellaneous", omit_from_changelog = true }

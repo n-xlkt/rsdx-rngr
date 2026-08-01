@@ -1,8 +1,0 @@
-pyproject.toml
-src/rsdx_rngr/__init__.py
-src/rsdx_rngr.egg-info/PKG-INFO
-src/rsdx_rngr.egg-info/SOURCES.txt
-src/rsdx_rngr.egg-info/dependency_links.txt
-src/rsdx_rngr.egg-info/top_level.txt
-src/rsdx_rngr/core/__init__.py
-src/rsdx_rngr/formats/__init__.py
