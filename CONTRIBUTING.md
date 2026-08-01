@@ -104,9 +104,20 @@ generated file changes.
 hand.
 
 ```bash
-cog changelog --at <tag>   # preview
-cog bump --auto            # tag, bump, write
+cog changelog --at <tag>            # preview
+LEFTHOOK=0 cog bump --auto          # tag, bump, write, push
 ```
+
+Two rules apply to the release command:
+
+- `LEFTHOOK=0` is required. The `changelog-is-generated` hook rejects a staged
+  `CHANGELOG.md`, which is the file cog must write. `cog.toml` runs the format,
+  lint, type, boundary, test, and output checks in `pre_bump_hooks`, so the gate
+  still runs.
+- `CHANGELOG.md` must keep its `- - -` separator. cog inserts each release after
+  that line and stops with an error when the line is absent.
+
+Run the bump before branch protection blocks a direct push to `main`.
 
 ## Checks
 
