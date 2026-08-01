@@ -1,11 +1,137 @@
-# pyproject.toml
-# configures project and tells build tools where to find source code
-
 [project]
-name = "rsdx_rngr"
+name = "rsdx-rngr"
 version = "0.1.0"
-description = "Definition and generation tools for rsdx-rngr color system."
+description = "Definition and generation tools for the rsdx-rngr color system."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+dependencies = ["coloraide>=4", "Jinja2>=3.1"]
+
+[project.scripts]
+rsdx-rngr = "rsdx_rngr.cli:main"
 
 [build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "rsdx_rngr"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16",
+    "ty>=0.0.65,<0.1",
+    "import-linter>=2.13",
+    "deptry>=0.25",
+    "pip-audit>=2.7",
+    "pytest>=8",
+    "pytest-cov>=6",
+]
+
+# ---------------------------------------------------------------------------
+# ruff
+# ---------------------------------------------------------------------------
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    # The formatter owns these. Enabling them fights it.
+    "COM812",
+    "ISC001",
+    # D203 contradicts D211, and D213 contradicts D212.
+    "D203",
+    "D213",
+    # A copyright header on each file contradicts the minimal-comment policy.
+    "CPY001",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"src/rsdx_rngr/cli.py" = [
+    "T201",  # a command-line driver reports on stdout
+]
+".github/scripts/*.py" = [
+    "T201",  # a command-line checker reports on stdout
+    "D103",  # a helper in a single-purpose script
+]
+"tests/**" = [
+    "S101",     # assert is the point of a test
+    "PLR2004",  # a literal in an assertion is clearer than a name
+    "D103",     # a test name is its own documentation
+    "INP001",   # the test tree is not a package
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.format]
+docstring-code-format = true
+
+# ---------------------------------------------------------------------------
+# ty
+# ---------------------------------------------------------------------------
+# Configuration stays minimal on purpose. ty is 0.0.x, so its schema can still
+# move. The Formatter Protocol carries a runtime check in tests/core, which
+# covers any conformance gap.
+
+[tool.ty.environment]
+python-version = "3.13"
+root = ["src"]
+
+# ---------------------------------------------------------------------------
+# import-linter
+# ---------------------------------------------------------------------------
+# An independence contract across the outbound adapters needs two or more of
+# them. Add it with the second adapter.
+
+[tool.importlinter]
+root_package = "rsdx_rngr"
+# Required because the purity contract names external packages.
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "The driver sits over the adapters, and the adapters sit over the domain"
+type = "layers"
+layers = ["rsdx_rngr.cli", "rsdx_rngr.formats", "rsdx_rngr.core"]
+
+[[tool.importlinter.contracts]]
+name = "The domain imports nothing that performs I/O"
+type = "forbidden"
+source_modules = ["rsdx_rngr.core", "rsdx_rngr.rules"]
+forbidden_modules = [
+    "argparse",
+    "io",
+    "jinja2",
+    "os",
+    "pathlib",
+    "importlib",
+    "rsdx_rngr.cli",
+    "rsdx_rngr.formats",
+]
+
+# ---------------------------------------------------------------------------
+# pytest
+# ---------------------------------------------------------------------------
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config --cov --cov-report=term-missing"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+# The domain only. The adapters are covered by golden files.
+source = ["rsdx_rngr.core", "rsdx_rngr.rules"]
+
+[tool.coverage.report]
+fail_under = 100
+show_missing = true
+
+# ---------------------------------------------------------------------------
+# deptry
+# ---------------------------------------------------------------------------
+
+[tool.deptry]
+known_first_party = ["rsdx_rngr"]
