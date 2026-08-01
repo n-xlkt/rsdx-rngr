@@ -1,0 +1,23 @@
+{
+  // Prose wraps at 80. A table or a code block wraps where its content ends,
+  // so neither is measured.
+  "config": {
+    "MD013": {
+      "line_length": 88,
+      "tables": false,
+      "code_blocks": false,
+      "headings": false
+    }
+  },
+  "globs": ["**/*.md"],
+  // AGENTS.md and CLAUDE.md are symlinks to CONTRIBUTING.md. Linting the same
+  // file three times reports every error three times.
+  "ignores": [
+    "node_modules/**",
+    ".venv/**",
+    "CHANGELOG.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".github/pull_request_template.md"
+  ]
+}
