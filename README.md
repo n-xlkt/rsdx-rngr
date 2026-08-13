@@ -32,6 +32,7 @@ The command works from any directory.
 | Format | Status |
 | --- | --- |
 | Alacritty | available |
+| Slack | available |
 | Neovim | see [rsdx-rngr.nvim](https://github.com/n-xlkt/rsdx-rngr.nvim) |
 | Ghostty, kitty, wezterm, Xresources | planned |
 | JSON palette export | planned |
