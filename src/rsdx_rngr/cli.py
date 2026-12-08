@@ -7,6 +7,7 @@ from pathlib import Path
 from rsdx_rngr.core import generation
 from rsdx_rngr.formats import (
     alacritty,
+    chips,
     ghostty,
     json_export,
     macchina,
@@ -22,6 +23,7 @@ FORMATTERS: dict[str, Formatter] = {
     module.NAME: module
     for module in (
         alacritty,
+        chips,
         ghostty,
         json_export,
         macchina,
