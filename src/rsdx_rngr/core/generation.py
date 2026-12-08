@@ -175,15 +175,17 @@ def generate_roles(
 def generate_accents(
     config: rules.VariantConfig, macro_palette: MacroPalette
 ) -> dict[str, dict[str, str]]:
-    """Return three accent tiers, each with one hex color per family.
+    """Return four accent tiers, each with one hex color per family.
 
-    `normal` and `bright` sit at the accent indices. `deep` sits at the gutter
-    shade, so a tinted background reads at the same depth in every family.
+    `normal` and `bright` sit at the accent indices. `soft` sits 1 step past
+    `normal`, toward the background, for a quieter accent. `deep` sits at the
+    gutter shade, so a tinted background reads at the same depth in every family.
     """
     step = -1 if config["polarity"] == "dark" else 1
     indices = {
         "normal": config["normal_idx"],
         "bright": config["bright_idx"],
+        "soft": _clamp(config["normal_idx"] - step),
         "deep": _clamp(config["bg_idx"] + 2 * step),
     }
     return {
