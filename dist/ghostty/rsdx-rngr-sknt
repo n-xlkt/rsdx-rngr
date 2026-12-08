@@ -2,7 +2,8 @@
 # variant: sknt
 # generated file. do not edit by hand.
 #
-# Put this file in ~/.config/ghostty/themes/, then set `theme` to its name.
+# `rsdx-rngr --install` copies this file to ~/.config/ghostty/themes/. Then
+# set `theme = rsdx-rngr-sknt` in the Ghostty config.
 # The cursor and the selection follow the Neovim port: the cursor is the
 # foreground on the background, and the selection is deep green.
 

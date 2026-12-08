@@ -27,6 +27,25 @@ uv run rsdx-rngr --format alacritty --output /tmp/themes
 
 The command works from any directory.
 
+Install the terminal and viewer themes:
+
+```bash
+uv run rsdx-rngr --install
+```
+
+The install copies the six variants of Alacritty, Ghostty, Macchina, and Zathura
+into the `themes/` directory of each tool, under `$XDG_CONFIG_HOME` or
+`~/.config`. Then point each tool at one variant:
+
+| Tool | Configuration |
+| --- | --- |
+| Ghostty | `theme = rsdx-rngr-rpls` |
+| Alacritty | `import = ["~/.config/alacritty/themes/rsdx-rngr-rpls.toml"]` under `[general]` |
+| Zathura | `include themes/rsdx-rngr-rpls` |
+| Macchina | `theme = "rsdx-rngr-rpls"` |
+
+A change to the rules reaches a tool only at the next install.
+
 ## Formats
 
 | Format | Status |

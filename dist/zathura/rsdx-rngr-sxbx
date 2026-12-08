@@ -2,7 +2,8 @@
 # variant: sxbx
 # generated file. do not edit by hand.
 #
-# Load it from zathurarc with `include <path to this file>`.
+# `rsdx-rngr --install` copies this file to ~/.config/zathura/themes/. Then add
+# `include themes/rsdx-rngr-sxbx` to zathurarc.
 
 set default-bg              "#f6fcf5"
 set default-fg              "#0b0f0a"
