@@ -5,13 +5,20 @@ import sys
 from pathlib import Path
 
 from rsdx_rngr.core import generation
-from rsdx_rngr.formats import alacritty, json_export, slack
+from rsdx_rngr.formats import (
+    alacritty,
+    ghostty,
+    json_export,
+    macchina,
+    nvim,
+    slack,
+    zathura,
+)
 from rsdx_rngr.formats.base import Formatter
 
 FORMATTERS: dict[str, Formatter] = {
-    alacritty.NAME: alacritty,
-    json_export.NAME: json_export,
-    slack.NAME: slack,
+    module.NAME: module
+    for module in (alacritty, ghostty, json_export, macchina, nvim, slack, zathura)
 }
 
 

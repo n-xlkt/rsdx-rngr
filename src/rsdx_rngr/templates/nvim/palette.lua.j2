@@ -1,0 +1,14 @@
+-- lua/rsdx_rngr/palette.lua
+-- 108-color macro palette: 9 families x 12 shades
+-- generated from the rsdx-rngr oklch color system
+-- 0-indexed to match Python shade numbering (0000-1100)
+
+local M = {}
+{% for family in system.families %}
+M.{{ family }} = {
+{%- for swatch in system.palette[family] %}
+  [{{ loop.index0 }}] = '{{ swatch.hex }}', -- {{ swatch.name }}
+{%- endfor %}
+}
+{% endfor %}
+return M

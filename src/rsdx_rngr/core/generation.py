@@ -36,6 +36,7 @@ class Variant(TypedDict):
     config: rules.VariantConfig
     terminal: dict[str, str]
     roles: dict[str, RoleSwatch]
+    accents: dict[str, dict[str, str]]
 
 
 class System(TypedDict):
@@ -171,6 +172,26 @@ def generate_roles(
     }
 
 
+def generate_accents(
+    config: rules.VariantConfig, macro_palette: MacroPalette
+) -> dict[str, dict[str, str]]:
+    """Return three accent tiers, each with one hex color per family.
+
+    `normal` and `bright` sit at the accent indices. `deep` sits at the gutter
+    shade, so a tinted background reads at the same depth in every family.
+    """
+    step = -1 if config["polarity"] == "dark" else 1
+    indices = {
+        "normal": config["normal_idx"],
+        "bright": config["bright_idx"],
+        "deep": _clamp(config["bg_idx"] + 2 * step),
+    }
+    return {
+        tier: {family: shades[index]["hex"] for family, shades in macro_palette.items()}
+        for tier, index in indices.items()
+    }
+
+
 def build_system() -> System:
     """Return the whole system: the palette, and each variant with its roles."""
     macro_palette = generate_macro_palette()
@@ -183,6 +204,7 @@ def build_system() -> System:
                 "config": config,
                 "terminal": generate_variant_palette(config, macro_palette),
                 "roles": generate_roles(config, macro_palette),
+                "accents": generate_accents(config, macro_palette),
             }
             for codename, config in rules.VARIANTS_CONFIG.items()
         },

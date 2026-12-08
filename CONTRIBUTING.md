@@ -231,8 +231,8 @@ List the tests and their category first. Consolidate. Then write the code.
 
 ## Generated output
 
-`dist/` holds the output for each format with no port repository. Git tracks it.
-CI fails when it differs from the rules.
+`dist/` holds the output of each format. Git tracks it. CI fails when it differs
+from the rules. `rsdx-rngr.nvim` copies its two data files from `dist/nvim/`.
 
 ```bash
 uv run rsdx-rngr --format alacritty

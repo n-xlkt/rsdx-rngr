@@ -28,5 +28,6 @@ def test_each_adapter_renders_named_files_that_end_in_a_newline(name: str) -> No
     files = FORMATTERS[name].render(SYSTEM)
     assert files
     for file_name, content in files.items():
-        assert "." in file_name
+        assert file_name
+        assert "/" not in file_name
         assert content.endswith("\n")

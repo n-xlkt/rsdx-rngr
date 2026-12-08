@@ -1,0 +1,45 @@
+# rsdx-rngr color system
+# variant: xybr
+# generated file. do not edit by hand.
+#
+# Load it from zathurarc with `include <path to this file>`.
+
+set default-bg              "#273823"
+set default-fg              "#bcd2b7"
+
+set statusbar-bg            "#3a4e35"
+set statusbar-fg            "#a1b99c"
+set inputbar-bg             "#273823"
+set inputbar-fg             "#bcd2b7"
+
+set notification-bg         "#3a4e35"
+set notification-fg         "#a1b99c"
+set notification-error-bg   "#855a6a"
+set notification-error-fg   "#cba5b2"
+set notification-warning-bg "#756840"
+set notification-warning-fg "#bcb18f"
+
+set highlight-color         "rgba(153,139,98,0.40)"
+set highlight-active-color  "rgba(172,129,111,0.65)"
+set highlight-fg            "#273823"
+
+set completion-bg           "#3a4e35"
+set completion-fg           "#bcd2b7"
+set completion-group-bg     "#273823"
+set completion-group-fg     "#888e87"
+set completion-highlight-bg "#6892ac"
+set completion-highlight-fg "#273823"
+
+set index-bg                "#273823"
+set index-fg                "#bcd2b7"
+set index-active-bg         "#6892ac"
+set index-active-fg         "#273823"
+
+set recolor-darkcolor       "#bcd2b7"
+set recolor-lightcolor      "#273823"
+set render-loading-bg       "#3a4e35"
+set render-loading-fg       "#888e87"
+
+set signature-success-color "#799673"
+set signature-warning-color "#998b62"
+set signature-error-color   "#ab7d8d"

@@ -1118,6 +1118,41 @@
   "schema_version": 1,
   "variants": {
     "kxxn": {
+      "accents": {
+        "bright": {
+          "blue": "#2d4c5e",
+          "cyan": "#26504c",
+          "gray": "#444943",
+          "green": "#3a4e35",
+          "magenta": "#444461",
+          "orange": "#5e3f32",
+          "pink": "#573e53",
+          "red": "#5d3d48",
+          "yellow": "#514729"
+        },
+        "deep": {
+          "blue": "#6892ac",
+          "cyan": "#609893",
+          "gray": "#888e87",
+          "green": "#799673",
+          "magenta": "#8788b0",
+          "orange": "#ac816f",
+          "pink": "#a27f9d",
+          "red": "#ab7d8d",
+          "yellow": "#998b62"
+        },
+        "normal": {
+          "blue": "#466f87",
+          "cyan": "#3c746f",
+          "gray": "#656b64",
+          "green": "#577251",
+          "magenta": "#64648b",
+          "orange": "#875e4c",
+          "pink": "#7e5c78",
+          "red": "#855a6a",
+          "yellow": "#756840"
+        }
+      },
       "config": {
         "bg_family": "green",
         "bg_idx": 3,
@@ -1212,6 +1247,41 @@
       }
     },
     "rpls": {
+      "accents": {
+        "bright": {
+          "blue": "#95b6cc",
+          "cyan": "#8fbbb7",
+          "gray": "#adb3ac",
+          "green": "#a1b99c",
+          "magenta": "#adaecf",
+          "orange": "#cca899",
+          "pink": "#c4a6bf",
+          "red": "#cba5b2",
+          "yellow": "#bcb18f"
+        },
+        "deep": {
+          "blue": "#2d4c5e",
+          "cyan": "#26504c",
+          "gray": "#444943",
+          "green": "#3a4e35",
+          "magenta": "#444461",
+          "orange": "#5e3f32",
+          "pink": "#573e53",
+          "red": "#5d3d48",
+          "yellow": "#514729"
+        },
+        "normal": {
+          "blue": "#6892ac",
+          "cyan": "#609893",
+          "gray": "#888e87",
+          "green": "#799673",
+          "magenta": "#8788b0",
+          "orange": "#ac816f",
+          "pink": "#a27f9d",
+          "red": "#ab7d8d",
+          "yellow": "#998b62"
+        }
+      },
       "config": {
         "bg_family": "gray",
         "bg_idx": 9,
@@ -1306,6 +1376,41 @@
       }
     },
     "sknt": {
+      "accents": {
+        "bright": {
+          "blue": "#b0d0e4",
+          "cyan": "#abd4d0",
+          "gray": "#c6cdc5",
+          "green": "#bcd2b7",
+          "magenta": "#c6c7e7",
+          "orange": "#e4c2b4",
+          "pink": "#ddc1d7",
+          "red": "#e3bfcb",
+          "yellow": "#d5caab"
+        },
+        "deep": {
+          "blue": "#142c3a",
+          "cyan": "#0c2f2c",
+          "gray": "#262a25",
+          "green": "#1e2e1b",
+          "magenta": "#26263c",
+          "orange": "#392218",
+          "pink": "#352132",
+          "red": "#392029",
+          "yellow": "#302810"
+        },
+        "normal": {
+          "blue": "#95b6cc",
+          "cyan": "#8fbbb7",
+          "gray": "#adb3ac",
+          "green": "#a1b99c",
+          "magenta": "#adaecf",
+          "orange": "#cca899",
+          "pink": "#c4a6bf",
+          "red": "#cba5b2",
+          "yellow": "#bcb18f"
+        }
+      },
       "config": {
         "bg_family": "gray",
         "bg_idx": 11,
@@ -1400,6 +1505,41 @@
       }
     },
     "sxbx": {
+      "accents": {
+        "bright": {
+          "blue": "#1b3646",
+          "cyan": "#133a37",
+          "gray": "#30342f",
+          "green": "#273823",
+          "magenta": "#303049",
+          "orange": "#462b20",
+          "pink": "#402a3d",
+          "red": "#452933",
+          "yellow": "#3b3217"
+        },
+        "deep": {
+          "blue": "#bfdcef",
+          "cyan": "#bbe1dc",
+          "gray": "#d3d9d2",
+          "green": "#cadec6",
+          "magenta": "#d4d5f2",
+          "orange": "#efd0c3",
+          "pink": "#e8cee3",
+          "red": "#eecdd8",
+          "yellow": "#e1d7ba"
+        },
+        "normal": {
+          "blue": "#2d4c5e",
+          "cyan": "#26504c",
+          "gray": "#444943",
+          "green": "#3a4e35",
+          "magenta": "#444461",
+          "orange": "#5e3f32",
+          "pink": "#573e53",
+          "red": "#5d3d48",
+          "yellow": "#514729"
+        }
+      },
       "config": {
         "bg_family": "gray",
         "bg_idx": 0,
@@ -1494,6 +1634,41 @@
       }
     },
     "xybr": {
+      "accents": {
+        "bright": {
+          "blue": "#95b6cc",
+          "cyan": "#8fbbb7",
+          "gray": "#adb3ac",
+          "green": "#a1b99c",
+          "magenta": "#adaecf",
+          "orange": "#cca899",
+          "pink": "#c4a6bf",
+          "red": "#cba5b2",
+          "yellow": "#bcb18f"
+        },
+        "deep": {
+          "blue": "#466f87",
+          "cyan": "#3c746f",
+          "gray": "#656b64",
+          "green": "#577251",
+          "magenta": "#64648b",
+          "orange": "#875e4c",
+          "pink": "#7e5c78",
+          "red": "#855a6a",
+          "yellow": "#756840"
+        },
+        "normal": {
+          "blue": "#6892ac",
+          "cyan": "#609893",
+          "gray": "#888e87",
+          "green": "#799673",
+          "magenta": "#8788b0",
+          "orange": "#ac816f",
+          "pink": "#a27f9d",
+          "red": "#ab7d8d",
+          "yellow": "#998b62"
+        }
+      },
       "config": {
         "bg_family": "green",
         "bg_idx": 8,
@@ -1588,6 +1763,41 @@
       }
     },
     "zrdn": {
+      "accents": {
+        "bright": {
+          "blue": "#2d4c5e",
+          "cyan": "#26504c",
+          "gray": "#444943",
+          "green": "#3a4e35",
+          "magenta": "#444461",
+          "orange": "#5e3f32",
+          "pink": "#573e53",
+          "red": "#5d3d48",
+          "yellow": "#514729"
+        },
+        "deep": {
+          "blue": "#95b6cc",
+          "cyan": "#8fbbb7",
+          "gray": "#adb3ac",
+          "green": "#a1b99c",
+          "magenta": "#adaecf",
+          "orange": "#cca899",
+          "pink": "#c4a6bf",
+          "red": "#cba5b2",
+          "yellow": "#bcb18f"
+        },
+        "normal": {
+          "blue": "#466f87",
+          "cyan": "#3c746f",
+          "gray": "#656b64",
+          "green": "#577251",
+          "magenta": "#64648b",
+          "orange": "#875e4c",
+          "pink": "#7e5c78",
+          "red": "#855a6a",
+          "yellow": "#756840"
+        }
+      },
       "config": {
         "bg_family": "gray",
         "bg_idx": 2,

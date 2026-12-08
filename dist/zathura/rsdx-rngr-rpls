@@ -1,0 +1,45 @@
+# rsdx-rngr color system
+# variant: rpls
+# generated file. do not edit by hand.
+#
+# Load it from zathurarc with `include <path to this file>`.
+
+set default-bg              "#262a25"
+set default-fg              "#d3d9d2"
+
+set statusbar-bg            "#30342f"
+set statusbar-fg            "#c6cdc5"
+set inputbar-bg             "#262a25"
+set inputbar-fg             "#d3d9d2"
+
+set notification-bg         "#30342f"
+set notification-fg         "#c6cdc5"
+set notification-error-bg   "#5d3d48"
+set notification-error-fg   "#cba5b2"
+set notification-warning-bg "#514729"
+set notification-warning-fg "#bcb18f"
+
+set highlight-color         "rgba(153,139,98,0.40)"
+set highlight-active-color  "rgba(172,129,111,0.65)"
+set highlight-fg            "#262a25"
+
+set completion-bg           "#30342f"
+set completion-fg           "#d3d9d2"
+set completion-group-bg     "#262a25"
+set completion-group-fg     "#888e87"
+set completion-highlight-bg "#6892ac"
+set completion-highlight-fg "#262a25"
+
+set index-bg                "#262a25"
+set index-fg                "#d3d9d2"
+set index-active-bg         "#6892ac"
+set index-active-fg         "#262a25"
+
+set recolor-darkcolor       "#d3d9d2"
+set recolor-lightcolor      "#262a25"
+set render-loading-bg       "#30342f"
+set render-loading-fg       "#888e87"
+
+set signature-success-color "#799673"
+set signature-warning-color "#998b62"
+set signature-error-color   "#ab7d8d"

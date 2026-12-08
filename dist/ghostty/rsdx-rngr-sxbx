@@ -1,0 +1,31 @@
+# rsdx-rngr color system
+# variant: sxbx
+# generated file. do not edit by hand.
+#
+# Put this file in ~/.config/ghostty/themes/, then set `theme` to its name.
+# The cursor and the selection follow the Neovim port: the cursor is the
+# foreground on the background, and the selection is deep green.
+
+background = #f6fcf5
+foreground = #0b0f0a
+cursor-color = #0b0f0a
+cursor-text = #f6fcf5
+selection-background = #cadec6
+selection-foreground = #0b0f0a
+
+palette = 0=#444943
+palette = 1=#5d3d48
+palette = 2=#3a4e35
+palette = 3=#514729
+palette = 4=#2d4c5e
+palette = 5=#444461
+palette = 6=#26504c
+palette = 7=#c6cdc5
+palette = 8=#30342f
+palette = 9=#452933
+palette = 10=#273823
+palette = 11=#3b3217
+palette = 12=#1b3646
+palette = 13=#303049
+palette = 14=#133a37
+palette = 15=#adb3ac
