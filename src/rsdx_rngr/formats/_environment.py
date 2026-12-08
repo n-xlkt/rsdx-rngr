@@ -33,8 +33,15 @@ def _hsl(hex_color: str) -> tuple[str, str, str]:
     )
 
 
+def _oklch(coordinates: tuple[float, float, float]) -> str:
+    """Return the OKLCH coordinates as a CSS `oklch()` value."""
+    lightness, chroma, hue = coordinates
+    return f"oklch({round(lightness * 100, 2):g}% {chroma:g} {hue % 360:g})"
+
+
 _ENVIRONMENT.filters["rgb"] = _rgb
 _ENVIRONMENT.filters["hsl"] = _hsl
+_ENVIRONMENT.filters["oklch"] = _oklch
 
 
 def render(template_name: str, **context: object) -> str:

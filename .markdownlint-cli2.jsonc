@@ -7,13 +7,19 @@
       "tables": false,
       "code_blocks": false,
       "headings": false
-    }
+    },
+    // The palette tables in README.md show each color as an image, and fold
+    // each family into a collapsible section.
+    "MD033": { "allowed_elements": ["img", "details", "summary"] }
   },
   "globs": ["**/*.md"],
   // AGENTS.md and CLAUDE.md are symlinks to CONTRIBUTING.md. Linting the same
   // file three times reports every error three times.
   "ignores": [
     "node_modules/**",
+    // Generated output. README.md holds the palette tables, and the linter
+    // checks them there.
+    "dist/**",
     ".venv/**",
     "CHANGELOG.md",
     "AGENTS.md",

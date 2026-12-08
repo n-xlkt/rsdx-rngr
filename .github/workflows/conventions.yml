@@ -60,7 +60,9 @@ jobs:
               fail=1
             fi
           done
-          if printf '%s' "$BODY" | grep -qE '^\s*-\s\[ \]'; then
+          # A here-string, not a pipe. grep -q exits at the first match, and
+          # under pipefail the closed pipe can fail printf.
+          if grep -qE '^\s*-\s\[ \]' <<<"$BODY"; then
             echo "::error::an unchecked box remains in the checklist."
             fail=1
           fi
