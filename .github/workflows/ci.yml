@@ -51,6 +51,9 @@ jobs:
           cd "$(mktemp -d)"
           "$GITHUB_WORKSPACE/.venv/bin/rsdx-rngr" --format alacritty --output ./out
           test -f ./out/alacritty/rsdx-rngr-rpls.toml
+          "$GITHUB_WORKSPACE/.venv/bin/rsdx-rngr" --install --config-home ./config
+          test -f ./config/ghostty/themes/rsdx-rngr-rpls
+          test -f ./config/zathura/themes/rsdx-rngr-sxbx
 
   test:
     runs-on: ubuntu-latest
