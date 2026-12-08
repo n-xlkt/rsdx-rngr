@@ -240,9 +240,8 @@ variables for the whole site.
 /*
 Publish declares the variables for its own elements on .published-container.
 A variable on that element wins over the same variable on .theme-dark, so this
-block sets them there. The text scale goes from the titles of the panes, to the
-main navigation, to the outline of a page, one level below the main
-navigation. The page title, the site name, and the folders take a hue.
+block sets them there. Rule 8 of docs/usage.md gives the text roles, and the
+page title, the site name, and the folders take a hue.
 */
 .published-container {
     --component-title-color: var(--rsdx-bright-fg);

@@ -61,8 +61,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("text.secondary", "Text in a secondary pane", "dim_fg"),
             Use(
                 "text.nav_minor",
-                "Secondary navigation on the bg background,"
-                " such as the outline of a page",
+                "Secondary navigation, such as the outline of a page",
                 "muted_fg",
             ),
             Use("text.title", "Titles", "normal cyan"),
