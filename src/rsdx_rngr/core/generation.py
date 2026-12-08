@@ -6,10 +6,11 @@ from coloraide import Color
 
 from rsdx_rngr import rules
 from rsdx_rngr.names import SWATCH_NAMES
+from rsdx_rngr.usage import USAGE
 
 GRAY_CHROMA = 0.012
 ANSI_CHROMATIC_NAMES = ("red", "green", "yellow", "blue", "magenta", "cyan")
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 
 class Swatch(TypedDict):
@@ -30,6 +31,13 @@ class RoleSwatch(TypedDict):
     name: str
 
 
+class UsageSwatch(TypedDict):
+    """The color that one element of the usage guide takes."""
+
+    color: str
+    hex: str
+
+
 class Variant(TypedDict):
     """Everything a port needs for one variant."""
 
@@ -37,6 +45,7 @@ class Variant(TypedDict):
     terminal: dict[str, str]
     roles: dict[str, RoleSwatch]
     accents: dict[str, dict[str, str]]
+    usage: dict[str, UsageSwatch]
 
 
 class System(TypedDict):
@@ -194,22 +203,47 @@ def generate_accents(
     }
 
 
+def generate_usage(
+    roles: dict[str, RoleSwatch], accents: dict[str, dict[str, str]]
+) -> dict[str, UsageSwatch]:
+    """Return the color of each element in the usage guide for one variant.
+
+    A row names a role, such as `comment`, or a tier and a family, such as
+    `normal green`. An unknown name raises KeyError.
+    """
+
+    def resolve(color: str) -> str:
+        if color in roles:
+            return roles[color]["hex"]
+        tier, family = color.split(" ")
+        return accents[tier][family]
+
+    return {
+        use.slot: {"color": use.color, "hex": resolve(use.color)}
+        for section in USAGE.values()
+        for use in section
+    }
+
+
 def build_system() -> System:
     """Return the whole system: the palette, and each variant with its roles."""
     macro_palette = generate_macro_palette()
+    variants: dict[str, Variant] = {}
+    for codename, config in rules.VARIANTS_CONFIG.items():
+        roles = generate_roles(config, macro_palette)
+        accents = generate_accents(config, macro_palette)
+        variants[codename] = {
+            "config": config,
+            "terminal": generate_variant_palette(config, macro_palette),
+            "roles": roles,
+            "accents": accents,
+            "usage": generate_usage(roles, accents),
+        }
     return {
         "schema_version": SCHEMA_VERSION,
         "families": list(rules.COLOR_FAMILIES),
         "palette": macro_palette,
-        "variants": {
-            codename: {
-                "config": config,
-                "terminal": generate_variant_palette(config, macro_palette),
-                "roles": generate_roles(config, macro_palette),
-                "accents": generate_accents(config, macro_palette),
-            }
-            for codename, config in rules.VARIANTS_CONFIG.items()
-        },
+        "variants": variants,
         "default": rules.DEFAULT_VARIANT,
         "aliases": dict(rules.VARIANT_ALIASES),
     }
