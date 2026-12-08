@@ -6,10 +6,10 @@ A row that names an unknown role or tier fails here, before a port reads it.
 import pytest
 
 from rsdx_rngr.core import generation
-from rsdx_rngr.usage import USAGE, Use
+from rsdx_rngr.usage import Use, rows
 
 SYSTEM = generation.build_system()
-ROWS = [use for section in USAGE.values() for use in section]
+ROWS = rows()
 SWATCH_HEXES = {
     swatch["hex"] for shades in SYSTEM["palette"].values() for swatch in shades
 }

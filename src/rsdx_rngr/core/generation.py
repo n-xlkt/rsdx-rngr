@@ -6,7 +6,7 @@ from coloraide import Color
 
 from rsdx_rngr import rules
 from rsdx_rngr.names import SWATCH_NAMES
-from rsdx_rngr.usage import USAGE
+from rsdx_rngr.usage import rows
 
 GRAY_CHROMA = 0.012
 ANSI_CHROMATIC_NAMES = ("red", "green", "yellow", "blue", "magenta", "cyan")
@@ -218,11 +218,7 @@ def generate_usage(
         tier, family = color.split(" ")
         return accents[tier][family]
 
-    return {
-        use.slot: {"color": use.color, "hex": resolve(use.color)}
-        for section in USAGE.values()
-        for use in section
-    }
+    return {use.slot: {"color": use.color, "hex": resolve(use.color)} for use in rows()}
 
 
 def build_system() -> System:

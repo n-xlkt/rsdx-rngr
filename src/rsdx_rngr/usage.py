@@ -1,170 +1,144 @@
 """What each color is for: the usage guide.
 
-Every port reads this table, so one element takes the same color in every port.
-A row names a role, or an accent tier and a family, as in "normal green". The
-roles and the tiers are in docs/contract.md.
+Every port reads this guide, so one element takes the same color in every port.
+A row names an element by its function, not by the name one application gives
+it. Its color is a role, or an accent tier and a family, as in "normal green".
+The roles and the tiers are in docs/contract.md.
 
-The Neovim port is the reference. The `neovim` field names the highlight groups
-that set the row there. A row without one is a proposal, for a port that shows
-an element Neovim does not have.
+The colors follow the Neovim port, the most complete port. Each port maps its
+own elements to these rows. The Neovim mapping is in rsdx-rngr.nvim.
 """
 
 from typing import NamedTuple
 
 
 class Use(NamedTuple):
-    """One element, the color it takes, and its source in the Neovim port."""
+    """One element and the color it takes."""
 
     slot: str
     element: str
     color: str
-    neovim: tuple[str, ...] = ()
 
 
-USAGE: dict[str, tuple[Use, ...]] = {
-    "Surfaces": (
-        Use("surface.editor", "Editor and page", "bg", ("Normal",)),
-        Use(
-            "surface.panel",
-            "Side panels, inactive splits, and menus",
-            "subtle_bg",
-            ("NormalNC", "StatusLineNC", "Pmenu"),
+USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
+    "General": {
+        "Backgrounds": (
+            Use("background.pane", "Background pane", "bg"),
+            Use(
+                "background.secondary",
+                "Secondary panes: sidebars, inactive splits, status bars, menus",
+                "subtle_bg",
+            ),
+            Use(
+                "background.raised",
+                "Raised surfaces: popups, floating windows",
+                "gutter",
+            ),
+            Use(
+                "background.selected_item",
+                "Selected item in a list or a menu",
+                "gutter",
+            ),
+            Use("background.current_line", "Current line", "subtle_bg"),
+            Use("background.selection", "Selected text", "deep green"),
+            Use("background.search", "Search matches", "deep yellow"),
+            Use("background.current_search", "Current search match", "bright orange"),
+            Use("background.highlight", "Highlighted text", "deep yellow"),
         ),
-        Use("surface.popup", "Floating windows", "gutter", ("NormalFloat",)),
-        Use("surface.current_line", "Current line", "subtle_bg", ("CursorLine",)),
-        Use("surface.selection", "Selected text", "deep green", ("Visual",)),
-        Use("surface.search", "Search matches", "deep yellow", ("Search",)),
-        Use(
-            "surface.current_search",
-            "Current search match",
-            "bright orange",
-            ("CurSearch",),
+        "Borders": (
+            Use("border.separator", "Separators between panes", "gutter"),
+            Use("border.popup", "Popup borders", "normal cyan"),
         ),
-        Use("surface.highlight", "Highlighted text, such as ==mark==", "deep yellow"),
-        Use("surface.separator", "Window separators", "gutter", ("WinSeparator",)),
-        Use("surface.border", "Popup borders", "normal cyan", ("FloatBorder",)),
-    ),
-    "Text": (
-        Use("text.normal", "Body text", "fg", ("Normal",)),
-        Use("text.panel", "Text in a panel", "dim_fg", ("NormalNC", "Pmenu")),
-        Use("text.muted", "Comments and secondary text", "comment", ("Comment",)),
-        Use(
-            "text.faint",
-            "Line numbers and hidden characters",
-            "conceal",
-            ("LineNr", "NonText"),
+        "Typography": (
+            Use("text.body", "Body copy", "fg"),
+            Use("text.secondary", "Text in a secondary pane", "dim_fg"),
+            Use("text.title", "Titles", "normal cyan"),
+            Use("text.subtle", "Subtle text", "comment"),
+            Use("text.faint", "Faint text: line numbers, hidden characters", "conceal"),
+            Use("text.on_accent", "Text on an accent background", "bg"),
+            Use("text.link", "Links", "bright cyan"),
+            Use("text.url", "URLs", "bright blue"),
+            Use("text.tag", "Tags and pills", "bright green"),
+            Use("text.directory", "Directories and folders", "normal blue"),
         ),
-        Use(
-            "text.current_line_number",
-            "Current line number",
-            "bright green",
-            ("CursorLineNr",),
+        "Status": (
+            Use("status.success", "Success", "bright green"),
+            Use("status.warning", "Warnings", "bright yellow"),
+            Use("status.error", "Errors", "bright red"),
+            Use("status.info", "Information", "bright blue"),
+            Use("status.hint", "Hints", "bright cyan"),
+            Use("status.todo", "To-do markers", "bright pink"),
         ),
-        Use("text.punctuation", "Punctuation", "muted_fg", ("Delimiter",)),
-        Use("text.title", "Titles", "normal cyan", ("Title",)),
-        Use("text.directory", "Directories", "normal blue", ("Directory",)),
-        Use(
-            "text.matching_bracket",
-            "Matching bracket",
-            "normal orange",
-            ("MatchParen",),
+        "Controls": (
+            Use("control.accent", "Buttons, checkboxes, toggles", "normal green"),
+            Use("control.cursor", "Cursor", "fg"),
+            Use("control.cursor_text", "Text under the cursor", "bg"),
         ),
-    ),
-    "Syntax": (
-        Use("syntax.keyword", "Keywords", "normal green", ("Statement", "@keyword")),
-        Use("syntax.string", "Strings", "normal red", ("String",)),
-        Use("syntax.character", "Characters", "bright blue", ("Character",)),
-        Use(
-            "syntax.constant",
-            "Numbers, booleans, and constants",
-            "normal orange",
-            ("Constant",),
+    },
+    "Code": {
+        "Syntax": (
+            Use("syntax.keyword", "Keywords", "normal green"),
+            Use("syntax.string", "Strings", "normal red"),
+            Use("syntax.character", "Characters", "bright blue"),
+            Use("syntax.constant", "Constants, numbers, booleans", "normal orange"),
+            Use(
+                "syntax.special",
+                "Escape sequences, built-ins, preprocessor",
+                "normal pink",
+            ),
+            Use("syntax.comment", "Comments", "comment"),
+            Use("syntax.operator", "Operators", "normal blue"),
+            Use("syntax.punctuation", "Braces and delimiters", "muted_fg"),
+            Use("syntax.function", "Functions and methods", "normal cyan"),
+            Use("syntax.variable", "Variables, parameters, properties", "bright pink"),
+            Use("syntax.member", "Fields and members", "bright cyan"),
+            Use("syntax.type", "Types and classes", "normal magenta"),
+            Use("syntax.tag", "Markup tags", "bright green"),
         ),
-        Use(
-            "syntax.identifier",
-            "Variables, parameters, and properties",
-            "bright pink",
-            ("Identifier",),
+        "Editor": (
+            Use("editor.line_number", "Line numbers", "conceal"),
+            Use("editor.current_line_number", "Current line number", "bright green"),
+            Use("editor.matching_bracket", "Matching bracket", "normal orange"),
+            Use("editor.fold", "Folded lines", "bright cyan"),
         ),
-        Use("syntax.member", "Fields", "bright cyan", ("@variable.member",)),
-        Use("syntax.function", "Functions", "normal cyan", ("Function",)),
-        Use("syntax.type", "Types", "normal magenta", ("Type",)),
-        Use("syntax.operator", "Operators", "normal blue", ("Operator",)),
-        Use(
-            "syntax.special",
-            "Built-ins, escapes, and preprocessor",
-            "normal pink",
-            ("Special", "PreProc"),
+    },
+    "Writing": {
+        "Headings": (
+            Use("heading.1", "Heading 1", "normal red"),
+            Use("heading.2", "Heading 2", "normal orange"),
+            Use("heading.3", "Heading 3", "normal yellow"),
+            Use("heading.4", "Heading 4", "normal green"),
+            Use("heading.5", "Heading 5", "normal cyan"),
+            Use("heading.6", "Heading 6", "normal blue"),
         ),
-        Use("syntax.tag", "Markup tags", "bright green", ("Tag",)),
-    ),
-    "Markup": (
-        Use(
-            "markup.heading_1",
-            "Heading 1",
-            "normal red",
-            ("@markup.heading.1.markdown",),
+        "Markup": (
+            Use("markup.code", "Inline code and code blocks", "normal red"),
+            Use("markup.list", "List markers", "normal cyan"),
+            Use("markup.task_done", "Checked task", "normal green"),
+            Use("markup.task_open", "Open task", "normal blue"),
+            Use("markup.quote", "Quote borders", "deep cyan"),
         ),
-        Use(
-            "markup.heading_2",
-            "Heading 2",
-            "normal orange",
-            ("@markup.heading.2.markdown",),
+    },
+    "Version control": {
+        "Diff": (
+            Use("diff.added", "Added lines", "normal green"),
+            Use("diff.changed", "Changed lines", "normal blue"),
+            Use("diff.removed", "Removed lines", "normal red"),
+            Use("diff.added_background", "Added text background", "bright green"),
+            Use("diff.changed_background", "Changed text background", "bright blue"),
+            Use("diff.removed_background", "Removed text background", "bright red"),
+            Use("diff.changed_words", "Changed words background", "bright cyan"),
+            Use("diff.text", "Text on a diff background", "gutter"),
         ),
-        Use(
-            "markup.heading_3",
-            "Heading 3",
-            "normal yellow",
-            ("@markup.heading.3.markdown",),
-        ),
-        Use(
-            "markup.heading_4",
-            "Heading 4",
-            "normal green",
-            ("@markup.heading.4.markdown",),
-        ),
-        Use(
-            "markup.heading_5",
-            "Heading 5",
-            "normal cyan",
-            ("@markup.heading.5.markdown",),
-        ),
-        Use(
-            "markup.heading_6",
-            "Heading 6",
-            "normal blue",
-            ("@markup.heading.6.markdown",),
-        ),
-        Use("markup.link", "Link text", "bright cyan", ("@markup.link",)),
-        Use("markup.url", "URLs", "bright blue", ("@markup.link.url",)),
-        Use(
-            "markup.code", "Inline code and code blocks", "normal red", ("@markup.raw",)
-        ),
-        Use("markup.list", "List markers", "normal cyan", ("@markup.list",)),
-        Use(
-            "markup.task_done",
-            "Checked task",
-            "normal green",
-            ("@markup.list.checked",),
-        ),
-        Use(
-            "markup.task_open", "Open task", "normal blue", ("@markup.list.unchecked",)
-        ),
-        Use("markup.tag", "Tags, such as #tag", "bright green"),
-        Use("markup.quote", "Quote border", "deep cyan"),
-    ),
-    "Status": (
-        Use("status.error", "Errors", "bright red", ("DiagnosticError",)),
-        Use("status.warning", "Warnings", "bright yellow", ("DiagnosticWarn",)),
-        Use("status.info", "Information", "bright blue", ("DiagnosticInfo",)),
-        Use("status.hint", "Hints", "bright cyan", ("DiagnosticHint",)),
-        Use("status.ok", "Success", "bright green", ("DiagnosticOk",)),
-        Use("status.todo", "To-do markers", "bright pink", ("Todo",)),
-        Use("status.added", "Added lines", "normal green", ("Added",)),
-        Use("status.changed", "Changed lines", "normal blue", ("Changed",)),
-        Use("status.removed", "Removed lines", "normal red", ("Removed",)),
-    ),
-    "Controls": (
-        Use("control.accent", "Buttons, checkboxes, and toggles", "normal green"),
-    ),
+    },
 }
+
+
+def rows() -> list[Use]:
+    """Return every row, in guide order."""
+    return [
+        use
+        for groups in USAGE.values()
+        for section in groups.values()
+        for use in section
+    ]
