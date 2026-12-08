@@ -188,6 +188,7 @@ these variables. Other rules can read the --rsdx-* tokens.
     --text-on-accent: var(--rsdx-bg);
     --caret-color: var(--rsdx-fg);
     --nav-item-color: var(--rsdx-dim-fg);
+    --minimal-tab-text-color: var(--rsdx-dim-fg);
     --status-bar-text-color: var(--rsdx-dim-fg);
     --list-marker-color: var(--rsdx-normal-cyan);
     --checkbox-border-color: var(--rsdx-normal-blue);
@@ -196,6 +197,8 @@ these variables. Other rules can read the --rsdx-* tokens.
     --suggestion-background: var(--rsdx-subtle-bg);
     --modal-background: var(--rsdx-gutter);
     --prompt-background: var(--rsdx-gutter);
+    --modal-sidebar-background: var(--rsdx-subtle-bg);
+    --settings-background: var(--rsdx-bg);
     --menu-border-color: var(--rsdx-normal-cyan);
     --modal-border-color: var(--rsdx-normal-cyan);
     --prompt-border-color: var(--rsdx-normal-cyan);
