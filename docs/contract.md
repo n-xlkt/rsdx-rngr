@@ -71,8 +71,9 @@ background. The polarity gives the sign of each step.
 - Each swatch holds its `shade`, `hex`, `name`, and `oklch` coordinates.
 - Each variant holds its `config`, its 16 `terminal` colors, its `roles`, and its
   `accents`.
-- `accents` holds 3 tiers. Each tier gives one hex color for each family:
+- `accents` holds 4 tiers. Each tier gives one hex color for each family:
   - `normal` and `bright` sit at the accent indices.
+  - `soft` sits 1 step past `normal`, toward the background.
   - `deep` sits at the `gutter` shade, for a tinted background.
 
 ## Invariants
