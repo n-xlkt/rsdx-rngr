@@ -2,7 +2,8 @@
 # variant: kxxn
 # generated file. do not edit by hand.
 #
-# Load it from zathurarc with `include <path to this file>`.
+# `rsdx-rngr --install` copies this file to ~/.config/zathura/themes/. Then add
+# `include themes/rsdx-rngr-kxxn` to zathurarc.
 
 set default-bg              "#bcd2b7"
 set default-fg              "#273823"

@@ -2,7 +2,8 @@
 # variant: xybr
 # generated file. do not edit by hand.
 #
-# Load it from zathurarc with `include <path to this file>`.
+# `rsdx-rngr --install` copies this file to ~/.config/zathura/themes/. Then add
+# `include themes/rsdx-rngr-xybr` to zathurarc.
 
 set default-bg              "#273823"
 set default-fg              "#bcd2b7"

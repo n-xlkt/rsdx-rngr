@@ -1,6 +1,12 @@
 # rsdx-rngr color system
 # variant: sxbx
 # generated file. do not edit by hand.
+#
+# `rsdx-rngr --install` copies this file to ~/.config/alacritty/themes/. Then
+# import it in alacritty.toml:
+#
+#   [general]
+#   import = ["~/.config/alacritty/themes/rsdx-rngr-sxbx.toml"]
 
 [colors.primary]
 background = "#f6fcf5"
