@@ -2,10 +2,12 @@
 
 from typing import Protocol, runtime_checkable
 
+from rsdx_rngr.core.generation import System
+
 
 @runtime_checkable
 class Formatter(Protocol):
-    """Render one variant palette into the text of a target format.
+    """Render the whole color system into the files of one target format.
 
     `ty` is 0.0.x, and its conformance with the typing specification still
     moves. `runtime_checkable` lets a test assert the same contract, so a gap
@@ -19,11 +21,6 @@ class Formatter(Protocol):
         """The format name, as the driver accepts it on the command line."""
         ...
 
-    @property
-    def EXTENSION(self) -> str:  # noqa: N802
-        """The file extension, with its leading dot."""
-        ...
-
-    def render(self, variant_name: str, palette: dict[str, str]) -> str:
-        """Return the file content for one variant."""
+    def render(self, system: System) -> dict[str, str]:
+        """Return the content of each output file, keyed by its file name."""
         ...
