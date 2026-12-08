@@ -51,9 +51,7 @@ src/rsdx_rngr/
 ├── formats/
 │   ├── base.py       the port every adapter satisfies
 │   ├── _environment.py  the shared Jinja environment
-│   ├── alacritty.py  one output adapter
-│   ├── json_export.py   one output adapter
-│   └── slack.py      one output adapter
+│   └── <format>.py   one output adapter for each format
 ├── templates/        loaded with importlib.resources, never by path
 └── cli.py            the driver
 tests/
@@ -109,7 +107,7 @@ Two properties follow from the structure:
 | `MacroPalette` | `family -> list[Swatch]` |
 | `VariantPalette` | 16 ANSI colors, and the primary pair |
 | `RoleSwatch` | `family`, `shade`, `hex`, `name` |
-| `Variant` | `config`, `terminal`, `roles` |
+| `Variant` | `config`, `terminal`, `roles`, `accents` |
 | `System` | `schema_version`, `families`, `palette`, `variants`, `default`, `aliases` |
 
 Every adapter receives the `System`. A template for one variant reads
@@ -122,7 +120,7 @@ Every adapter receives the `System`. A template for one variant reads
 | Output | Method | Reason |
 | --- | --- | --- |
 | JSON | `json.dumps(sort_keys=True)` | A template gives an escape hazard. Jinja2 autoescape suits HTML only. |
-| Lua | a serializer | The output must equal the hand-written file, byte for byte. |
+| Lua | a Jinja2 template | The output must equal the file in `rsdx-rngr.nvim`, byte for byte. |
 | Flat key-value text | a Jinja2 template | A person reads and compares these files. A template controls the header and the alignment. |
 
 A template holds no logic. The template is then data, and the adapter is a pure

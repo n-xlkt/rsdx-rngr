@@ -69,7 +69,11 @@ background. The polarity gives the sign of each step.
 - The file holds `schema_version`, `families`, `palette`, `variants`, `default`,
   and `aliases`.
 - Each swatch holds its `shade`, `hex`, `name`, and `oklch` coordinates.
-- Each variant holds its `config`, its 16 `terminal` colors, and its `roles`.
+- Each variant holds its `config`, its 16 `terminal` colors, its `roles`, and its
+  `accents`.
+- `accents` holds 3 tiers. Each tier gives one hex color for each family:
+  - `normal` and `bright` sit at the accent indices.
+  - `deep` sits at the `gutter` shade, for a tinted background.
 
 ## Invariants
 
