@@ -5,6 +5,7 @@ import colorsys
 from jinja2 import Environment, PackageLoader
 
 from rsdx_rngr.core.generation import System
+from rsdx_rngr.usage import rows
 
 # S701 wants autoescape on. That rule targets HTML. No adapter emits HTML, and
 # escaping corrupts the formats that do exist: a `&` in a TOML comment becomes
@@ -39,9 +40,22 @@ def _oklch(coordinates: tuple[float, float, float]) -> str:
     return f"oklch({round(lightness * 100, 2):g}% {chroma:g} {hue % 360:g})"
 
 
+# The color of each usage row, as a role or a tier and a family.
+_USAGE = {use.slot: use.color for use in rows()}
+
+
+def _token(slot: str) -> str:
+    """Return the CSS token of one usage row, such as `var(--rsdx-normal-green)`.
+
+    Each token follows the selected variant, so one mapping serves all six.
+    """
+    return f"var(--rsdx-{_USAGE[slot].replace('_', '-').replace(' ', '-')})"
+
+
 _ENVIRONMENT.filters["rgb"] = _rgb
 _ENVIRONMENT.filters["hsl"] = _hsl
 _ENVIRONMENT.filters["oklch"] = _oklch
+_ENVIRONMENT.filters["token"] = _token
 
 
 def render(template_name: str, **context: object) -> str:

@@ -18,8 +18,6 @@
 {%- for family in system.families %}
     --rsdx-normal-{{ family }}-rgb: {{ a.normal[family] | rgb }};
 {%- endfor %}
-    --rsdx-sidebar: {{ system.palette.green[(r.deeper_bg.shade | int) // 100].hex }};
-    --rsdx-flash-fg: {{ system.palette.yellow[variant.config.bg_idx].hex }};
     --rsdx-base-h: {{ base[0] }};
     --rsdx-base-s: {{ base[1] }};
     --rsdx-base-l: {{ base[2] }};
@@ -28,7 +26,8 @@
     --rsdx-accent-l: {{ accent[2] }};
 {%- endmacro %}
 
-{#- The Minimal variables, written once in terms of the tokens. -#}
+{#- The Minimal and Obsidian variables, written once from the usage guide. Each token
+    filter takes one row of docs/usage.md and returns its token. -#}
 {%- macro mapping() %}
     --base-h: var(--rsdx-base-h);
     --base-s: var(--rsdx-base-s);
@@ -54,21 +53,69 @@
     --color-purple-rgb: var(--rsdx-normal-magenta-rgb);
     --color-pink-rgb: var(--rsdx-normal-pink-rgb);
 
-    --bg1: var(--rsdx-bg);
-    --bg2: var(--rsdx-sidebar);
-    --bg3: var(--rsdx-gutter);
-    --ui1: var(--rsdx-deep-green);
-    --ui2: var(--rsdx-deep-cyan);
-    --ui3: var(--rsdx-deep-blue);
-    --tx1: var(--rsdx-fg);
-    --tx2: var(--rsdx-comment);
-    --tx3: var(--rsdx-soft-gray);
-    --tx4: var(--rsdx-bright-green);
-    --ax1: var(--rsdx-normal-blue);
-    --ax2: var(--rsdx-soft-blue);
-    --ax3: var(--rsdx-normal-magenta);
-    --ax4: var(--rsdx-soft-magenta);
-    --hl1: rgba(var(--rsdx-normal-yellow-rgb), 0.35);
-    --hl2: rgba(var(--rsdx-normal-orange-rgb), 0.35);
-    --tag-color: var(--ax1);
+    --bg1: {{ "background.pane" | token }};
+    --bg2: {{ "background.secondary" | token }};
+    --bg3: {{ "background.selected_item" | token }};
+    --ui1: {{ "border.separator" | token }};
+    --ui2: {{ "border.hover" | token }};
+    --ui3: {{ "border.focus" | token }};
+    --tx1: {{ "text.body" | token }};
+    --tx2: {{ "text.subtle" | token }};
+    --tx3: {{ "text.faint" | token }};
+    --tx4: {{ "markup.code" | token }};
+    --ax1: {{ "text.link" | token }};
+    --ax2: {{ "text.link_hover" | token }};
+    --ax3: {{ "control.accent" | token }};
+    --ax4: {{ "control.accent_hover" | token }};
+    --hl1: {{ "background.selection" | token }};
+    --hl2: {{ "background.highlight" | token }};
+
+    --link-color: {{ "text.link" | token }};
+    --link-color-hover: {{ "text.link_hover" | token }};
+    --link-external-color: {{ "text.url" | token }};
+    --link-external-color-hover: {{ "text.link_hover" | token }};
+    --tag-color: {{ "text.tag" | token }};
+    --tag-color-hover: {{ "text.link_hover" | token }};
+    --interactive-accent-hover: {{ "control.accent_hover" | token }};
+    --text-on-accent: {{ "text.on_accent" | token }};
+    --caret-color: {{ "control.cursor" | token }};
+    --nav-item-color: {{ "text.secondary" | token }};
+    --status-bar-text-color: {{ "text.secondary" | token }};
+    --list-marker-color: {{ "markup.list" | token }};
+    --checkbox-border-color: {{ "markup.task_open" | token }};
+    --blockquote-border-color: {{ "markup.quote" | token }};
+    --menu-background: {{ "background.secondary" | token }};
+    --suggestion-background: {{ "background.secondary" | token }};
+    --modal-background: {{ "background.raised" | token }};
+    --prompt-background: {{ "background.raised" | token }};
+    --menu-border-color: {{ "border.popup" | token }};
+    --modal-border-color: {{ "border.popup" | token }};
+    --prompt-border-color: {{ "border.popup" | token }};
+    --text-error: {{ "status.error" | token }};
+    --text-warning: {{ "status.warning" | token }};
+    --text-success: {{ "status.success" | token }};
+
+    --code-normal: {{ "markup.code" | token }};
+    --code-comment: {{ "syntax.comment" | token }};
+    --code-keyword: {{ "syntax.keyword" | token }};
+    --code-string: {{ "syntax.string" | token }};
+    --code-value: {{ "syntax.constant" | token }};
+    --code-function: {{ "syntax.function" | token }};
+    --code-property: {{ "syntax.member" | token }};
+    --code-operator: {{ "syntax.operator" | token }};
+    --code-punctuation: {{ "syntax.punctuation" | token }};
+    --code-tag: {{ "syntax.tag" | token }};
+    --code-important: {{ "syntax.special" | token }};
+{%- endmacro %}
+
+{#- The heading colors and the title. Minimal sets them only when its colorful
+    headings setting is on, so these do too. -#}
+{%- macro headings() %}
+    --h1-color: {{ "heading.1" | token }};
+    --h2-color: {{ "heading.2" | token }};
+    --h3-color: {{ "heading.3" | token }};
+    --h4-color: {{ "heading.4" | token }};
+    --h5-color: {{ "heading.5" | token }};
+    --h6-color: {{ "heading.6" | token }};
+    --inline-title-color: {{ "text.title" | token }};
 {%- endmacro %}

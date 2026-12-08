@@ -1,4 +1,4 @@
-{%- from "minimal/_scheme.css.j2" import tokens, mapping -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings -%}
 /*
 rsdx-rngr color system for Obsidian, on top of the Minimal theme.
 generated file. do not edit by hand.
@@ -56,15 +56,40 @@ contrast classes, so it outranks the Minimal color schemes.
     {{- mapping() }}
 }
 
-body[class*="rsdx-rngr-"] .is-flashing,
-body[class*="rsdx-rngr-"] .search-result-file-matched-text {
-    background-color: var(--color-yellow);
-    color: var(--rsdx-flash-fg);
+body.colorful-headings[class*="rsdx-rngr-"] {
+    {{- headings() }}
 }
 
 /*
-The sidebars, the tabs, the ribbon, and the status bar take the sidebar
-background, so the editor stands out from the frame around it.
+Search matches and the current match take their rows from the usage guide, so
+they stay apart from highlighted text. Folder names take the directory row.
+Each selector matches the strength of the Minimal scheme rules, so a scheme
+rule for the same element cannot win.
+*/
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .search-result-file-matched-text,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .cm-searchMatch {
+    background-color: {{ "background.search" | token }};
+}
+
+/*
+Obsidian paints the flash from --highlight-background, with !important and a
+blend mode, so this rule sets the variable and turns the blend off.
+*/
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .is-flashing,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .cm-searchMatch-selected {
+    --highlight-background: {{ "background.current_search" | token }};
+    --highlight-mix-blend-mode: normal;
+    background-color: {{ "background.current_search" | token }};
+    color: {{ "text.on_bright" | token }};
+}
+
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .nav-folder-title {
+    color: {{ "text.directory" | token }};
+}
+
+/*
+The sidebars, the tabs, the ribbon, and the status bar are secondary panes, so
+they take the secondary-pane background.
 */
 body[class*="rsdx-rngr-"] .status-bar,
 body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left,
