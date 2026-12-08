@@ -1,6 +1,6 @@
 """The accent tiers select one shade per family at a fixed depth.
 
-The Neovim port uses the same three tiers: normal, bright, and deep.
+The Neovim port uses normal, bright, and deep. The Minimal themes also use soft.
 """
 
 import pytest
@@ -19,7 +19,7 @@ def _accents(codename: str) -> dict[str, dict[str, str]]:
 @pytest.mark.parametrize("codename", CODENAMES)
 def test_every_tier_holds_every_family(codename: str) -> None:
     accents = _accents(codename)
-    assert list(accents) == ["normal", "bright", "deep"]
+    assert list(accents) == ["normal", "bright", "soft", "deep"]
     assert all(list(tier) == rules.COLOR_FAMILIES for tier in accents.values())
 
 
@@ -41,3 +41,13 @@ def test_deep_sits_at_the_gutter_shade(codename: str) -> None:
     index = int(gutter["shade"]) // 100
     for family in rules.COLOR_FAMILIES:
         assert deep[family] == MACRO_PALETTE[family][index]["hex"]
+
+
+@pytest.mark.parametrize("codename", CODENAMES)
+def test_soft_sits_one_step_past_normal_toward_the_background(codename: str) -> None:
+    config = rules.VARIANTS_CONFIG[codename]
+    step = -1 if config["polarity"] == "dark" else 1
+    soft = _accents(codename)["soft"]
+    index = config["normal_idx"] - step
+    for family in rules.COLOR_FAMILIES:
+        assert soft[family] == MACRO_PALETTE[family][index]["hex"]

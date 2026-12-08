@@ -1151,6 +1151,17 @@
           "pink": "#7e5c78",
           "red": "#855a6a",
           "yellow": "#756840"
+        },
+        "soft": {
+          "blue": "#6892ac",
+          "cyan": "#609893",
+          "gray": "#888e87",
+          "green": "#799673",
+          "magenta": "#8788b0",
+          "orange": "#ac816f",
+          "pink": "#a27f9d",
+          "red": "#ab7d8d",
+          "yellow": "#998b62"
         }
       },
       "config": {
@@ -1280,6 +1291,17 @@
           "pink": "#a27f9d",
           "red": "#ab7d8d",
           "yellow": "#998b62"
+        },
+        "soft": {
+          "blue": "#466f87",
+          "cyan": "#3c746f",
+          "gray": "#656b64",
+          "green": "#577251",
+          "magenta": "#64648b",
+          "orange": "#875e4c",
+          "pink": "#7e5c78",
+          "red": "#855a6a",
+          "yellow": "#756840"
         }
       },
       "config": {
@@ -1409,6 +1431,17 @@
           "pink": "#c4a6bf",
           "red": "#cba5b2",
           "yellow": "#bcb18f"
+        },
+        "soft": {
+          "blue": "#6892ac",
+          "cyan": "#609893",
+          "gray": "#888e87",
+          "green": "#799673",
+          "magenta": "#8788b0",
+          "orange": "#ac816f",
+          "pink": "#a27f9d",
+          "red": "#ab7d8d",
+          "yellow": "#998b62"
         }
       },
       "config": {
@@ -1538,6 +1571,17 @@
           "pink": "#573e53",
           "red": "#5d3d48",
           "yellow": "#514729"
+        },
+        "soft": {
+          "blue": "#466f87",
+          "cyan": "#3c746f",
+          "gray": "#656b64",
+          "green": "#577251",
+          "magenta": "#64648b",
+          "orange": "#875e4c",
+          "pink": "#7e5c78",
+          "red": "#855a6a",
+          "yellow": "#756840"
         }
       },
       "config": {
@@ -1667,6 +1711,17 @@
           "pink": "#a27f9d",
           "red": "#ab7d8d",
           "yellow": "#998b62"
+        },
+        "soft": {
+          "blue": "#466f87",
+          "cyan": "#3c746f",
+          "gray": "#656b64",
+          "green": "#577251",
+          "magenta": "#64648b",
+          "orange": "#875e4c",
+          "pink": "#7e5c78",
+          "red": "#855a6a",
+          "yellow": "#756840"
         }
       },
       "config": {
@@ -1796,6 +1851,17 @@
           "pink": "#7e5c78",
           "red": "#855a6a",
           "yellow": "#756840"
+        },
+        "soft": {
+          "blue": "#6892ac",
+          "cyan": "#609893",
+          "gray": "#888e87",
+          "green": "#799673",
+          "magenta": "#8788b0",
+          "orange": "#ac816f",
+          "pink": "#a27f9d",
+          "red": "#ab7d8d",
+          "yellow": "#998b62"
         }
       },
       "config": {

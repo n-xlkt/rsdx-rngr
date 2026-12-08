@@ -11,6 +11,8 @@ from rsdx_rngr.formats import (
     json_export,
     macchina,
     nvim,
+    obsidian,
+    publish,
     slack,
     zathura,
 )
@@ -18,7 +20,17 @@ from rsdx_rngr.formats.base import Formatter
 
 FORMATTERS: dict[str, Formatter] = {
     module.NAME: module
-    for module in (alacritty, ghostty, json_export, macchina, nvim, slack, zathura)
+    for module in (
+        alacritty,
+        ghostty,
+        json_export,
+        macchina,
+        nvim,
+        obsidian,
+        publish,
+        slack,
+        zathura,
+    )
 }
 
 

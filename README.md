@@ -36,6 +36,8 @@ The command works from any directory.
 | JSON palette export | available |
 | Macchina | available |
 | Neovim | data files available; the colorscheme is [rsdx-rngr.nvim](https://github.com/n-xlkt/rsdx-rngr.nvim) |
+| Obsidian, on the Minimal theme | available: one snippet with all six variants |
+| Obsidian Publish, on Minimal Publish | available: `sknt` for dark, `sxbx` for light |
 | Slack | available |
 | Zathura | available |
 | kitty, wezterm, Xresources | planned |
@@ -43,8 +45,8 @@ The command works from any directory.
 A port reads `dist/json/palette.json`. The file holds the 108 swatches, and
 each variant with its terminal colors, its roles, and its accents.
 
-The comment at the top of each Ghostty, Macchina, Slack, and Zathura file tells
-you where to put it.
+The comment at the top of each Ghostty, Macchina, Obsidian, Publish, Slack, and
+Zathura file tells you where to put it.
 
 ## Variants
 

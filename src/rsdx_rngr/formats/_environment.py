@@ -1,5 +1,7 @@
 """The Jinja environment that every adapter renders through."""
 
+import colorsys
+
 from jinja2 import Environment, PackageLoader
 
 from rsdx_rngr.core.generation import System
@@ -20,7 +22,19 @@ def _rgb(hex_color: str) -> str:
     return ",".join(str(int(hex_color[i : i + 2], 16)) for i in (1, 3, 5))
 
 
+def _hsl(hex_color: str) -> tuple[str, str, str]:
+    """Return `#rrggbb` as Minimal's hue, saturation, and lightness strings."""
+    red, green, blue = (int(hex_color[i : i + 2], 16) / 255 for i in (1, 3, 5))
+    hue, lightness, saturation = colorsys.rgb_to_hls(red, green, blue)
+    return (
+        f"{round(hue * 360, 2):g}",
+        f"{round(saturation * 100, 2):g}%",
+        f"{round(lightness * 100, 2):g}%",
+    )
+
+
 _ENVIRONMENT.filters["rgb"] = _rgb
+_ENVIRONMENT.filters["hsl"] = _hsl
 
 
 def render(template_name: str, **context: object) -> str:
