@@ -1266,8 +1266,8 @@
           "hex": "#5e3f32"
         },
         "background.highlight": {
-          "color": "deep yellow",
-          "hex": "#998b62"
+          "color": "deep orange",
+          "hex": "#ac816f"
         },
         "background.pane": {
           "color": "bg",
@@ -1394,8 +1394,8 @@
           "hex": "#3c746f"
         },
         "markup.quote": {
-          "color": "deep cyan",
-          "hex": "#609893"
+          "color": "normal cyan",
+          "hex": "#3c746f"
         },
         "markup.task_done": {
           "color": "normal green",
@@ -1510,8 +1510,8 @@
           "hex": "#656b64"
         },
         "text.tag": {
-          "color": "bright green",
-          "hex": "#3a4e35"
+          "color": "bright cyan",
+          "hex": "#26504c"
         },
         "text.title": {
           "color": "normal cyan",
@@ -1672,8 +1672,8 @@
           "hex": "#cca899"
         },
         "background.highlight": {
-          "color": "deep yellow",
-          "hex": "#514729"
+          "color": "deep orange",
+          "hex": "#5e3f32"
         },
         "background.pane": {
           "color": "bg",
@@ -1800,8 +1800,8 @@
           "hex": "#609893"
         },
         "markup.quote": {
-          "color": "deep cyan",
-          "hex": "#26504c"
+          "color": "normal cyan",
+          "hex": "#609893"
         },
         "markup.task_done": {
           "color": "normal green",
@@ -1916,8 +1916,8 @@
           "hex": "#888e87"
         },
         "text.tag": {
-          "color": "bright green",
-          "hex": "#a1b99c"
+          "color": "bright cyan",
+          "hex": "#8fbbb7"
         },
         "text.title": {
           "color": "normal cyan",
@@ -2078,8 +2078,8 @@
           "hex": "#e4c2b4"
         },
         "background.highlight": {
-          "color": "deep yellow",
-          "hex": "#302810"
+          "color": "deep orange",
+          "hex": "#392218"
         },
         "background.pane": {
           "color": "bg",
@@ -2206,8 +2206,8 @@
           "hex": "#8fbbb7"
         },
         "markup.quote": {
-          "color": "deep cyan",
-          "hex": "#0c2f2c"
+          "color": "normal cyan",
+          "hex": "#8fbbb7"
         },
         "markup.task_done": {
           "color": "normal green",
@@ -2322,8 +2322,8 @@
           "hex": "#adb3ac"
         },
         "text.tag": {
-          "color": "bright green",
-          "hex": "#bcd2b7"
+          "color": "bright cyan",
+          "hex": "#abd4d0"
         },
         "text.title": {
           "color": "normal cyan",
@@ -2484,8 +2484,8 @@
           "hex": "#462b20"
         },
         "background.highlight": {
-          "color": "deep yellow",
-          "hex": "#e1d7ba"
+          "color": "deep orange",
+          "hex": "#efd0c3"
         },
         "background.pane": {
           "color": "bg",
@@ -2612,8 +2612,8 @@
           "hex": "#26504c"
         },
         "markup.quote": {
-          "color": "deep cyan",
-          "hex": "#bbe1dc"
+          "color": "normal cyan",
+          "hex": "#26504c"
         },
         "markup.task_done": {
           "color": "normal green",
@@ -2728,8 +2728,8 @@
           "hex": "#444943"
         },
         "text.tag": {
-          "color": "bright green",
-          "hex": "#273823"
+          "color": "bright cyan",
+          "hex": "#133a37"
         },
         "text.title": {
           "color": "normal cyan",
@@ -2890,8 +2890,8 @@
           "hex": "#cca899"
         },
         "background.highlight": {
-          "color": "deep yellow",
-          "hex": "#756840"
+          "color": "deep orange",
+          "hex": "#875e4c"
         },
         "background.pane": {
           "color": "bg",
@@ -3018,8 +3018,8 @@
           "hex": "#609893"
         },
         "markup.quote": {
-          "color": "deep cyan",
-          "hex": "#3c746f"
+          "color": "normal cyan",
+          "hex": "#609893"
         },
         "markup.task_done": {
           "color": "normal green",
@@ -3134,8 +3134,8 @@
           "hex": "#888e87"
         },
         "text.tag": {
-          "color": "bright green",
-          "hex": "#a1b99c"
+          "color": "bright cyan",
+          "hex": "#8fbbb7"
         },
         "text.title": {
           "color": "normal cyan",
@@ -3296,8 +3296,8 @@
           "hex": "#5e3f32"
         },
         "background.highlight": {
-          "color": "deep yellow",
-          "hex": "#bcb18f"
+          "color": "deep orange",
+          "hex": "#cca899"
         },
         "background.pane": {
           "color": "bg",
@@ -3424,8 +3424,8 @@
           "hex": "#3c746f"
         },
         "markup.quote": {
-          "color": "deep cyan",
-          "hex": "#8fbbb7"
+          "color": "normal cyan",
+          "hex": "#3c746f"
         },
         "markup.task_done": {
           "color": "normal green",
@@ -3540,8 +3540,8 @@
           "hex": "#656b64"
         },
         "text.tag": {
-          "color": "bright green",
-          "hex": "#3a4e35"
+          "color": "bright cyan",
+          "hex": "#26504c"
         },
         "text.title": {
           "color": "normal cyan",

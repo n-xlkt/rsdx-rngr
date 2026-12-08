@@ -43,7 +43,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("background.selection", "Selected text", "deep green"),
             Use("background.search", "Search matches", "deep yellow"),
             Use("background.current_search", "Current search match", "bright orange"),
-            Use("background.highlight", "Highlighted text", "deep yellow"),
+            Use("background.highlight", "Highlighted text", "deep orange"),
         ),
         "Borders": (
             Use("border.separator", "Separators between panes", "gutter"),
@@ -58,7 +58,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("text.on_accent", "Text on an accent background", "bg"),
             Use("text.link", "Links", "bright cyan"),
             Use("text.url", "URLs", "bright blue"),
-            Use("text.tag", "Tags and pills", "bright green"),
+            Use("text.tag", "Tags and pills", "bright cyan"),
             Use("text.directory", "Directories and folders", "normal blue"),
         ),
         "Status": (
@@ -116,7 +116,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("markup.list", "List markers", "normal cyan"),
             Use("markup.task_done", "Checked task", "normal green"),
             Use("markup.task_open", "Open task", "normal blue"),
-            Use("markup.quote", "Quote borders", "deep cyan"),
+            Use("markup.quote", "Quote borders", "normal cyan"),
         ),
     },
     "Version control": {
