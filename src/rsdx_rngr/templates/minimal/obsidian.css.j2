@@ -1,4 +1,4 @@
-{%- from "minimal/_scheme.css.j2" import palette_variables, scheme -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping -%}
 /*
 rsdx-rngr color system for Obsidian, on top of the Minimal theme.
 generated file. do not edit by hand.
@@ -9,6 +9,9 @@ generated file. do not edit by hand.
 
 Each variant sets the Minimal background contrast too, so the Minimal contrast
 setting does not change these colors. Pick sknt or sxbx for high contrast.
+
+Other CSS can read the --rsdx-* tokens: the 10 roles, such as --rsdx-comment,
+and the accents, such as --rsdx-normal-green. They follow the selected variant.
 */
 
 /* @settings
@@ -33,26 +36,32 @@ settings:
 {%- endfor %}
 
 */
-
-body {
-    {{- palette_variables(system) }}
-}
 {% for codename, variant in system.variants.items() %}
 {%- set mode = variant.config.polarity %}
-{%- set selector = ".theme-" ~ mode ~ ".rsdx-rngr-" ~ mode ~ "-" ~ codename %}
-{{ selector }},
-{%- for modifier in modifiers[mode] %}
-{{ selector }}.minimal-{{ mode }}-{{ modifier }}{{ "," if not loop.last else " {" }}
-{%- endfor %}
-    {{- scheme(variant, system) }}
-}
-{%- set tint = system.palette.yellow[variant.config.bg_idx].hex %}
-{{ selector }} .is-flashing,
-{{ selector }} .search-result-file-matched-text {
-    background-color: var(--color-yellow);
-    color: {{ tint }};
+.theme-{{ mode }}.rsdx-rngr-{{ mode }}-{{ codename }} {
+    {{- tokens(variant, system) }}
 }
 {% endfor %}
+/*
+The Minimal variables read the tokens. Each selector carries the Minimal
+contrast classes, so it outranks the Minimal color schemes.
+*/
+{%- for mode in ("dark", "light") %}
+{%- set selector = "body.theme-" ~ mode ~ "[class*=\"rsdx-rngr-" ~ mode ~ "-\"]" %}
+{{ selector }},
+{%- for modifier in modifiers[mode] %}
+{{ selector }}.minimal-{{ mode }}-{{ modifier }}{{ "," if not (loop.last and mode == "light") else " {" }}
+{%- endfor %}
+{%- endfor %}
+    {{- mapping() }}
+}
+
+body[class*="rsdx-rngr-"] .is-flashing,
+body[class*="rsdx-rngr-"] .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: var(--rsdx-flash-fg);
+}
+
 /*
 The sidebars, the tabs, the ribbon, and the status bar take the sidebar
 background, so the editor stands out from the frame around it.

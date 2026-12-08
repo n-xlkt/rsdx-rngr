@@ -1,18 +1,18 @@
-{%- from "minimal/_scheme.css.j2" import palette_variables, scheme -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping -%}
 /*
 rsdx-rngr color system for Obsidian Publish, on top of Minimal Publish.
 generated block. do not edit by hand.
 
 Publish has one dark mode and one light mode. Dark uses {{ variants.dark }}, and light
 uses {{ variants.light }}. Put this block in publish.css, before the rules that read
-these variables.
+these variables. Other rules can read the --rsdx-* tokens.
 */
-
-body {
-    {{- palette_variables(system) }}
-}
 {% for mode in ("dark", "light") %}
 .theme-{{ mode }} {
-    {{- scheme(system.variants[variants[mode]], system) }}
+    {{- tokens(system.variants[variants[mode]], system) }}
 }
-{% endfor -%}
+{% endfor %}
+.theme-dark,
+.theme-light {
+    {{- mapping() }}
+}

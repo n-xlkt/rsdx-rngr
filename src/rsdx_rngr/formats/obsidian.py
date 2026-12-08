@@ -10,8 +10,8 @@ from rsdx_rngr.formats import _environment
 
 NAME = "obsidian"
 
-# Minimal adds these classes for its background-contrast setting. Each variant
-# covers them, so that setting cannot override the variant colors.
+# Minimal adds these classes for its background-contrast setting. The mapping
+# block covers them, so that setting cannot override the variant colors.
 _MODIFIERS = {
     "dark": ("tonal", "contrast", "black"),
     "light": ("tonal", "contrast", "white"),
