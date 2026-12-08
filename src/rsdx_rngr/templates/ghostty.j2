@@ -1,0 +1,31 @@
+# rsdx-rngr color system
+# variant: {{ variant_name }}
+# generated file. do not edit by hand.
+#
+# Put this file in ~/.config/ghostty/themes/, then set `theme` to its name.
+# The cursor and the selection follow the Neovim port: the cursor is the
+# foreground on the background, and the selection is deep green.
+
+background = {{ palette.primary_background }}
+foreground = {{ palette.primary_foreground }}
+cursor-color = {{ variant.roles.fg.hex }}
+cursor-text = {{ variant.roles.bg.hex }}
+selection-background = {{ variant.accents.deep.green }}
+selection-foreground = {{ variant.roles.fg.hex }}
+
+palette = 0={{ palette.normal_black }}
+palette = 1={{ palette.normal_red }}
+palette = 2={{ palette.normal_green }}
+palette = 3={{ palette.normal_yellow }}
+palette = 4={{ palette.normal_blue }}
+palette = 5={{ palette.normal_magenta }}
+palette = 6={{ palette.normal_cyan }}
+palette = 7={{ palette.normal_white }}
+palette = 8={{ palette.bright_black }}
+palette = 9={{ palette.bright_red }}
+palette = 10={{ palette.bright_green }}
+palette = 11={{ palette.bright_yellow }}
+palette = 12={{ palette.bright_blue }}
+palette = 13={{ palette.bright_magenta }}
+palette = 14={{ palette.bright_cyan }}
+palette = 15={{ palette.bright_white }}

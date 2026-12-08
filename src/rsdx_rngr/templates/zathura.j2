@@ -1,0 +1,45 @@
+# rsdx-rngr color system
+# variant: {{ variant_name }}
+# generated file. do not edit by hand.
+#
+# Load it from zathurarc with `include <path to this file>`.
+
+set default-bg              "{{ variant.roles.bg.hex }}"
+set default-fg              "{{ variant.roles.fg.hex }}"
+
+set statusbar-bg            "{{ variant.roles.subtle_bg.hex }}"
+set statusbar-fg            "{{ variant.roles.dim_fg.hex }}"
+set inputbar-bg             "{{ variant.roles.bg.hex }}"
+set inputbar-fg             "{{ variant.roles.fg.hex }}"
+
+set notification-bg         "{{ variant.roles.subtle_bg.hex }}"
+set notification-fg         "{{ variant.roles.dim_fg.hex }}"
+set notification-error-bg   "{{ variant.accents.deep.red }}"
+set notification-error-fg   "{{ variant.accents.bright.red }}"
+set notification-warning-bg "{{ variant.accents.deep.yellow }}"
+set notification-warning-fg "{{ variant.accents.bright.yellow }}"
+
+set highlight-color         "rgba({{ variant.accents.normal.yellow | rgb }},0.40)"
+set highlight-active-color  "rgba({{ variant.accents.normal.orange | rgb }},0.65)"
+set highlight-fg            "{{ variant.roles.bg.hex }}"
+
+set completion-bg           "{{ variant.roles.subtle_bg.hex }}"
+set completion-fg           "{{ variant.roles.fg.hex }}"
+set completion-group-bg     "{{ variant.roles.bg.hex }}"
+set completion-group-fg     "{{ variant.roles.comment.hex }}"
+set completion-highlight-bg "{{ variant.accents.normal.blue }}"
+set completion-highlight-fg "{{ variant.roles.bg.hex }}"
+
+set index-bg                "{{ variant.roles.bg.hex }}"
+set index-fg                "{{ variant.roles.fg.hex }}"
+set index-active-bg         "{{ variant.accents.normal.blue }}"
+set index-active-fg         "{{ variant.roles.bg.hex }}"
+
+set recolor-darkcolor       "{{ variant.roles.fg.hex }}"
+set recolor-lightcolor      "{{ variant.roles.bg.hex }}"
+set render-loading-bg       "{{ variant.roles.subtle_bg.hex }}"
+set render-loading-fg       "{{ variant.roles.comment.hex }}"
+
+set signature-success-color "{{ variant.accents.normal.green }}"
+set signature-warning-color "{{ variant.accents.normal.yellow }}"
+set signature-error-color   "{{ variant.accents.normal.red }}"

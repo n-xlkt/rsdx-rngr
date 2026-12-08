@@ -15,6 +15,14 @@ _ENVIRONMENT = Environment(
 )
 
 
+def _rgb(hex_color: str) -> str:
+    """Return `#rrggbb` as `r,g,b`, for a format that wants rgba()."""
+    return ",".join(str(int(hex_color[i : i + 2], 16)) for i in (1, 3, 5))
+
+
+_ENVIRONMENT.filters["rgb"] = _rgb
+
+
 def render(template_name: str, **context: object) -> str:
     """Return one rendered template."""
     return _ENVIRONMENT.get_template(template_name).render(**context)

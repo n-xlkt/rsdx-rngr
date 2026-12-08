@@ -1,0 +1,41 @@
+---Variant configurations, generated from the factory rules.
+---
+---Do not edit by hand. The factory derives every index from a contrast tier and
+---a polarity, so a light variant is always the exact mirror of its dark partner,
+---and the bright accent always holds more contrast than the normal accent.
+---
+---Source: rsdx-rngr/src/rsdx_rngr/rules.py
+
+---@class RsdxVariantConfig
+---@field contrast 'high'|'mid'|'low'
+---@field polarity 'dark'|'light'
+---@field bg_family string
+---@field bg_idx integer
+---@field fg_family string
+---@field fg_idx integer
+---@field normal_idx integer
+---@field bright_idx integer
+
+local M = {}
+
+---@type table<string, RsdxVariantConfig>
+M.configs = {
+{%- for codename, variant in system.variants.items() %}
+{%- set c = variant.config %}
+  {{ codename }} = { contrast = '{{ c.contrast }}', polarity = '{{ c.polarity }}', bg_family = '{{ c.bg_family }}', bg_idx = {{ c.bg_idx }}, fg_family = '{{ c.fg_family }}', fg_idx = {{ c.fg_idx }}, normal_idx = {{ c.normal_idx }}, bright_idx = {{ c.bright_idx }} },
+{%- endfor %}
+}
+
+M.default = '{{ system.default }}'
+
+---@type table<string, string>
+M.aliases = {
+{%- for alias, codename in system.aliases.items() %}
+  ['{{ alias }}'] = '{{ codename }}',
+{%- endfor %}
+}
+
+M.SHADES_PER_FAMILY = {{ system.palette.gray | length }}
+M.LAST_SHADE = M.SHADES_PER_FAMILY - 1
+
+return M
