@@ -41,10 +41,10 @@ jobs:
             'from rsdx_rngr.cli import FORMATTERS; print(" ".join(sorted(FORMATTERS)))')
           test -n "$formats"
           for format in $formats; do uv run rsdx-rngr --format "$format"; done
-          uv run python .github/scripts/sync-readme.py
+          uv run python .github/scripts/sync-docs.py
           # porcelain, not diff. A new format writes an untracked directory,
           # and git diff cannot see one.
-          dirty=$(git status --porcelain dist/ README.md)
+          dirty=$(git status --porcelain dist/ README.md docs/usage.md)
           if [ -n "$dirty" ]; then echo "$dirty"; exit 1; fi
       - name: the command works outside the repository
         run: |
