@@ -48,6 +48,8 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
         "Borders": (
             Use("border.separator", "Separators between panes", "gutter"),
             Use("border.popup", "Popup borders", "normal cyan"),
+            Use("border.hover", "Borders under the pointer", "conceal"),
+            Use("border.focus", "Focused borders", "bright green"),
         ),
         "Typography": (
             Use("text.body", "Body copy", "fg"),
@@ -56,7 +58,13 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("text.subtle", "Subtle text", "comment"),
             Use("text.faint", "Faint text: line numbers, hidden characters", "conceal"),
             Use("text.on_accent", "Text on an accent background", "bg"),
+            Use(
+                "text.on_bright",
+                "Text on a bright background, such as the current search match",
+                "gutter",
+            ),
             Use("text.link", "Links", "bright cyan"),
+            Use("text.link_hover", "Links under the pointer", "normal cyan"),
             Use("text.url", "URLs", "bright blue"),
             Use("text.tag", "Tags and pills", "bright cyan"),
             Use("text.directory", "Directories and folders", "normal blue"),
@@ -71,6 +79,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
         ),
         "Controls": (
             Use("control.accent", "Buttons, checkboxes, toggles", "normal green"),
+            Use("control.accent_hover", "Controls under the pointer", "soft green"),
             Use("control.cursor", "Cursor", "fg"),
             Use("control.cursor_text", "Text under the cursor", "bg"),
         ),

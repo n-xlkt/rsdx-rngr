@@ -1293,6 +1293,14 @@
           "color": "deep green",
           "hex": "#799673"
         },
+        "border.focus": {
+          "color": "bright green",
+          "hex": "#3a4e35"
+        },
+        "border.hover": {
+          "color": "conceal",
+          "hex": "#577251"
+        },
         "border.popup": {
           "color": "normal cyan",
           "hex": "#3c746f"
@@ -1304,6 +1312,10 @@
         "control.accent": {
           "color": "normal green",
           "hex": "#577251"
+        },
+        "control.accent_hover": {
+          "color": "soft green",
+          "hex": "#799673"
         },
         "control.cursor": {
           "color": "fg",
@@ -1497,9 +1509,17 @@
           "color": "bright cyan",
           "hex": "#26504c"
         },
+        "text.link_hover": {
+          "color": "normal cyan",
+          "hex": "#3c746f"
+        },
         "text.on_accent": {
           "color": "bg",
           "hex": "#bcd2b7"
+        },
+        "text.on_bright": {
+          "color": "gutter",
+          "hex": "#799673"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -1699,6 +1719,14 @@
           "color": "deep green",
           "hex": "#3a4e35"
         },
+        "border.focus": {
+          "color": "bright green",
+          "hex": "#a1b99c"
+        },
+        "border.hover": {
+          "color": "conceal",
+          "hex": "#656b64"
+        },
         "border.popup": {
           "color": "normal cyan",
           "hex": "#609893"
@@ -1710,6 +1738,10 @@
         "control.accent": {
           "color": "normal green",
           "hex": "#799673"
+        },
+        "control.accent_hover": {
+          "color": "soft green",
+          "hex": "#577251"
         },
         "control.cursor": {
           "color": "fg",
@@ -1903,9 +1935,17 @@
           "color": "bright cyan",
           "hex": "#8fbbb7"
         },
+        "text.link_hover": {
+          "color": "normal cyan",
+          "hex": "#609893"
+        },
         "text.on_accent": {
           "color": "bg",
           "hex": "#262a25"
+        },
+        "text.on_bright": {
+          "color": "gutter",
+          "hex": "#444943"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -2105,6 +2145,14 @@
           "color": "deep green",
           "hex": "#1e2e1b"
         },
+        "border.focus": {
+          "color": "bright green",
+          "hex": "#bcd2b7"
+        },
+        "border.hover": {
+          "color": "conceal",
+          "hex": "#30342f"
+        },
         "border.popup": {
           "color": "normal cyan",
           "hex": "#8fbbb7"
@@ -2116,6 +2164,10 @@
         "control.accent": {
           "color": "normal green",
           "hex": "#a1b99c"
+        },
+        "control.accent_hover": {
+          "color": "soft green",
+          "hex": "#799673"
         },
         "control.cursor": {
           "color": "fg",
@@ -2309,9 +2361,17 @@
           "color": "bright cyan",
           "hex": "#abd4d0"
         },
+        "text.link_hover": {
+          "color": "normal cyan",
+          "hex": "#8fbbb7"
+        },
         "text.on_accent": {
           "color": "bg",
           "hex": "#0b0f0a"
+        },
+        "text.on_bright": {
+          "color": "gutter",
+          "hex": "#262a25"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -2511,6 +2571,14 @@
           "color": "deep green",
           "hex": "#cadec6"
         },
+        "border.focus": {
+          "color": "bright green",
+          "hex": "#273823"
+        },
+        "border.hover": {
+          "color": "conceal",
+          "hex": "#c6cdc5"
+        },
         "border.popup": {
           "color": "normal cyan",
           "hex": "#26504c"
@@ -2522,6 +2590,10 @@
         "control.accent": {
           "color": "normal green",
           "hex": "#3a4e35"
+        },
+        "control.accent_hover": {
+          "color": "soft green",
+          "hex": "#577251"
         },
         "control.cursor": {
           "color": "fg",
@@ -2715,9 +2787,17 @@
           "color": "bright cyan",
           "hex": "#133a37"
         },
+        "text.link_hover": {
+          "color": "normal cyan",
+          "hex": "#26504c"
+        },
         "text.on_accent": {
           "color": "bg",
           "hex": "#f6fcf5"
+        },
+        "text.on_bright": {
+          "color": "gutter",
+          "hex": "#d3d9d2"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -2917,6 +2997,14 @@
           "color": "deep green",
           "hex": "#577251"
         },
+        "border.focus": {
+          "color": "bright green",
+          "hex": "#a1b99c"
+        },
+        "border.hover": {
+          "color": "conceal",
+          "hex": "#799673"
+        },
         "border.popup": {
           "color": "normal cyan",
           "hex": "#609893"
@@ -2928,6 +3016,10 @@
         "control.accent": {
           "color": "normal green",
           "hex": "#799673"
+        },
+        "control.accent_hover": {
+          "color": "soft green",
+          "hex": "#577251"
         },
         "control.cursor": {
           "color": "fg",
@@ -3121,9 +3213,17 @@
           "color": "bright cyan",
           "hex": "#8fbbb7"
         },
+        "text.link_hover": {
+          "color": "normal cyan",
+          "hex": "#609893"
+        },
         "text.on_accent": {
           "color": "bg",
           "hex": "#273823"
+        },
+        "text.on_bright": {
+          "color": "gutter",
+          "hex": "#577251"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -3323,6 +3423,14 @@
           "color": "deep green",
           "hex": "#a1b99c"
         },
+        "border.focus": {
+          "color": "bright green",
+          "hex": "#3a4e35"
+        },
+        "border.hover": {
+          "color": "conceal",
+          "hex": "#888e87"
+        },
         "border.popup": {
           "color": "normal cyan",
           "hex": "#3c746f"
@@ -3334,6 +3442,10 @@
         "control.accent": {
           "color": "normal green",
           "hex": "#577251"
+        },
+        "control.accent_hover": {
+          "color": "soft green",
+          "hex": "#799673"
         },
         "control.cursor": {
           "color": "fg",
@@ -3527,9 +3639,17 @@
           "color": "bright cyan",
           "hex": "#26504c"
         },
+        "text.link_hover": {
+          "color": "normal cyan",
+          "hex": "#3c746f"
+        },
         "text.on_accent": {
           "color": "bg",
           "hex": "#d3d9d2"
+        },
+        "text.on_bright": {
+          "color": "gutter",
+          "hex": "#adb3ac"
         },
         "text.secondary": {
           "color": "dim_fg",
