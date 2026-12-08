@@ -52,8 +52,19 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("border.focus", "Focused borders", "bright green"),
         ),
         "Typography": (
+            Use(
+                "text.pane_title",
+                "The title of a pane or a floating window",
+                "bright_fg",
+            ),
             Use("text.body", "Body copy", "fg"),
             Use("text.secondary", "Text in a secondary pane", "dim_fg"),
+            Use(
+                "text.nav_minor",
+                "Secondary navigation on the bg background,"
+                " such as the outline of a page",
+                "muted_fg",
+            ),
             Use("text.title", "Titles", "normal cyan"),
             Use("text.subtle", "Subtle text", "comment"),
             Use("text.faint", "Faint text: line numbers, hidden characters", "conceal"),

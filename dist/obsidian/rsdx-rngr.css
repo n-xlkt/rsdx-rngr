@@ -502,6 +502,7 @@ body.theme-light[class*="rsdx-rngr-light-"].minimal-light-white {
     --text-on-accent: var(--rsdx-bg);
     --caret-color: var(--rsdx-fg);
     --nav-item-color: var(--rsdx-dim-fg);
+    --nav-item-color-hover: var(--rsdx-normal-blue);
     --nav-item-color-active: var(--rsdx-bright-magenta);
     --minimal-tab-text-color: var(--rsdx-dim-fg);
     --status-bar-text-color: var(--rsdx-dim-fg);
