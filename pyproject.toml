@@ -101,7 +101,12 @@ layers = ["rsdx_rngr.cli", "rsdx_rngr.formats", "rsdx_rngr.core"]
 [[tool.importlinter.contracts]]
 name = "The domain imports nothing that performs I/O"
 type = "forbidden"
-source_modules = ["rsdx_rngr.core", "rsdx_rngr.names", "rsdx_rngr.rules"]
+source_modules = [
+    "rsdx_rngr.core",
+    "rsdx_rngr.names",
+    "rsdx_rngr.rules",
+    "rsdx_rngr.usage",
+]
 forbidden_modules = [
     "argparse",
     "io",
@@ -123,7 +128,7 @@ testpaths = ["tests"]
 
 [tool.coverage.run]
 # The domain only. The adapters are covered by golden files.
-source = ["rsdx_rngr.core", "rsdx_rngr.names", "rsdx_rngr.rules"]
+source = ["rsdx_rngr.core", "rsdx_rngr.names", "rsdx_rngr.rules", "rsdx_rngr.usage"]
 
 [tool.coverage.report]
 fail_under = 100

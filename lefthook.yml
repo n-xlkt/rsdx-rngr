@@ -58,7 +58,8 @@ pre-push:
     audit:
       run: uv run pip-audit --skip-editable
     generated-output-is-current:
-      # dist/ and the README palette must match the rules on every push. The format list comes from the
+      # dist/ and the generated tables in the documents must match the rules on
+      # every push. The format list comes from the
       # registry, and the check reads porcelain because a new format writes an
       # untracked directory that git diff cannot see.
       run: |
@@ -66,6 +67,6 @@ pre-push:
           'from rsdx_rngr.cli import FORMATTERS; print(" ".join(sorted(FORMATTERS)))')
         test -n "$formats"
         for format in $formats; do uv run rsdx-rngr --format "$format" >/dev/null; done
-        uv run python .github/scripts/sync-readme.py
-        dirty=$(git status --porcelain dist/ README.md)
+        uv run python .github/scripts/sync-docs.py
+        dirty=$(git status --porcelain dist/ README.md docs/usage.md)
         if [ -n "$dirty" ]; then echo "$dirty"; exit 1; fi

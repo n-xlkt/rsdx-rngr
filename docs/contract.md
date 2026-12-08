@@ -69,12 +69,14 @@ background. The polarity gives the sign of each step.
 - The file holds `schema_version`, `families`, `palette`, `variants`, `default`,
   and `aliases`.
 - Each swatch holds its `shade`, `hex`, `name`, and `oklch` coordinates.
-- Each variant holds its `config`, its 16 `terminal` colors, its `roles`, and its
-  `accents`.
+- Each variant holds its `config`, its 16 `terminal` colors, its `roles`, its
+  `accents`, and its `usage`.
 - `accents` holds 4 tiers. Each tier gives one hex color for each family:
   - `normal` and `bright` sit at the accent indices.
   - `soft` sits 1 step past `normal`, toward the background.
   - `deep` sits at the `gutter` shade, for a tinted background.
+- `usage` holds one entry for each row of [usage.md](usage.md): its `color`, as
+  a role or a tier and a family, and its `hex` value.
 
 ## The CSS tokens
 
@@ -114,6 +116,7 @@ A test holds each one.
 | Item | Reason |
 | --- | --- |
 | The 10 role names and offsets | The role set can change before `v1.0.0`. |
+| The usage guide | Its rows record design choices, and they can change. |
 | The `--rsdx-*` token names | They follow the role names. |
 | The JSON export format | `schema_version` increases when the format changes. |
 | Any `rsdx_rngr.*` import path | Consume the JSON export or the generated files. |
