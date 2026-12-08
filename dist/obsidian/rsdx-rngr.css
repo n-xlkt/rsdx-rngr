@@ -111,8 +111,6 @@ settings:
     --rsdx-normal-blue-rgb: 149,182,204;
     --rsdx-normal-magenta-rgb: 173,174,207;
     --rsdx-normal-pink-rgb: 196,166,191;
-    --rsdx-sidebar: #131712;
-    --rsdx-flash-fg: #181610;
     --rsdx-base-h: 108;
     --rsdx-base-s: 20%;
     --rsdx-base-l: 4.9%;
@@ -177,8 +175,6 @@ settings:
     --rsdx-normal-blue-rgb: 45,76,94;
     --rsdx-normal-magenta-rgb: 68,68,97;
     --rsdx-normal-pink-rgb: 87,62,83;
-    --rsdx-sidebar: #eef4ec;
-    --rsdx-flash-fg: #f5f2e9;
     --rsdx-base-h: 111.43;
     --rsdx-base-s: 53.85%;
     --rsdx-base-l: 97.45%;
@@ -243,8 +239,6 @@ settings:
     --rsdx-normal-blue-rgb: 104,146,172;
     --rsdx-normal-magenta-rgb: 135,136,176;
     --rsdx-normal-pink-rgb: 162,127,157;
-    --rsdx-sidebar: #162313;
-    --rsdx-flash-fg: #302810;
     --rsdx-base-h: 108;
     --rsdx-base-s: 6.33%;
     --rsdx-base-l: 15.49%;
@@ -309,8 +303,6 @@ settings:
     --rsdx-normal-blue-rgb: 70,111,135;
     --rsdx-normal-magenta-rgb: 100,100,139;
     --rsdx-normal-pink-rgb: 126,92,120;
-    --rsdx-sidebar: #d8ebd4;
-    --rsdx-flash-fg: #e1d7ba;
     --rsdx-base-h: 111.43;
     --rsdx-base-s: 8.43%;
     --rsdx-base-l: 83.73%;
@@ -375,8 +367,6 @@ settings:
     --rsdx-normal-blue-rgb: 104,146,172;
     --rsdx-normal-magenta-rgb: 135,136,176;
     --rsdx-normal-pink-rgb: 162,127,157;
-    --rsdx-sidebar: #1e2e1b;
-    --rsdx-flash-fg: #3b3217;
     --rsdx-base-h: 108.57;
     --rsdx-base-s: 23.08%;
     --rsdx-base-l: 17.84%;
@@ -441,8 +431,6 @@ settings:
     --rsdx-normal-blue-rgb: 70,111,135;
     --rsdx-normal-magenta-rgb: 100,100,139;
     --rsdx-normal-pink-rgb: 126,92,120;
-    --rsdx-sidebar: #cadec6;
-    --rsdx-flash-fg: #d5caab;
     --rsdx-base-h: 108.89;
     --rsdx-base-s: 23.08%;
     --rsdx-base-l: 77.06%;
@@ -488,33 +476,100 @@ body.theme-light[class*="rsdx-rngr-light-"].minimal-light-white {
     --color-pink-rgb: var(--rsdx-normal-pink-rgb);
 
     --bg1: var(--rsdx-bg);
-    --bg2: var(--rsdx-sidebar);
+    --bg2: var(--rsdx-subtle-bg);
     --bg3: var(--rsdx-gutter);
-    --ui1: var(--rsdx-deep-green);
-    --ui2: var(--rsdx-deep-cyan);
-    --ui3: var(--rsdx-deep-blue);
+    --ui1: var(--rsdx-gutter);
+    --ui2: var(--rsdx-conceal);
+    --ui3: var(--rsdx-bright-green);
     --tx1: var(--rsdx-fg);
     --tx2: var(--rsdx-comment);
-    --tx3: var(--rsdx-soft-gray);
-    --tx4: var(--rsdx-bright-green);
-    --ax1: var(--rsdx-normal-blue);
-    --ax2: var(--rsdx-soft-blue);
-    --ax3: var(--rsdx-normal-magenta);
-    --ax4: var(--rsdx-soft-magenta);
-    --hl1: rgba(var(--rsdx-normal-yellow-rgb), 0.35);
-    --hl2: rgba(var(--rsdx-normal-orange-rgb), 0.35);
-    --tag-color: var(--ax1);
+    --tx3: var(--rsdx-conceal);
+    --tx4: var(--rsdx-normal-red);
+    --ax1: var(--rsdx-bright-cyan);
+    --ax2: var(--rsdx-normal-cyan);
+    --ax3: var(--rsdx-normal-green);
+    --ax4: var(--rsdx-soft-green);
+    --hl1: var(--rsdx-deep-green);
+    --hl2: var(--rsdx-deep-orange);
+
+    --link-color: var(--rsdx-bright-cyan);
+    --link-color-hover: var(--rsdx-normal-cyan);
+    --link-external-color: var(--rsdx-bright-blue);
+    --link-external-color-hover: var(--rsdx-normal-cyan);
+    --tag-color: var(--rsdx-bright-cyan);
+    --tag-color-hover: var(--rsdx-normal-cyan);
+    --interactive-accent-hover: var(--rsdx-soft-green);
+    --text-on-accent: var(--rsdx-bg);
+    --caret-color: var(--rsdx-fg);
+    --nav-item-color: var(--rsdx-dim-fg);
+    --status-bar-text-color: var(--rsdx-dim-fg);
+    --list-marker-color: var(--rsdx-normal-cyan);
+    --checkbox-border-color: var(--rsdx-normal-blue);
+    --blockquote-border-color: var(--rsdx-normal-cyan);
+    --menu-background: var(--rsdx-subtle-bg);
+    --suggestion-background: var(--rsdx-subtle-bg);
+    --modal-background: var(--rsdx-gutter);
+    --prompt-background: var(--rsdx-gutter);
+    --menu-border-color: var(--rsdx-normal-cyan);
+    --modal-border-color: var(--rsdx-normal-cyan);
+    --prompt-border-color: var(--rsdx-normal-cyan);
+    --text-error: var(--rsdx-bright-red);
+    --text-warning: var(--rsdx-bright-yellow);
+    --text-success: var(--rsdx-bright-green);
+
+    --code-normal: var(--rsdx-normal-red);
+    --code-comment: var(--rsdx-comment);
+    --code-keyword: var(--rsdx-normal-green);
+    --code-string: var(--rsdx-normal-red);
+    --code-value: var(--rsdx-normal-orange);
+    --code-function: var(--rsdx-normal-cyan);
+    --code-property: var(--rsdx-bright-cyan);
+    --code-operator: var(--rsdx-normal-blue);
+    --code-punctuation: var(--rsdx-muted-fg);
+    --code-tag: var(--rsdx-bright-green);
+    --code-important: var(--rsdx-normal-pink);
 }
 
-body[class*="rsdx-rngr-"] .is-flashing,
-body[class*="rsdx-rngr-"] .search-result-file-matched-text {
-    background-color: var(--color-yellow);
-    color: var(--rsdx-flash-fg);
+body.colorful-headings[class*="rsdx-rngr-"] {
+    --h1-color: var(--rsdx-normal-red);
+    --h2-color: var(--rsdx-normal-orange);
+    --h3-color: var(--rsdx-normal-yellow);
+    --h4-color: var(--rsdx-normal-green);
+    --h5-color: var(--rsdx-normal-cyan);
+    --h6-color: var(--rsdx-normal-blue);
+    --inline-title-color: var(--rsdx-normal-cyan);
 }
 
 /*
-The sidebars, the tabs, the ribbon, and the status bar take the sidebar
-background, so the editor stands out from the frame around it.
+Search matches and the current match take their rows from the usage guide, so
+they stay apart from highlighted text. Folder names take the directory row.
+Each selector matches the strength of the Minimal scheme rules, so a scheme
+rule for the same element cannot win.
+*/
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .search-result-file-matched-text,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .cm-searchMatch {
+    background-color: var(--rsdx-deep-yellow);
+}
+
+/*
+Obsidian paints the flash from --highlight-background, with !important and a
+blend mode, so this rule sets the variable and turns the blend off.
+*/
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .is-flashing,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .cm-searchMatch-selected {
+    --highlight-background: var(--rsdx-bright-orange);
+    --highlight-mix-blend-mode: normal;
+    background-color: var(--rsdx-bright-orange);
+    color: var(--rsdx-gutter);
+}
+
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .nav-folder-title {
+    color: var(--rsdx-normal-blue);
+}
+
+/*
+The sidebars, the tabs, the ribbon, and the status bar are secondary panes, so
+they take the secondary-pane background.
 */
 body[class*="rsdx-rngr-"] .status-bar,
 body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left,
