@@ -36,7 +36,7 @@ The command works from any directory.
 | JSON palette export | available |
 | Macchina | available |
 | Neovim | data files available; the colorscheme is [rsdx-rngr.nvim](https://github.com/n-xlkt/rsdx-rngr.nvim) |
-| Obsidian, on the Minimal theme | available: one snippet with all six variants |
+| Obsidian, on the Minimal theme | available: one snippet with all six variants and `--rsdx-*` tokens |
 | Obsidian Publish, on Minimal Publish | available: `sknt` for dark, `sxbx` for light |
 | Slack | available |
 | Zathura | available |

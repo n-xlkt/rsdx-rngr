@@ -1,58 +1,74 @@
-{#- The Minimal variables for one variant. The Obsidian and Publish themes share it. -#}
-{%- macro palette_variables(system) %}
-{%- for family in system.families %}
-{%- for swatch in system.palette[family] %}
-    --rsdx-{{ family }}-{{ swatch.shade }}: {{ swatch.hex }}; /* {{ swatch.name }} */
-    --rsdx-{{ family }}-{{ swatch.shade }}-rgb: {{ swatch.hex | rgb }};
-{%- endfor %}
-{%- endfor %}
-{%- endmacro %}
+{#- The Obsidian and Publish themes share these macros. -#}
 
-{%- macro scheme(variant, system) %}
+{#- The tokens for one variant. Other CSS can read them too, and they follow
+    the selected variant. -#}
+{%- macro tokens(variant, system) %}
 {%- set r = variant.roles %}
 {%- set a = variant.accents %}
 {%- set base = r.bg.hex | hsl %}
 {%- set accent = a.normal.green | hsl %}
-{%- set sidebar = system.palette.green[(r.deeper_bg.shade | int) // 100].hex %}
-    --base-h: {{ base[0] }};
-    --base-s: {{ base[1] }};
-    --base-l: {{ base[2] }};
-    --accent-h: {{ accent[0] }};
-    --accent-s: {{ accent[1] }};
-    --accent-l: {{ accent[2] }};
+{%- for role, swatch in r.items() %}
+    --rsdx-{{ role | replace("_", "-") }}: {{ swatch.hex }};
+{%- endfor %}
+{%- for tier, families in a.items() %}
+{%- for family, hex in families.items() %}
+    --rsdx-{{ tier }}-{{ family }}: {{ hex }};
+{%- endfor %}
+{%- endfor %}
+{%- for family in ("red", "orange", "yellow", "green", "cyan", "blue", "magenta", "pink") %}
+    --rsdx-normal-{{ family }}-rgb: {{ a.normal[family] | rgb }};
+{%- endfor %}
+    --rsdx-sidebar: {{ system.palette.green[(r.deeper_bg.shade | int) // 100].hex }};
+    --rsdx-flash-fg: {{ system.palette.yellow[variant.config.bg_idx].hex }};
+    --rsdx-base-h: {{ base[0] }};
+    --rsdx-base-s: {{ base[1] }};
+    --rsdx-base-l: {{ base[2] }};
+    --rsdx-accent-h: {{ accent[0] }};
+    --rsdx-accent-s: {{ accent[1] }};
+    --rsdx-accent-l: {{ accent[2] }};
+{%- endmacro %}
 
-    --color-red: {{ a.normal.red }};
-    --color-orange: {{ a.normal.orange }};
-    --color-yellow: {{ a.normal.yellow }};
-    --color-green: {{ a.normal.green }};
-    --color-cyan: {{ a.normal.cyan }};
-    --color-blue: {{ a.normal.blue }};
-    --color-purple: {{ a.normal.magenta }};
-    --color-pink: {{ a.normal.pink }};
-    --color-red-rgb: {{ a.normal.red | rgb }};
-    --color-orange-rgb: {{ a.normal.orange | rgb }};
-    --color-yellow-rgb: {{ a.normal.yellow | rgb }};
-    --color-green-rgb: {{ a.normal.green | rgb }};
-    --color-cyan-rgb: {{ a.normal.cyan | rgb }};
-    --color-blue-rgb: {{ a.normal.blue | rgb }};
-    --color-purple-rgb: {{ a.normal.magenta | rgb }};
-    --color-pink-rgb: {{ a.normal.pink | rgb }};
+{#- The Minimal variables, written once in terms of the tokens. -#}
+{%- macro mapping() %}
+    --base-h: var(--rsdx-base-h);
+    --base-s: var(--rsdx-base-s);
+    --base-l: var(--rsdx-base-l);
+    --accent-h: var(--rsdx-accent-h);
+    --accent-s: var(--rsdx-accent-s);
+    --accent-l: var(--rsdx-accent-l);
 
-    --bg1: {{ r.bg.hex }};
-    --bg2: {{ sidebar }};
-    --bg3: {{ r.gutter.hex }};
-    --ui1: {{ a.deep.green }};
-    --ui2: {{ a.deep.cyan }};
-    --ui3: {{ a.deep.blue }};
-    --tx1: {{ r.fg.hex }};
-    --tx2: {{ r.comment.hex }};
-    --tx3: {{ a.soft.gray }};
-    --tx4: {{ a.bright.green }};
-    --ax1: {{ a.normal.blue }};
-    --ax2: {{ a.soft.blue }};
-    --ax3: {{ a.normal.magenta }};
-    --ax4: {{ a.soft.magenta }};
-    --hl1: rgba({{ a.normal.yellow | rgb }}, 0.35);
-    --hl2: rgba({{ a.normal.orange | rgb }}, 0.35);
+    --color-red: var(--rsdx-normal-red);
+    --color-orange: var(--rsdx-normal-orange);
+    --color-yellow: var(--rsdx-normal-yellow);
+    --color-green: var(--rsdx-normal-green);
+    --color-cyan: var(--rsdx-normal-cyan);
+    --color-blue: var(--rsdx-normal-blue);
+    --color-purple: var(--rsdx-normal-magenta);
+    --color-pink: var(--rsdx-normal-pink);
+    --color-red-rgb: var(--rsdx-normal-red-rgb);
+    --color-orange-rgb: var(--rsdx-normal-orange-rgb);
+    --color-yellow-rgb: var(--rsdx-normal-yellow-rgb);
+    --color-green-rgb: var(--rsdx-normal-green-rgb);
+    --color-cyan-rgb: var(--rsdx-normal-cyan-rgb);
+    --color-blue-rgb: var(--rsdx-normal-blue-rgb);
+    --color-purple-rgb: var(--rsdx-normal-magenta-rgb);
+    --color-pink-rgb: var(--rsdx-normal-pink-rgb);
+
+    --bg1: var(--rsdx-bg);
+    --bg2: var(--rsdx-sidebar);
+    --bg3: var(--rsdx-gutter);
+    --ui1: var(--rsdx-deep-green);
+    --ui2: var(--rsdx-deep-cyan);
+    --ui3: var(--rsdx-deep-blue);
+    --tx1: var(--rsdx-fg);
+    --tx2: var(--rsdx-comment);
+    --tx3: var(--rsdx-soft-gray);
+    --tx4: var(--rsdx-bright-green);
+    --ax1: var(--rsdx-normal-blue);
+    --ax2: var(--rsdx-soft-blue);
+    --ax3: var(--rsdx-normal-magenta);
+    --ax4: var(--rsdx-soft-magenta);
+    --hl1: rgba(var(--rsdx-normal-yellow-rgb), 0.35);
+    --hl2: rgba(var(--rsdx-normal-orange-rgb), 0.35);
     --tag-color: var(--ax1);
 {%- endmacro %}

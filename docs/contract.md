@@ -76,6 +76,18 @@ background. The polarity gives the sign of each step.
   - `soft` sits 1 step past `normal`, toward the background.
   - `deep` sits at the `gutter` shade, for a tinted background.
 
+## The CSS tokens
+
+- The Obsidian snippet and the Publish block set `--rsdx-*` custom properties.
+  Their values follow the selected variant.
+- `--rsdx-<role>` gives each role. A hyphen replaces each underscore, as in
+  `--rsdx-deeper-bg`.
+- `--rsdx-<tier>-<family>` gives each accent, as in `--rsdx-normal-green`.
+- `--rsdx-normal-<family>-rgb` gives the normal accent as 3 numbers for
+  `rgba()`. Gray does not have one.
+- The Minimal variables read these tokens. The other `--rsdx-*` tokens are for
+  the Minimal mapping only. Do not use them.
+
 ## Invariants
 
 A test holds each one.
@@ -102,6 +114,7 @@ A test holds each one.
 | Item | Reason |
 | --- | --- |
 | The 10 role names and offsets | The role set can change before `v1.0.0`. |
+| The `--rsdx-*` token names | They follow the role names. |
 | The JSON export format | `schema_version` increases when the format changes. |
 | Any `rsdx_rngr.*` import path | Consume the JSON export or the generated files. |
 | The exact hex values | A ramp change moves them. |
