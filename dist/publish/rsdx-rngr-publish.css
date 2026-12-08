@@ -190,6 +190,7 @@ these variables. Other rules can read the --rsdx-* tokens.
     --nav-item-color: var(--rsdx-dim-fg);
     --nav-item-color-hover: var(--rsdx-normal-blue);
     --nav-item-color-active: var(--rsdx-bright-magenta);
+    --nav-item-background-active: var(--rsdx-gutter);
     --minimal-tab-text-color: var(--rsdx-dim-fg);
     --status-bar-text-color: var(--rsdx-dim-fg);
     --list-marker-color: var(--rsdx-normal-cyan);
@@ -279,6 +280,16 @@ page title, the site name, and the folders take a hue.
 
 .callout[data-callout="caution"] {
     --callout-color: var(--rsdx-bright-red);
+}
+
+/*
+The current page in the navigation and the current heading in the outline are
+the current item of a list, so they take the selected-item background, as in
+Neovim and in the Obsidian app. Publish sets no background on them.
+*/
+.published-container .nav-view-outer .tree-item-self.mod-active,
+.published-container .outline-view-outer .tree-item-self.mod-active {
+    background-color: var(--rsdx-gutter);
 }
 
 /* A visited link takes the visited-link color, as on the rest of the web. */

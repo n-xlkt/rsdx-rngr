@@ -48,6 +48,16 @@ page title, the site name, and the folders take a hue.
 
 {{ callout_types("") }}
 
+/*
+The current page in the navigation and the current heading in the outline are
+the current item of a list, so they take the selected-item background, as in
+Neovim and in the Obsidian app. Publish sets no background on them.
+*/
+.published-container .nav-view-outer .tree-item-self.mod-active,
+.published-container .outline-view-outer .tree-item-self.mod-active {
+    background-color: {{ "background.selected_item" | token }};
+}
+
 /* A visited link takes the visited-link color, as on the rest of the web. */
 .published-container .markdown-rendered a:visited {
     color: {{ "text.link_visited" | token }};

@@ -36,7 +36,8 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             ),
             Use(
                 "background.selected_item",
-                "Selected item in a list or a menu",
+                "The selected or current item in a list or a menu,"
+                " such as the current page in a navigation",
                 "gutter",
             ),
             Use("background.current_line", "Current line", "subtle_bg"),
