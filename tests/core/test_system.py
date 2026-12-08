@@ -32,6 +32,7 @@ def test_each_variant_holds_its_reductions(codename: str) -> None:
     assert variant["config"] == config
     assert variant["terminal"] == generation.generate_variant_palette(config, palette)
     assert variant["roles"] == generation.generate_roles(config, palette)
+    assert variant["accents"] == generation.generate_accents(config, palette)
 
 
 def test_the_default_and_the_aliases_name_real_variants() -> None:
