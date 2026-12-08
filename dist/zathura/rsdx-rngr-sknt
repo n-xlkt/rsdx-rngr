@@ -5,6 +5,10 @@
 # `rsdx-rngr --install` copies this file to ~/.config/zathura/themes/. Then add
 # `include themes/rsdx-rngr-sknt` to zathurarc.
 
+# Each element color comes from its row in the usage guide, docs/usage.md.
+# Zathura draws a search match as a translucent overlay on the page, so the
+# matches take the family of their row at the normal tier.
+
 set default-bg              "#0b0f0a"
 set default-fg              "#f6fcf5"
 
@@ -13,11 +17,11 @@ set statusbar-fg            "#e0e7df"
 set inputbar-bg             "#0b0f0a"
 set inputbar-fg             "#f6fcf5"
 
-set notification-bg         "#1c211b"
-set notification-fg         "#e0e7df"
-set notification-error-bg   "#392029"
+set notification-bg         "#262a25"
+set notification-fg         "#f6fcf5"
+set notification-error-bg   "#262a25"
 set notification-error-fg   "#e3bfcb"
-set notification-warning-bg "#302810"
+set notification-warning-bg "#262a25"
 set notification-warning-fg "#d5caab"
 
 set highlight-color         "rgba(188,177,143,0.40)"
@@ -25,22 +29,22 @@ set highlight-active-color  "rgba(204,168,153,0.65)"
 set highlight-fg            "#0b0f0a"
 
 set completion-bg           "#1c211b"
-set completion-fg           "#f6fcf5"
+set completion-fg           "#e0e7df"
 set completion-group-bg     "#0b0f0a"
 set completion-group-fg     "#adb3ac"
-set completion-highlight-bg "#95b6cc"
-set completion-highlight-fg "#0b0f0a"
+set completion-highlight-bg "#262a25"
+set completion-highlight-fg "#f6fcf5"
 
 set index-bg                "#0b0f0a"
 set index-fg                "#f6fcf5"
-set index-active-bg         "#95b6cc"
-set index-active-fg         "#0b0f0a"
+set index-active-bg         "#262a25"
+set index-active-fg         "#f6fcf5"
 
 set recolor-darkcolor       "#f6fcf5"
 set recolor-lightcolor      "#0b0f0a"
 set render-loading-bg       "#1c211b"
 set render-loading-fg       "#adb3ac"
 
-set signature-success-color "#a1b99c"
-set signature-warning-color "#bcb18f"
-set signature-error-color   "#cba5b2"
+set signature-success-color "#bcd2b7"
+set signature-warning-color "#d5caab"
+set signature-error-color   "#e3bfcb"

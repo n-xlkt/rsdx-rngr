@@ -5,42 +5,46 @@
 # `rsdx-rngr --install` copies this file to ~/.config/zathura/themes/. Then add
 # `include themes/rsdx-rngr-{{ variant_name }}` to zathurarc.
 
-set default-bg              "{{ variant.roles.bg.hex }}"
-set default-fg              "{{ variant.roles.fg.hex }}"
+# Each element color comes from its row in the usage guide, docs/usage.md.
+# Zathura draws a search match as a translucent overlay on the page, so the
+# matches take the family of their row at the normal tier.
 
-set statusbar-bg            "{{ variant.roles.subtle_bg.hex }}"
-set statusbar-fg            "{{ variant.roles.dim_fg.hex }}"
-set inputbar-bg             "{{ variant.roles.bg.hex }}"
-set inputbar-fg             "{{ variant.roles.fg.hex }}"
+set default-bg              "{{ "background.pane" | use(variant) }}"
+set default-fg              "{{ "text.body" | use(variant) }}"
 
-set notification-bg         "{{ variant.roles.subtle_bg.hex }}"
-set notification-fg         "{{ variant.roles.dim_fg.hex }}"
-set notification-error-bg   "{{ variant.accents.deep.red }}"
-set notification-error-fg   "{{ variant.accents.bright.red }}"
-set notification-warning-bg "{{ variant.accents.deep.yellow }}"
-set notification-warning-fg "{{ variant.accents.bright.yellow }}"
+set statusbar-bg            "{{ "background.secondary" | use(variant) }}"
+set statusbar-fg            "{{ "text.secondary" | use(variant) }}"
+set inputbar-bg             "{{ "background.pane" | use(variant) }}"
+set inputbar-fg             "{{ "text.body" | use(variant) }}"
 
-set highlight-color         "rgba({{ variant.accents.normal.yellow | rgb }},0.40)"
-set highlight-active-color  "rgba({{ variant.accents.normal.orange | rgb }},0.65)"
-set highlight-fg            "{{ variant.roles.bg.hex }}"
+set notification-bg         "{{ "background.raised" | use(variant) }}"
+set notification-fg         "{{ "text.body" | use(variant) }}"
+set notification-error-bg   "{{ "background.raised" | use(variant) }}"
+set notification-error-fg   "{{ "status.error" | use(variant) }}"
+set notification-warning-bg "{{ "background.raised" | use(variant) }}"
+set notification-warning-fg "{{ "status.warning" | use(variant) }}"
 
-set completion-bg           "{{ variant.roles.subtle_bg.hex }}"
-set completion-fg           "{{ variant.roles.fg.hex }}"
-set completion-group-bg     "{{ variant.roles.bg.hex }}"
-set completion-group-fg     "{{ variant.roles.comment.hex }}"
-set completion-highlight-bg "{{ variant.accents.normal.blue }}"
-set completion-highlight-fg "{{ variant.roles.bg.hex }}"
+set highlight-color         "rgba({{ "background.search" | use(variant, "normal") | rgb }},0.40)"
+set highlight-active-color  "rgba({{ "background.current_search" | use(variant, "normal") | rgb }},0.65)"
+set highlight-fg            "{{ "text.on_accent" | use(variant) }}"
 
-set index-bg                "{{ variant.roles.bg.hex }}"
-set index-fg                "{{ variant.roles.fg.hex }}"
-set index-active-bg         "{{ variant.accents.normal.blue }}"
-set index-active-fg         "{{ variant.roles.bg.hex }}"
+set completion-bg           "{{ "background.secondary" | use(variant) }}"
+set completion-fg           "{{ "text.secondary" | use(variant) }}"
+set completion-group-bg     "{{ "background.pane" | use(variant) }}"
+set completion-group-fg     "{{ "text.subtle" | use(variant) }}"
+set completion-highlight-bg "{{ "background.selected_item" | use(variant) }}"
+set completion-highlight-fg "{{ "text.body" | use(variant) }}"
 
-set recolor-darkcolor       "{{ variant.roles.fg.hex }}"
-set recolor-lightcolor      "{{ variant.roles.bg.hex }}"
-set render-loading-bg       "{{ variant.roles.subtle_bg.hex }}"
-set render-loading-fg       "{{ variant.roles.comment.hex }}"
+set index-bg                "{{ "background.pane" | use(variant) }}"
+set index-fg                "{{ "text.body" | use(variant) }}"
+set index-active-bg         "{{ "background.selected_item" | use(variant) }}"
+set index-active-fg         "{{ "text.body" | use(variant) }}"
 
-set signature-success-color "{{ variant.accents.normal.green }}"
-set signature-warning-color "{{ variant.accents.normal.yellow }}"
-set signature-error-color   "{{ variant.accents.normal.red }}"
+set recolor-darkcolor       "{{ "text.body" | use(variant) }}"
+set recolor-lightcolor      "{{ "background.pane" | use(variant) }}"
+set render-loading-bg       "{{ "background.secondary" | use(variant) }}"
+set render-loading-fg       "{{ "text.subtle" | use(variant) }}"
+
+set signature-success-color "{{ "status.success" | use(variant) }}"
+set signature-warning-color "{{ "status.warning" | use(variant) }}"
+set signature-error-color   "{{ "status.error" | use(variant) }}"

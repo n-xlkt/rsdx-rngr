@@ -4,15 +4,14 @@
 #
 # `rsdx-rngr --install` copies this file to ~/.config/ghostty/themes/. Then
 # set `theme = rsdx-rngr-{{ variant_name }}` in the Ghostty config.
-# The cursor and the selection follow the Neovim port: the cursor is the
-# foreground on the background, and the selection is deep green.
+# Each element color comes from its row in the usage guide, docs/usage.md.
 
-background = {{ palette.primary_background }}
-foreground = {{ palette.primary_foreground }}
-cursor-color = {{ variant.roles.fg.hex }}
-cursor-text = {{ variant.roles.bg.hex }}
-selection-background = {{ variant.accents.deep.green }}
-selection-foreground = {{ variant.roles.fg.hex }}
+background = {{ "background.pane" | use(variant) }}
+foreground = {{ "text.body" | use(variant) }}
+cursor-color = {{ "control.cursor" | use(variant) }}
+cursor-text = {{ "control.cursor_text" | use(variant) }}
+selection-background = {{ "background.selection" | use(variant) }}
+selection-foreground = {{ "text.body" | use(variant) }}
 
 palette = 0={{ palette.normal_black }}
 palette = 1={{ palette.normal_red }}

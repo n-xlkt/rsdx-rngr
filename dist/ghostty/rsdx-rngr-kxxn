@@ -4,8 +4,7 @@
 #
 # `rsdx-rngr --install` copies this file to ~/.config/ghostty/themes/. Then
 # set `theme = rsdx-rngr-kxxn` in the Ghostty config.
-# The cursor and the selection follow the Neovim port: the cursor is the
-# foreground on the background, and the selection is deep green.
+# Each element color comes from its row in the usage guide, docs/usage.md.
 
 background = #bcd2b7
 foreground = #273823

@@ -8,9 +8,26 @@
 #   [general]
 #   import = ["~/.config/alacritty/themes/rsdx-rngr-{{ variant_name }}.toml"]
 
+# The element colors come from the usage guide, docs/usage.md.
 [colors.primary]
-background = "{{ palette.primary_background }}"
-foreground = "{{ palette.primary_foreground }}"
+background = "{{ "background.pane" | use(variant) }}"
+foreground = "{{ "text.body" | use(variant) }}"
+
+[colors.cursor]
+text = "{{ "control.cursor_text" | use(variant) }}"
+cursor = "{{ "control.cursor" | use(variant) }}"
+
+[colors.selection]
+text = "{{ "text.body" | use(variant) }}"
+background = "{{ "background.selection" | use(variant) }}"
+
+[colors.search.matches]
+foreground = "{{ "text.body" | use(variant) }}"
+background = "{{ "background.search" | use(variant) }}"
+
+[colors.search.focused_match]
+foreground = "{{ "text.on_bright" | use(variant) }}"
+background = "{{ "background.current_search" | use(variant) }}"
 
 [colors.normal]
 black   = "{{ palette.normal_black }}"
