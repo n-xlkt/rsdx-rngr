@@ -15,7 +15,7 @@
     --rsdx-{{ tier }}-{{ family }}: {{ hex }};
 {%- endfor %}
 {%- endfor %}
-{%- for family in ("red", "orange", "yellow", "green", "cyan", "blue", "magenta", "pink") %}
+{%- for family in system.families %}
     --rsdx-normal-{{ family }}-rgb: {{ a.normal[family] | rgb }};
 {%- endfor %}
     --rsdx-sidebar: {{ system.palette.green[(r.deeper_bg.shade | int) // 100].hex }};

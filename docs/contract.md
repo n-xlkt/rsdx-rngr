@@ -84,7 +84,7 @@ background. The polarity gives the sign of each step.
   `--rsdx-deeper-bg`.
 - `--rsdx-<tier>-<family>` gives each accent, as in `--rsdx-normal-green`.
 - `--rsdx-normal-<family>-rgb` gives the normal accent as 3 numbers for
-  `rgba()`. Gray does not have one.
+  `rgba()`.
 - The Minimal variables read these tokens. The other `--rsdx-*` tokens are for
   the Minimal mapping only. Do not use them.
 

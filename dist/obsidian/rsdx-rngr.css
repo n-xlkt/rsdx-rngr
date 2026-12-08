@@ -102,6 +102,7 @@ settings:
     --rsdx-deep-blue: #142c3a;
     --rsdx-deep-magenta: #26263c;
     --rsdx-deep-pink: #352132;
+    --rsdx-normal-gray-rgb: 173,179,172;
     --rsdx-normal-red-rgb: 203,165,178;
     --rsdx-normal-orange-rgb: 204,168,153;
     --rsdx-normal-yellow-rgb: 188,177,143;
@@ -167,6 +168,7 @@ settings:
     --rsdx-deep-blue: #bfdcef;
     --rsdx-deep-magenta: #d4d5f2;
     --rsdx-deep-pink: #e8cee3;
+    --rsdx-normal-gray-rgb: 68,73,67;
     --rsdx-normal-red-rgb: 93,61,72;
     --rsdx-normal-orange-rgb: 94,63,50;
     --rsdx-normal-yellow-rgb: 81,71,41;
@@ -232,6 +234,7 @@ settings:
     --rsdx-deep-blue: #2d4c5e;
     --rsdx-deep-magenta: #444461;
     --rsdx-deep-pink: #573e53;
+    --rsdx-normal-gray-rgb: 136,142,135;
     --rsdx-normal-red-rgb: 171,125,141;
     --rsdx-normal-orange-rgb: 172,129,111;
     --rsdx-normal-yellow-rgb: 153,139,98;
@@ -297,6 +300,7 @@ settings:
     --rsdx-deep-blue: #95b6cc;
     --rsdx-deep-magenta: #adaecf;
     --rsdx-deep-pink: #c4a6bf;
+    --rsdx-normal-gray-rgb: 101,107,100;
     --rsdx-normal-red-rgb: 133,90,106;
     --rsdx-normal-orange-rgb: 135,94,76;
     --rsdx-normal-yellow-rgb: 117,104,64;
@@ -362,6 +366,7 @@ settings:
     --rsdx-deep-blue: #466f87;
     --rsdx-deep-magenta: #64648b;
     --rsdx-deep-pink: #7e5c78;
+    --rsdx-normal-gray-rgb: 136,142,135;
     --rsdx-normal-red-rgb: 171,125,141;
     --rsdx-normal-orange-rgb: 172,129,111;
     --rsdx-normal-yellow-rgb: 153,139,98;
@@ -427,6 +432,7 @@ settings:
     --rsdx-deep-blue: #6892ac;
     --rsdx-deep-magenta: #8788b0;
     --rsdx-deep-pink: #a27f9d;
+    --rsdx-normal-gray-rgb: 101,107,100;
     --rsdx-normal-red-rgb: 133,90,106;
     --rsdx-normal-orange-rgb: 135,94,76;
     --rsdx-normal-yellow-rgb: 117,104,64;

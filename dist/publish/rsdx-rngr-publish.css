@@ -54,6 +54,7 @@ these variables. Other rules can read the --rsdx-* tokens.
     --rsdx-deep-blue: #142c3a;
     --rsdx-deep-magenta: #26263c;
     --rsdx-deep-pink: #352132;
+    --rsdx-normal-gray-rgb: 173,179,172;
     --rsdx-normal-red-rgb: 203,165,178;
     --rsdx-normal-orange-rgb: 204,168,153;
     --rsdx-normal-yellow-rgb: 188,177,143;
@@ -119,6 +120,7 @@ these variables. Other rules can read the --rsdx-* tokens.
     --rsdx-deep-blue: #bfdcef;
     --rsdx-deep-magenta: #d4d5f2;
     --rsdx-deep-pink: #e8cee3;
+    --rsdx-normal-gray-rgb: 68,73,67;
     --rsdx-normal-red-rgb: 93,61,72;
     --rsdx-normal-orange-rgb: 94,63,50;
     --rsdx-normal-yellow-rgb: 81,71,41;
