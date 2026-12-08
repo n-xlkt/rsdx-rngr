@@ -220,6 +220,21 @@ these variables. Other rules can read the --rsdx-* tokens.
     --code-punctuation: var(--rsdx-muted-fg);
     --code-tag: var(--rsdx-bright-green);
     --code-important: var(--rsdx-normal-pink);
+
+    --callout-default: var(--rsdx-normal-cyan);
+    --callout-info: var(--rsdx-bright-blue);
+    --callout-summary: var(--rsdx-bright-blue);
+    --callout-todo: var(--rsdx-bright-blue);
+    --callout-tip: var(--rsdx-bright-green);
+    --callout-success: var(--rsdx-bright-green);
+    --callout-important: var(--rsdx-bright-cyan);
+    --callout-example: var(--rsdx-bright-cyan);
+    --callout-warning: var(--rsdx-bright-yellow);
+    --callout-question: var(--rsdx-bright-yellow);
+    --callout-fail: var(--rsdx-bright-red);
+    --callout-error: var(--rsdx-bright-red);
+    --callout-bug: var(--rsdx-bright-red);
+    --callout-quote: var(--rsdx-normal-cyan);
 }
 
 /*
@@ -255,6 +270,15 @@ page title, the site name, and the folders take a hue.
     --outline-heading-color: var(--rsdx-muted-fg);
     --outline-heading-color-hover: var(--rsdx-normal-blue);
     --outline-heading-color-active: var(--rsdx-bright-magenta);
+}
+
+
+.callout[data-callout="note"] {
+    --callout-color: var(--rsdx-bright-blue);
+}
+
+.callout[data-callout="caution"] {
+    --callout-color: var(--rsdx-bright-red);
 }
 
 /* A visited link takes the visited-link color, as on the rest of the web. */

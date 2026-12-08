@@ -1309,6 +1309,30 @@
           "color": "gutter",
           "hex": "#799673"
         },
+        "callout.error": {
+          "color": "bright red",
+          "hex": "#5d3d48"
+        },
+        "callout.hint": {
+          "color": "bright cyan",
+          "hex": "#26504c"
+        },
+        "callout.info": {
+          "color": "bright blue",
+          "hex": "#2d4c5e"
+        },
+        "callout.quote": {
+          "color": "normal cyan",
+          "hex": "#3c746f"
+        },
+        "callout.success": {
+          "color": "bright green",
+          "hex": "#3a4e35"
+        },
+        "callout.warning": {
+          "color": "bright yellow",
+          "hex": "#514729"
+        },
         "control.accent": {
           "color": "normal green",
           "hex": "#577251"
@@ -1746,6 +1770,30 @@
         "border.separator": {
           "color": "gutter",
           "hex": "#444943"
+        },
+        "callout.error": {
+          "color": "bright red",
+          "hex": "#cba5b2"
+        },
+        "callout.hint": {
+          "color": "bright cyan",
+          "hex": "#8fbbb7"
+        },
+        "callout.info": {
+          "color": "bright blue",
+          "hex": "#95b6cc"
+        },
+        "callout.quote": {
+          "color": "normal cyan",
+          "hex": "#609893"
+        },
+        "callout.success": {
+          "color": "bright green",
+          "hex": "#a1b99c"
+        },
+        "callout.warning": {
+          "color": "bright yellow",
+          "hex": "#bcb18f"
         },
         "control.accent": {
           "color": "normal green",
@@ -2185,6 +2233,30 @@
           "color": "gutter",
           "hex": "#262a25"
         },
+        "callout.error": {
+          "color": "bright red",
+          "hex": "#e3bfcb"
+        },
+        "callout.hint": {
+          "color": "bright cyan",
+          "hex": "#abd4d0"
+        },
+        "callout.info": {
+          "color": "bright blue",
+          "hex": "#b0d0e4"
+        },
+        "callout.quote": {
+          "color": "normal cyan",
+          "hex": "#8fbbb7"
+        },
+        "callout.success": {
+          "color": "bright green",
+          "hex": "#bcd2b7"
+        },
+        "callout.warning": {
+          "color": "bright yellow",
+          "hex": "#d5caab"
+        },
         "control.accent": {
           "color": "normal green",
           "hex": "#a1b99c"
@@ -2622,6 +2694,30 @@
         "border.separator": {
           "color": "gutter",
           "hex": "#d3d9d2"
+        },
+        "callout.error": {
+          "color": "bright red",
+          "hex": "#452933"
+        },
+        "callout.hint": {
+          "color": "bright cyan",
+          "hex": "#133a37"
+        },
+        "callout.info": {
+          "color": "bright blue",
+          "hex": "#1b3646"
+        },
+        "callout.quote": {
+          "color": "normal cyan",
+          "hex": "#26504c"
+        },
+        "callout.success": {
+          "color": "bright green",
+          "hex": "#273823"
+        },
+        "callout.warning": {
+          "color": "bright yellow",
+          "hex": "#3b3217"
         },
         "control.accent": {
           "color": "normal green",
@@ -3061,6 +3157,30 @@
           "color": "gutter",
           "hex": "#577251"
         },
+        "callout.error": {
+          "color": "bright red",
+          "hex": "#cba5b2"
+        },
+        "callout.hint": {
+          "color": "bright cyan",
+          "hex": "#8fbbb7"
+        },
+        "callout.info": {
+          "color": "bright blue",
+          "hex": "#95b6cc"
+        },
+        "callout.quote": {
+          "color": "normal cyan",
+          "hex": "#609893"
+        },
+        "callout.success": {
+          "color": "bright green",
+          "hex": "#a1b99c"
+        },
+        "callout.warning": {
+          "color": "bright yellow",
+          "hex": "#bcb18f"
+        },
         "control.accent": {
           "color": "normal green",
           "hex": "#799673"
@@ -3498,6 +3618,30 @@
         "border.separator": {
           "color": "gutter",
           "hex": "#adb3ac"
+        },
+        "callout.error": {
+          "color": "bright red",
+          "hex": "#5d3d48"
+        },
+        "callout.hint": {
+          "color": "bright cyan",
+          "hex": "#26504c"
+        },
+        "callout.info": {
+          "color": "bright blue",
+          "hex": "#2d4c5e"
+        },
+        "callout.quote": {
+          "color": "normal cyan",
+          "hex": "#3c746f"
+        },
+        "callout.success": {
+          "color": "bright green",
+          "hex": "#3a4e35"
+        },
+        "callout.warning": {
+          "color": "bright yellow",
+          "hex": "#514729"
         },
         "control.accent": {
           "color": "normal green",

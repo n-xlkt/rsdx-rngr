@@ -142,6 +142,36 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("markup.task_open", "Open task", "normal blue"),
             Use("markup.quote", "Quote borders", "normal cyan"),
         ),
+        # Rule 9 of docs/usage.md: render-markdown.nvim sorts each callout
+        # type, and each sort takes the row of the same meaning.
+        "Callouts": (
+            Use(
+                "callout.info",
+                "Info callouts: note, abstract, summary, info, todo",
+                "bright blue",
+            ),
+            Use(
+                "callout.success",
+                "Success callouts: tip, hint, success, check, done",
+                "bright green",
+            ),
+            Use("callout.hint", "Hint callouts: important, example", "bright cyan"),
+            Use(
+                "callout.warning",
+                "Warning callouts: warning, attention, question, help",
+                "bright yellow",
+            ),
+            Use(
+                "callout.error",
+                "Error callouts: caution, failure, missing, danger, error, bug",
+                "bright red",
+            ),
+            Use(
+                "callout.quote",
+                "Quote callouts, and callouts of a type with no sort",
+                "normal cyan",
+            ),
+        ),
     },
     "Version control": {
         "Diff": (
