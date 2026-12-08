@@ -63,10 +63,15 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
                 "Text on a bright background, such as the current search match",
                 "gutter",
             ),
-            Use("text.link", "Links", "bright cyan"),
-            Use("text.link_hover", "Links under the pointer", "normal cyan"),
+            Use("text.link", "Links", "bright blue"),
+            Use(
+                "text.link_visited",
+                "Visited links, and the link to the current page",
+                "bright magenta",
+            ),
+            Use("text.link_hover", "Links under the pointer", "normal blue"),
             Use("text.url", "URLs", "bright blue"),
-            Use("text.tag", "Tags and pills", "bright cyan"),
+            Use("text.tag", "Tags and pills", "bright blue"),
             Use("text.directory", "Directories and folders", "normal blue"),
         ),
         "Status": (
@@ -78,7 +83,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
             Use("status.todo", "To-do markers", "bright pink"),
         ),
         "Controls": (
-            Use("control.accent", "Buttons, checkboxes, toggles", "normal green"),
+            Use("control.accent", "Buttons and toggles", "normal green"),
             Use("control.accent_hover", "Controls under the pointer", "soft green"),
             Use("control.cursor", "Cursor", "fg"),
             Use("control.cursor_text", "Text under the cursor", "bg"),
