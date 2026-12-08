@@ -171,31 +171,37 @@ these variables. Other rules can read the --rsdx-* tokens.
     --tx2: var(--rsdx-comment);
     --tx3: var(--rsdx-conceal);
     --tx4: var(--rsdx-normal-red);
-    --ax1: var(--rsdx-bright-cyan);
-    --ax2: var(--rsdx-normal-cyan);
+    --ax1: var(--rsdx-bright-blue);
+    --ax2: var(--rsdx-normal-blue);
     --ax3: var(--rsdx-normal-green);
     --ax4: var(--rsdx-soft-green);
     --hl1: var(--rsdx-deep-green);
     --hl2: var(--rsdx-deep-orange);
 
-    --link-color: var(--rsdx-bright-cyan);
-    --link-color-hover: var(--rsdx-normal-cyan);
+    --link-color: var(--rsdx-bright-blue);
+    --link-color-hover: var(--rsdx-normal-blue);
     --link-external-color: var(--rsdx-bright-blue);
-    --link-external-color-hover: var(--rsdx-normal-cyan);
-    --tag-color: var(--rsdx-bright-cyan);
-    --tag-color-hover: var(--rsdx-normal-cyan);
+    --link-external-color-hover: var(--rsdx-normal-blue);
+    --tag-color: var(--rsdx-bright-blue);
+    --tag-color-hover: var(--rsdx-normal-blue);
     --interactive-accent-hover: var(--rsdx-soft-green);
     --text-on-accent: var(--rsdx-bg);
     --caret-color: var(--rsdx-fg);
     --nav-item-color: var(--rsdx-dim-fg);
+    --nav-item-color-hover: var(--rsdx-normal-blue);
+    --nav-item-color-active: var(--rsdx-bright-magenta);
+    --minimal-tab-text-color: var(--rsdx-dim-fg);
     --status-bar-text-color: var(--rsdx-dim-fg);
     --list-marker-color: var(--rsdx-normal-cyan);
+    --checkbox-color: var(--rsdx-normal-green);
     --checkbox-border-color: var(--rsdx-normal-blue);
     --blockquote-border-color: var(--rsdx-normal-cyan);
     --menu-background: var(--rsdx-subtle-bg);
     --suggestion-background: var(--rsdx-subtle-bg);
     --modal-background: var(--rsdx-gutter);
     --prompt-background: var(--rsdx-gutter);
+    --modal-sidebar-background: var(--rsdx-subtle-bg);
+    --settings-background: var(--rsdx-bg);
     --menu-border-color: var(--rsdx-normal-cyan);
     --modal-border-color: var(--rsdx-normal-cyan);
     --prompt-border-color: var(--rsdx-normal-cyan);
@@ -214,4 +220,44 @@ these variables. Other rules can read the --rsdx-* tokens.
     --code-punctuation: var(--rsdx-muted-fg);
     --code-tag: var(--rsdx-bright-green);
     --code-important: var(--rsdx-normal-pink);
+}
+
+/*
+Titles and headings take a hue. A rule later in publish.css can change these
+variables for the whole site.
+*/
+.theme-dark,
+.theme-light {
+    --h1-color: var(--rsdx-normal-red);
+    --h2-color: var(--rsdx-normal-orange);
+    --h3-color: var(--rsdx-normal-yellow);
+    --h4-color: var(--rsdx-normal-green);
+    --h5-color: var(--rsdx-normal-cyan);
+    --h6-color: var(--rsdx-normal-blue);
+    --inline-title-color: var(--rsdx-normal-cyan);
+}
+
+/*
+Publish declares the variables for its own elements on .published-container.
+A variable on that element wins over the same variable on .theme-dark, so this
+block sets them there. Rule 8 of docs/usage.md gives the text roles, and the
+page title, the site name, and the folders take a hue.
+*/
+.published-container {
+    --component-title-color: var(--rsdx-bright-fg);
+    --page-title-color: var(--rsdx-normal-cyan);
+    --site-name-color: var(--rsdx-normal-cyan);
+    --site-name-color-hover: var(--rsdx-normal-blue);
+    --nav-item-color: var(--rsdx-dim-fg);
+    --nav-item-color-hover: var(--rsdx-normal-blue);
+    --nav-item-color-active: var(--rsdx-bright-magenta);
+    --nav-parent-item-color: var(--rsdx-normal-blue);
+    --outline-heading-color: var(--rsdx-muted-fg);
+    --outline-heading-color-hover: var(--rsdx-normal-blue);
+    --outline-heading-color-active: var(--rsdx-bright-magenta);
+}
+
+/* A visited link takes the visited-link color, as on the rest of the web. */
+.published-container .markdown-rendered a:visited {
+    color: var(--rsdx-bright-magenta);
 }

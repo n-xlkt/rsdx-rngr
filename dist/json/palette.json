@@ -1506,12 +1506,20 @@
           "hex": "#577251"
         },
         "text.link": {
-          "color": "bright cyan",
-          "hex": "#26504c"
+          "color": "bright blue",
+          "hex": "#2d4c5e"
         },
         "text.link_hover": {
-          "color": "normal cyan",
-          "hex": "#3c746f"
+          "color": "normal blue",
+          "hex": "#466f87"
+        },
+        "text.link_visited": {
+          "color": "bright magenta",
+          "hex": "#444461"
+        },
+        "text.nav_minor": {
+          "color": "muted_fg",
+          "hex": "#444943"
         },
         "text.on_accent": {
           "color": "bg",
@@ -1520,6 +1528,10 @@
         "text.on_bright": {
           "color": "gutter",
           "hex": "#799673"
+        },
+        "text.pane_title": {
+          "color": "bright_fg",
+          "hex": "#1e2e1b"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -1530,8 +1542,8 @@
           "hex": "#656b64"
         },
         "text.tag": {
-          "color": "bright cyan",
-          "hex": "#26504c"
+          "color": "bright blue",
+          "hex": "#2d4c5e"
         },
         "text.title": {
           "color": "normal cyan",
@@ -1932,12 +1944,20 @@
           "hex": "#656b64"
         },
         "text.link": {
-          "color": "bright cyan",
-          "hex": "#8fbbb7"
+          "color": "bright blue",
+          "hex": "#95b6cc"
         },
         "text.link_hover": {
-          "color": "normal cyan",
-          "hex": "#609893"
+          "color": "normal blue",
+          "hex": "#6892ac"
+        },
+        "text.link_visited": {
+          "color": "bright magenta",
+          "hex": "#adaecf"
+        },
+        "text.nav_minor": {
+          "color": "muted_fg",
+          "hex": "#adb3ac"
         },
         "text.on_accent": {
           "color": "bg",
@@ -1946,6 +1966,10 @@
         "text.on_bright": {
           "color": "gutter",
           "hex": "#444943"
+        },
+        "text.pane_title": {
+          "color": "bright_fg",
+          "hex": "#e0e7df"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -1956,8 +1980,8 @@
           "hex": "#888e87"
         },
         "text.tag": {
-          "color": "bright cyan",
-          "hex": "#8fbbb7"
+          "color": "bright blue",
+          "hex": "#95b6cc"
         },
         "text.title": {
           "color": "normal cyan",
@@ -2358,12 +2382,20 @@
           "hex": "#30342f"
         },
         "text.link": {
-          "color": "bright cyan",
-          "hex": "#abd4d0"
+          "color": "bright blue",
+          "hex": "#b0d0e4"
         },
         "text.link_hover": {
-          "color": "normal cyan",
-          "hex": "#8fbbb7"
+          "color": "normal blue",
+          "hex": "#95b6cc"
+        },
+        "text.link_visited": {
+          "color": "bright magenta",
+          "hex": "#c6c7e7"
+        },
+        "text.nav_minor": {
+          "color": "muted_fg",
+          "hex": "#c6cdc5"
         },
         "text.on_accent": {
           "color": "bg",
@@ -2372,6 +2404,10 @@
         "text.on_bright": {
           "color": "gutter",
           "hex": "#262a25"
+        },
+        "text.pane_title": {
+          "color": "bright_fg",
+          "hex": "#f6fcf5"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -2382,8 +2418,8 @@
           "hex": "#adb3ac"
         },
         "text.tag": {
-          "color": "bright cyan",
-          "hex": "#abd4d0"
+          "color": "bright blue",
+          "hex": "#b0d0e4"
         },
         "text.title": {
           "color": "normal cyan",
@@ -2784,12 +2820,20 @@
           "hex": "#c6cdc5"
         },
         "text.link": {
-          "color": "bright cyan",
-          "hex": "#133a37"
+          "color": "bright blue",
+          "hex": "#1b3646"
         },
         "text.link_hover": {
-          "color": "normal cyan",
-          "hex": "#26504c"
+          "color": "normal blue",
+          "hex": "#2d4c5e"
+        },
+        "text.link_visited": {
+          "color": "bright magenta",
+          "hex": "#303049"
+        },
+        "text.nav_minor": {
+          "color": "muted_fg",
+          "hex": "#30342f"
         },
         "text.on_accent": {
           "color": "bg",
@@ -2798,6 +2842,10 @@
         "text.on_bright": {
           "color": "gutter",
           "hex": "#d3d9d2"
+        },
+        "text.pane_title": {
+          "color": "bright_fg",
+          "hex": "#0b0f0a"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -2808,8 +2856,8 @@
           "hex": "#444943"
         },
         "text.tag": {
-          "color": "bright cyan",
-          "hex": "#133a37"
+          "color": "bright blue",
+          "hex": "#1b3646"
         },
         "text.title": {
           "color": "normal cyan",
@@ -3210,12 +3258,20 @@
           "hex": "#799673"
         },
         "text.link": {
-          "color": "bright cyan",
-          "hex": "#8fbbb7"
+          "color": "bright blue",
+          "hex": "#95b6cc"
         },
         "text.link_hover": {
-          "color": "normal cyan",
-          "hex": "#609893"
+          "color": "normal blue",
+          "hex": "#6892ac"
+        },
+        "text.link_visited": {
+          "color": "bright magenta",
+          "hex": "#adaecf"
+        },
+        "text.nav_minor": {
+          "color": "muted_fg",
+          "hex": "#adb3ac"
         },
         "text.on_accent": {
           "color": "bg",
@@ -3224,6 +3280,10 @@
         "text.on_bright": {
           "color": "gutter",
           "hex": "#577251"
+        },
+        "text.pane_title": {
+          "color": "bright_fg",
+          "hex": "#cadec6"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -3234,8 +3294,8 @@
           "hex": "#888e87"
         },
         "text.tag": {
-          "color": "bright cyan",
-          "hex": "#8fbbb7"
+          "color": "bright blue",
+          "hex": "#95b6cc"
         },
         "text.title": {
           "color": "normal cyan",
@@ -3636,12 +3696,20 @@
           "hex": "#888e87"
         },
         "text.link": {
-          "color": "bright cyan",
-          "hex": "#26504c"
+          "color": "bright blue",
+          "hex": "#2d4c5e"
         },
         "text.link_hover": {
-          "color": "normal cyan",
-          "hex": "#3c746f"
+          "color": "normal blue",
+          "hex": "#466f87"
+        },
+        "text.link_visited": {
+          "color": "bright magenta",
+          "hex": "#444461"
+        },
+        "text.nav_minor": {
+          "color": "muted_fg",
+          "hex": "#444943"
         },
         "text.on_accent": {
           "color": "bg",
@@ -3650,6 +3718,10 @@
         "text.on_bright": {
           "color": "gutter",
           "hex": "#adb3ac"
+        },
+        "text.pane_title": {
+          "color": "bright_fg",
+          "hex": "#1c211b"
         },
         "text.secondary": {
           "color": "dim_fg",
@@ -3660,8 +3732,8 @@
           "hex": "#656b64"
         },
         "text.tag": {
-          "color": "bright cyan",
-          "hex": "#26504c"
+          "color": "bright blue",
+          "hex": "#2d4c5e"
         },
         "text.title": {
           "color": "normal cyan",

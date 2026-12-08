@@ -1,4 +1,4 @@
-{%- from "minimal/_scheme.css.j2" import tokens, mapping -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings -%}
 /*
 rsdx-rngr color system for Obsidian Publish, on top of Minimal Publish.
 generated block. do not edit by hand.
@@ -15,4 +15,38 @@ these variables. Other rules can read the --rsdx-* tokens.
 .theme-dark,
 .theme-light {
     {{- mapping() }}
+}
+
+/*
+Titles and headings take a hue. A rule later in publish.css can change these
+variables for the whole site.
+*/
+.theme-dark,
+.theme-light {
+    {{- headings() }}
+}
+
+/*
+Publish declares the variables for its own elements on .published-container.
+A variable on that element wins over the same variable on .theme-dark, so this
+block sets them there. Rule 8 of docs/usage.md gives the text roles, and the
+page title, the site name, and the folders take a hue.
+*/
+.published-container {
+    --component-title-color: {{ "text.pane_title" | token }};
+    --page-title-color: {{ "text.title" | token }};
+    --site-name-color: {{ "text.title" | token }};
+    --site-name-color-hover: {{ "text.link_hover" | token }};
+    --nav-item-color: {{ "text.secondary" | token }};
+    --nav-item-color-hover: {{ "text.link_hover" | token }};
+    --nav-item-color-active: {{ "text.link_visited" | token }};
+    --nav-parent-item-color: {{ "text.directory" | token }};
+    --outline-heading-color: {{ "text.nav_minor" | token }};
+    --outline-heading-color-hover: {{ "text.link_hover" | token }};
+    --outline-heading-color-active: {{ "text.link_visited" | token }};
+}
+
+/* A visited link takes the visited-link color, as on the rest of the web. */
+.published-container .markdown-rendered a:visited {
+    color: {{ "text.link_visited" | token }};
 }

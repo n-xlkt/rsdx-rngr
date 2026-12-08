@@ -89,18 +89,21 @@ body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .nav-folder-title {
 
 /*
 The sidebars, the tabs, the ribbon, and the status bar are secondary panes, so
-they take the secondary-pane background.
+they take the secondary-pane background. With translucency on, Obsidian clears
+these backgrounds with !important behind .is-translucent:not(.is-fullscreen).
+The selectors here list the same elements, one class stronger, so the frame
+stays solid.
 */
-body[class*="rsdx-rngr-"] .status-bar,
-body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left,
-body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left:before,
-body[class*="rsdx-rngr-"] .workspace-tabs,
-body[class*="rsdx-rngr-"] .workspace-split,
-body[class*="rsdx-rngr-"] .sidebar-toggle-button,
-body[class*="rsdx-rngr-"] .mod-left-split .workspace-tab-header-container,
-body[class*="rsdx-rngr-"] .mod-right-split .workspace-tab-header-container,
-body[class*="rsdx-rngr-"] .mod-top .workspace-tab-header-container,
-body[class*="rsdx-rngr-"] .workspace-tabs .workspace-leaf,
-body[class*="rsdx-rngr-"] .workspace-sidedock-vault-profile {
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .status-bar,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .workspace-ribbon.side-dock-ribbon,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .workspace-ribbon.side-dock-ribbon::before,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .workspace-tabs,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .workspace-split,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .sidebar-toggle-button,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .mod-primary-split .workspace-tab-header-container,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .mod-secondary-split .workspace-tab-header-container,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .mod-top .workspace-tab-header-container,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .workspace-tabs .workspace-leaf,
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .workspace-sidedock-vault-profile {
     background-color: var(--bg2) !important;
 }
