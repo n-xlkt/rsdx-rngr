@@ -1,7 +1,7 @@
 """The palette must stay inside the sRGB gamut, and its values must not drift.
 
-One golden file holds all 108 values. A per-value assertion would repeat the
-same check 108 times and prove nothing more.
+One golden file holds all 108 values and names. A per-value assertion would
+repeat the same check 108 times and prove nothing more.
 """
 
 from pathlib import Path
@@ -21,7 +21,7 @@ SWATCHES = [
 
 def _render() -> str:
     lines = [
-        f"{family}{index * 100:04d} {swatch['hex']}"
+        f"{family}{index * 100:04d} {swatch['hex']} {swatch['name']}"
         for family, shades in MACRO_PALETTE.items()
         for index, swatch in enumerate(shades)
     ]

@@ -1,0 +1,1685 @@
+{
+  "aliases": {
+    "rsdx-rngr-dark": "rpls",
+    "rsdx-rngr-light": "zrdn"
+  },
+  "default": "rpls",
+  "families": [
+    "gray",
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "cyan",
+    "blue",
+    "magenta",
+    "pink"
+  ],
+  "palette": {
+    "blue": [
+      {
+        "hex": "#ebf3f9",
+        "name": "white space",
+        "oklch": [
+          0.96,
+          0.012,
+          -124.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#cfe9fa",
+        "name": "lunar lander",
+        "oklch": [
+          0.92,
+          0.036,
+          -124.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#bfdcef",
+        "name": "antimatter",
+        "oklch": [
+          0.88,
+          0.04,
+          -124.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#b0d0e4",
+        "name": "uranian",
+        "oklch": [
+          0.84,
+          0.044,
+          -124.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#95b6cc",
+        "name": "orbit",
+        "oklch": [
+          0.76,
+          0.048,
+          -124.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#6892ac",
+        "name": "cadet",
+        "oklch": [
+          0.64,
+          0.06,
+          -124.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#466f87",
+        "name": "space",
+        "oklch": [
+          0.52,
+          0.06,
+          -124.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#2d4c5e",
+        "name": "outer space",
+        "oklch": [
+          0.4,
+          0.048,
+          -124.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#1b3646",
+        "name": "deep space",
+        "oklch": [
+          0.32,
+          0.044,
+          -124.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#142c3a",
+        "name": "dead space",
+        "oklch": [
+          0.28,
+          0.04,
+          -124.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#0c222e",
+        "name": "null moon",
+        "oklch": [
+          0.24,
+          0.036,
+          -124.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#11171b",
+        "name": "hushed nebula",
+        "oklch": [
+          0.2,
+          0.012,
+          -124.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "cyan": [
+      {
+        "hex": "#e9f5f3",
+        "name": "flashbang",
+        "oklch": [
+          0.96,
+          0.012,
+          -172.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#cbede9",
+        "name": "photic ops",
+        "oklch": [
+          0.92,
+          0.036,
+          -172.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#bbe1dc",
+        "name": "pale verdigris",
+        "oklch": [
+          0.88,
+          0.04,
+          -172.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#abd4d0",
+        "name": "arctic camo",
+        "oklch": [
+          0.84,
+          0.044,
+          -172.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#8fbbb7",
+        "name": "battleship",
+        "oklch": [
+          0.76,
+          0.048,
+          -172.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#609893",
+        "name": "field fatigue",
+        "oklch": [
+          0.64,
+          0.06,
+          -172.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#3c746f",
+        "name": "feldgrau",
+        "oklch": [
+          0.52,
+          0.06,
+          -172.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#26504c",
+        "name": "gunmetal",
+        "oklch": [
+          0.4,
+          0.048,
+          -172.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#133a37",
+        "name": "murk camo",
+        "oklch": [
+          0.32,
+          0.044,
+          -172.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#0c2f2c",
+        "name": "trench depths",
+        "oklch": [
+          0.28,
+          0.04,
+          -172.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#062522",
+        "name": "aphotic ops",
+        "oklch": [
+          0.24,
+          0.036,
+          -172.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#101817",
+        "name": "false flag",
+        "oklch": [
+          0.2,
+          0.012,
+          -172.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "gray": [
+      {
+        "hex": "#f6fcf5",
+        "name": "bonemeal",
+        "oklch": [
+          0.9856,
+          0.012,
+          140.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#e0e7df",
+        "name": "zeolite",
+        "oklch": [
+          0.92,
+          0.012,
+          140.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#d3d9d2",
+        "name": "ash",
+        "oklch": [
+          0.88,
+          0.012,
+          140.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#c6cdc5",
+        "name": "moonstone",
+        "oklch": [
+          0.84,
+          0.012,
+          140.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#adb3ac",
+        "name": "fossil",
+        "oklch": [
+          0.76,
+          0.012,
+          140.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#888e87",
+        "name": "pewter",
+        "oklch": [
+          0.64,
+          0.012,
+          140.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#656b64",
+        "name": "granite",
+        "oklch": [
+          0.52,
+          0.012,
+          140.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#444943",
+        "name": "hornblende",
+        "oklch": [
+          0.4,
+          0.012,
+          140.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#30342f",
+        "name": "shale",
+        "oklch": [
+          0.32,
+          0.012,
+          140.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#262a25",
+        "name": "graphite",
+        "oklch": [
+          0.28,
+          0.012,
+          140.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#1c211b",
+        "name": "obsidian",
+        "oklch": [
+          0.24,
+          0.012,
+          140.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#0b0f0a",
+        "name": "bone smoke",
+        "oklch": [
+          0.16,
+          0.012,
+          140.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "green": [
+      {
+        "hex": "#eef4ec",
+        "name": "phantom mist",
+        "oklch": [
+          0.96,
+          0.012,
+          140.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#d8ebd4",
+        "name": "plasma growth",
+        "oklch": [
+          0.92,
+          0.036,
+          140.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#cadec6",
+        "name": "holo spore",
+        "oklch": [
+          0.88,
+          0.04,
+          140.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#bcd2b7",
+        "name": "venom rhizome",
+        "oklch": [
+          0.84,
+          0.044,
+          140.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#a1b99c",
+        "name": "silent terra",
+        "oklch": [
+          0.76,
+          0.048,
+          140.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#799673",
+        "name": "ranger",
+        "oklch": [
+          0.64,
+          0.06,
+          140.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#577251",
+        "name": "reseda",
+        "oklch": [
+          0.52,
+          0.06,
+          140.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#3a4e35",
+        "name": "lichen virus",
+        "oklch": [
+          0.4,
+          0.048,
+          140.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#273823",
+        "name": "shell rot",
+        "oklch": [
+          0.32,
+          0.044,
+          140.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#1e2e1b",
+        "name": "swamp lair",
+        "oklch": [
+          0.28,
+          0.04,
+          140.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#162313",
+        "name": "cypher mire",
+        "oklch": [
+          0.24,
+          0.036,
+          140.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#131712",
+        "name": "abyssal rift",
+        "oklch": [
+          0.2,
+          0.012,
+          140.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "magenta": [
+      {
+        "hex": "#f0f1fa",
+        "name": "ether violet",
+        "oklch": [
+          0.96,
+          0.012,
+          -76.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#e1e2fd",
+        "name": "snow violet",
+        "oklch": [
+          0.92,
+          0.036,
+          -76.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#d4d5f2",
+        "name": "twilight violet",
+        "oklch": [
+          0.88,
+          0.04,
+          -76.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#c6c7e7",
+        "name": "cloud violet",
+        "oklch": [
+          0.84,
+          0.044,
+          -76.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#adaecf",
+        "name": "amethyst violet",
+        "oklch": [
+          0.76,
+          0.048,
+          -76.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#8788b0",
+        "name": "hyper violet",
+        "oklch": [
+          0.64,
+          0.06,
+          -76.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#64648b",
+        "name": "ultra violet",
+        "oklch": [
+          0.52,
+          0.06,
+          -76.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#444461",
+        "name": "shadow violet",
+        "oklch": [
+          0.4,
+          0.048,
+          -76.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#303049",
+        "name": "cinder violet",
+        "oklch": [
+          0.32,
+          0.044,
+          -76.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#26263c",
+        "name": "night violet",
+        "oklch": [
+          0.28,
+          0.04,
+          -76.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#1d1d30",
+        "name": "garnet violet",
+        "oklch": [
+          0.24,
+          0.036,
+          -76.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#15151b",
+        "name": "void violet",
+        "oklch": [
+          0.2,
+          0.012,
+          -76.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "orange": [
+      {
+        "hex": "#f9efeb",
+        "name": "shifting veil",
+        "oklch": [
+          0.96,
+          0.012,
+          44.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#faded2",
+        "name": "faded grain",
+        "oklch": [
+          0.92,
+          0.036,
+          44.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#efd0c3",
+        "name": "spice whisper",
+        "oklch": [
+          0.88,
+          0.04,
+          44.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#e4c2b4",
+        "name": "wan mirage",
+        "oklch": [
+          0.84,
+          0.044,
+          44.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#cca899",
+        "name": "pilgrimage shroud",
+        "oklch": [
+          0.76,
+          0.048,
+          44.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#ac816f",
+        "name": "bazaar miasma",
+        "oklch": [
+          0.64,
+          0.06,
+          44.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#875e4c",
+        "name": "sunset embers",
+        "oklch": [
+          0.52,
+          0.06,
+          44.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#5e3f32",
+        "name": "antumbric bloom",
+        "oklch": [
+          0.4,
+          0.048,
+          44.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#462b20",
+        "name": "penumbric bloom",
+        "oklch": [
+          0.32,
+          0.044,
+          44.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#392218",
+        "name": "umbric bloom",
+        "oklch": [
+          0.28,
+          0.04,
+          44.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#2e1911",
+        "name": "shaded dune",
+        "oklch": [
+          0.24,
+          0.036,
+          44.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#1b1412",
+        "name": "eclipse dune",
+        "oklch": [
+          0.2,
+          0.012,
+          44.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "pink": [
+      {
+        "hex": "#f7eff5",
+        "name": "ether blush",
+        "oklch": [
+          0.96,
+          0.012,
+          -28.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#f4dcef",
+        "name": "snow pearl",
+        "oklch": [
+          0.92,
+          0.036,
+          -28.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#e8cee3",
+        "name": "twilight quartz",
+        "oklch": [
+          0.88,
+          0.04,
+          -28.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#ddc1d7",
+        "name": "cloud clay",
+        "oklch": [
+          0.84,
+          0.044,
+          -28.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#c4a6bf",
+        "name": "amethyst horizon",
+        "oklch": [
+          0.76,
+          0.048,
+          -28.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#a27f9d",
+        "name": "hyper haze",
+        "oklch": [
+          0.64,
+          0.06,
+          -28.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#7e5c78",
+        "name": "ultra dusk",
+        "oklch": [
+          0.52,
+          0.06,
+          -28.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#573e53",
+        "name": "shadow eggplant",
+        "oklch": [
+          0.4,
+          0.048,
+          -28.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#402a3d",
+        "name": "cinder flare",
+        "oklch": [
+          0.32,
+          0.044,
+          -28.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#352132",
+        "name": "night thorn",
+        "oklch": [
+          0.28,
+          0.04,
+          -28.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#291927",
+        "name": "garnet gloom",
+        "oklch": [
+          0.24,
+          0.036,
+          -28.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#191418",
+        "name": "void licorice",
+        "oklch": [
+          0.2,
+          0.012,
+          -28.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "red": [
+      {
+        "hex": "#f9eff2",
+        "name": "rose blush",
+        "oklch": [
+          0.96,
+          0.012,
+          -4.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#fadbe5",
+        "name": "rose pearl",
+        "oklch": [
+          0.92,
+          0.036,
+          -4.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#eecdd8",
+        "name": "rose quartz",
+        "oklch": [
+          0.88,
+          0.04,
+          -4.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#e3bfcb",
+        "name": "rose clay",
+        "oklch": [
+          0.84,
+          0.044,
+          -4.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#cba5b2",
+        "name": "rose horizon",
+        "oklch": [
+          0.76,
+          0.048,
+          -4.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#ab7d8d",
+        "name": "rose haze",
+        "oklch": [
+          0.64,
+          0.06,
+          -4.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#855a6a",
+        "name": "rose dusk",
+        "oklch": [
+          0.52,
+          0.06,
+          -4.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#5d3d48",
+        "name": "rose eggplant",
+        "oklch": [
+          0.4,
+          0.048,
+          -4.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#452933",
+        "name": "rose flare",
+        "oklch": [
+          0.32,
+          0.044,
+          -4.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#392029",
+        "name": "rose thorn",
+        "oklch": [
+          0.28,
+          0.04,
+          -4.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#2d1820",
+        "name": "rose gloom",
+        "oklch": [
+          0.24,
+          0.036,
+          -4.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#1b1416",
+        "name": "rose licorice",
+        "oklch": [
+          0.2,
+          0.012,
+          -4.0
+        ],
+        "shade": "1100"
+      }
+    ],
+    "yellow": [
+      {
+        "hex": "#f5f2e9",
+        "name": "vapor vulture",
+        "oklch": [
+          0.96,
+          0.012,
+          92.0
+        ],
+        "shade": "0000"
+      },
+      {
+        "hex": "#ede4ca",
+        "name": "static gecko",
+        "oklch": [
+          0.92,
+          0.036,
+          92.0
+        ],
+        "shade": "0100"
+      },
+      {
+        "hex": "#e1d7ba",
+        "name": "pulse pangolin",
+        "oklch": [
+          0.88,
+          0.04,
+          92.0
+        ],
+        "shade": "0200"
+      },
+      {
+        "hex": "#d5caab",
+        "name": "surge scorpion",
+        "oklch": [
+          0.84,
+          0.044,
+          92.0
+        ],
+        "shade": "0300"
+      },
+      {
+        "hex": "#bcb18f",
+        "name": "jetstream jackal",
+        "oklch": [
+          0.76,
+          0.048,
+          92.0
+        ],
+        "shade": "0400"
+      },
+      {
+        "hex": "#998b62",
+        "name": "crash caracal",
+        "oklch": [
+          0.64,
+          0.06,
+          92.0
+        ],
+        "shade": "0500"
+      },
+      {
+        "hex": "#756840",
+        "name": "acid axolotl",
+        "oklch": [
+          0.52,
+          0.06,
+          92.0
+        ],
+        "shade": "0600"
+      },
+      {
+        "hex": "#514729",
+        "name": "hazard hyena",
+        "oklch": [
+          0.4,
+          0.048,
+          92.0
+        ],
+        "shade": "0700"
+      },
+      {
+        "hex": "#3b3217",
+        "name": "rumble hornet",
+        "oklch": [
+          0.32,
+          0.044,
+          92.0
+        ],
+        "shade": "0800"
+      },
+      {
+        "hex": "#302810",
+        "name": "matrix mantis",
+        "oklch": [
+          0.28,
+          0.04,
+          92.0
+        ],
+        "shade": "0900"
+      },
+      {
+        "hex": "#251f09",
+        "name": "ghost moth",
+        "oklch": [
+          0.24,
+          0.036,
+          92.0
+        ],
+        "shade": "1000"
+      },
+      {
+        "hex": "#181610",
+        "name": "blackbox beetle",
+        "oklch": [
+          0.2,
+          0.012,
+          92.0
+        ],
+        "shade": "1100"
+      }
+    ]
+  },
+  "schema_version": 1,
+  "variants": {
+    "kxxn": {
+      "config": {
+        "bg_family": "green",
+        "bg_idx": 3,
+        "bright_idx": 7,
+        "contrast": "low",
+        "fg_family": "green",
+        "fg_idx": 8,
+        "normal_idx": 6,
+        "polarity": "light"
+      },
+      "roles": {
+        "bg": {
+          "family": "green",
+          "hex": "#bcd2b7",
+          "name": "venom rhizome",
+          "shade": "0300"
+        },
+        "bright_fg": {
+          "family": "green",
+          "hex": "#1e2e1b",
+          "name": "swamp lair",
+          "shade": "0900"
+        },
+        "comment": {
+          "family": "gray",
+          "hex": "#656b64",
+          "name": "granite",
+          "shade": "0600"
+        },
+        "conceal": {
+          "family": "green",
+          "hex": "#577251",
+          "name": "reseda",
+          "shade": "0600"
+        },
+        "deeper_bg": {
+          "family": "green",
+          "hex": "#cadec6",
+          "name": "holo spore",
+          "shade": "0200"
+        },
+        "dim_fg": {
+          "family": "green",
+          "hex": "#3a4e35",
+          "name": "lichen virus",
+          "shade": "0700"
+        },
+        "fg": {
+          "family": "green",
+          "hex": "#273823",
+          "name": "shell rot",
+          "shade": "0800"
+        },
+        "gutter": {
+          "family": "green",
+          "hex": "#799673",
+          "name": "ranger",
+          "shade": "0500"
+        },
+        "muted_fg": {
+          "family": "gray",
+          "hex": "#444943",
+          "name": "hornblende",
+          "shade": "0700"
+        },
+        "subtle_bg": {
+          "family": "green",
+          "hex": "#a1b99c",
+          "name": "silent terra",
+          "shade": "0400"
+        }
+      },
+      "terminal": {
+        "bright_black": "#444943",
+        "bright_blue": "#2d4c5e",
+        "bright_cyan": "#26504c",
+        "bright_green": "#3a4e35",
+        "bright_magenta": "#444461",
+        "bright_red": "#5d3d48",
+        "bright_white": "#888e87",
+        "bright_yellow": "#514729",
+        "normal_black": "#656b64",
+        "normal_blue": "#466f87",
+        "normal_cyan": "#3c746f",
+        "normal_green": "#577251",
+        "normal_magenta": "#64648b",
+        "normal_red": "#855a6a",
+        "normal_white": "#adb3ac",
+        "normal_yellow": "#756840",
+        "primary_background": "#bcd2b7",
+        "primary_foreground": "#273823"
+      }
+    },
+    "rpls": {
+      "config": {
+        "bg_family": "gray",
+        "bg_idx": 9,
+        "bright_idx": 4,
+        "contrast": "mid",
+        "fg_family": "gray",
+        "fg_idx": 2,
+        "normal_idx": 5,
+        "polarity": "dark"
+      },
+      "roles": {
+        "bg": {
+          "family": "gray",
+          "hex": "#262a25",
+          "name": "graphite",
+          "shade": "0900"
+        },
+        "bright_fg": {
+          "family": "gray",
+          "hex": "#e0e7df",
+          "name": "zeolite",
+          "shade": "0100"
+        },
+        "comment": {
+          "family": "gray",
+          "hex": "#888e87",
+          "name": "pewter",
+          "shade": "0500"
+        },
+        "conceal": {
+          "family": "gray",
+          "hex": "#656b64",
+          "name": "granite",
+          "shade": "0600"
+        },
+        "deeper_bg": {
+          "family": "gray",
+          "hex": "#1c211b",
+          "name": "obsidian",
+          "shade": "1000"
+        },
+        "dim_fg": {
+          "family": "gray",
+          "hex": "#c6cdc5",
+          "name": "moonstone",
+          "shade": "0300"
+        },
+        "fg": {
+          "family": "gray",
+          "hex": "#d3d9d2",
+          "name": "ash",
+          "shade": "0200"
+        },
+        "gutter": {
+          "family": "gray",
+          "hex": "#444943",
+          "name": "hornblende",
+          "shade": "0700"
+        },
+        "muted_fg": {
+          "family": "gray",
+          "hex": "#adb3ac",
+          "name": "fossil",
+          "shade": "0400"
+        },
+        "subtle_bg": {
+          "family": "gray",
+          "hex": "#30342f",
+          "name": "shale",
+          "shade": "0800"
+        }
+      },
+      "terminal": {
+        "bright_black": "#656b64",
+        "bright_blue": "#95b6cc",
+        "bright_cyan": "#8fbbb7",
+        "bright_green": "#a1b99c",
+        "bright_magenta": "#adaecf",
+        "bright_red": "#cba5b2",
+        "bright_white": "#adb3ac",
+        "bright_yellow": "#bcb18f",
+        "normal_black": "#444943",
+        "normal_blue": "#6892ac",
+        "normal_cyan": "#609893",
+        "normal_green": "#799673",
+        "normal_magenta": "#8788b0",
+        "normal_red": "#ab7d8d",
+        "normal_white": "#888e87",
+        "normal_yellow": "#998b62",
+        "primary_background": "#262a25",
+        "primary_foreground": "#d3d9d2"
+      }
+    },
+    "sknt": {
+      "config": {
+        "bg_family": "gray",
+        "bg_idx": 11,
+        "bright_idx": 3,
+        "contrast": "high",
+        "fg_family": "gray",
+        "fg_idx": 0,
+        "normal_idx": 4,
+        "polarity": "dark"
+      },
+      "roles": {
+        "bg": {
+          "family": "gray",
+          "hex": "#0b0f0a",
+          "name": "bone smoke",
+          "shade": "1100"
+        },
+        "bright_fg": {
+          "family": "gray",
+          "hex": "#f6fcf5",
+          "name": "bonemeal",
+          "shade": "0000"
+        },
+        "comment": {
+          "family": "gray",
+          "hex": "#adb3ac",
+          "name": "fossil",
+          "shade": "0400"
+        },
+        "conceal": {
+          "family": "gray",
+          "hex": "#30342f",
+          "name": "shale",
+          "shade": "0800"
+        },
+        "deeper_bg": {
+          "family": "gray",
+          "hex": "#0b0f0a",
+          "name": "bone smoke",
+          "shade": "1100"
+        },
+        "dim_fg": {
+          "family": "gray",
+          "hex": "#e0e7df",
+          "name": "zeolite",
+          "shade": "0100"
+        },
+        "fg": {
+          "family": "gray",
+          "hex": "#f6fcf5",
+          "name": "bonemeal",
+          "shade": "0000"
+        },
+        "gutter": {
+          "family": "gray",
+          "hex": "#262a25",
+          "name": "graphite",
+          "shade": "0900"
+        },
+        "muted_fg": {
+          "family": "gray",
+          "hex": "#c6cdc5",
+          "name": "moonstone",
+          "shade": "0300"
+        },
+        "subtle_bg": {
+          "family": "gray",
+          "hex": "#1c211b",
+          "name": "obsidian",
+          "shade": "1000"
+        }
+      },
+      "terminal": {
+        "bright_black": "#444943",
+        "bright_blue": "#b0d0e4",
+        "bright_cyan": "#abd4d0",
+        "bright_green": "#bcd2b7",
+        "bright_magenta": "#c6c7e7",
+        "bright_red": "#e3bfcb",
+        "bright_white": "#c6cdc5",
+        "bright_yellow": "#d5caab",
+        "normal_black": "#30342f",
+        "normal_blue": "#95b6cc",
+        "normal_cyan": "#8fbbb7",
+        "normal_green": "#a1b99c",
+        "normal_magenta": "#adaecf",
+        "normal_red": "#cba5b2",
+        "normal_white": "#adb3ac",
+        "normal_yellow": "#bcb18f",
+        "primary_background": "#0b0f0a",
+        "primary_foreground": "#f6fcf5"
+      }
+    },
+    "sxbx": {
+      "config": {
+        "bg_family": "gray",
+        "bg_idx": 0,
+        "bright_idx": 8,
+        "contrast": "high",
+        "fg_family": "gray",
+        "fg_idx": 11,
+        "normal_idx": 7,
+        "polarity": "light"
+      },
+      "roles": {
+        "bg": {
+          "family": "gray",
+          "hex": "#f6fcf5",
+          "name": "bonemeal",
+          "shade": "0000"
+        },
+        "bright_fg": {
+          "family": "gray",
+          "hex": "#0b0f0a",
+          "name": "bone smoke",
+          "shade": "1100"
+        },
+        "comment": {
+          "family": "gray",
+          "hex": "#444943",
+          "name": "hornblende",
+          "shade": "0700"
+        },
+        "conceal": {
+          "family": "gray",
+          "hex": "#c6cdc5",
+          "name": "moonstone",
+          "shade": "0300"
+        },
+        "deeper_bg": {
+          "family": "gray",
+          "hex": "#f6fcf5",
+          "name": "bonemeal",
+          "shade": "0000"
+        },
+        "dim_fg": {
+          "family": "gray",
+          "hex": "#1c211b",
+          "name": "obsidian",
+          "shade": "1000"
+        },
+        "fg": {
+          "family": "gray",
+          "hex": "#0b0f0a",
+          "name": "bone smoke",
+          "shade": "1100"
+        },
+        "gutter": {
+          "family": "gray",
+          "hex": "#d3d9d2",
+          "name": "ash",
+          "shade": "0200"
+        },
+        "muted_fg": {
+          "family": "gray",
+          "hex": "#30342f",
+          "name": "shale",
+          "shade": "0800"
+        },
+        "subtle_bg": {
+          "family": "gray",
+          "hex": "#e0e7df",
+          "name": "zeolite",
+          "shade": "0100"
+        }
+      },
+      "terminal": {
+        "bright_black": "#30342f",
+        "bright_blue": "#1b3646",
+        "bright_cyan": "#133a37",
+        "bright_green": "#273823",
+        "bright_magenta": "#303049",
+        "bright_red": "#452933",
+        "bright_white": "#adb3ac",
+        "bright_yellow": "#3b3217",
+        "normal_black": "#444943",
+        "normal_blue": "#2d4c5e",
+        "normal_cyan": "#26504c",
+        "normal_green": "#3a4e35",
+        "normal_magenta": "#444461",
+        "normal_red": "#5d3d48",
+        "normal_white": "#c6cdc5",
+        "normal_yellow": "#514729",
+        "primary_background": "#f6fcf5",
+        "primary_foreground": "#0b0f0a"
+      }
+    },
+    "xybr": {
+      "config": {
+        "bg_family": "green",
+        "bg_idx": 8,
+        "bright_idx": 4,
+        "contrast": "low",
+        "fg_family": "green",
+        "fg_idx": 3,
+        "normal_idx": 5,
+        "polarity": "dark"
+      },
+      "roles": {
+        "bg": {
+          "family": "green",
+          "hex": "#273823",
+          "name": "shell rot",
+          "shade": "0800"
+        },
+        "bright_fg": {
+          "family": "green",
+          "hex": "#cadec6",
+          "name": "holo spore",
+          "shade": "0200"
+        },
+        "comment": {
+          "family": "gray",
+          "hex": "#888e87",
+          "name": "pewter",
+          "shade": "0500"
+        },
+        "conceal": {
+          "family": "green",
+          "hex": "#799673",
+          "name": "ranger",
+          "shade": "0500"
+        },
+        "deeper_bg": {
+          "family": "green",
+          "hex": "#1e2e1b",
+          "name": "swamp lair",
+          "shade": "0900"
+        },
+        "dim_fg": {
+          "family": "green",
+          "hex": "#a1b99c",
+          "name": "silent terra",
+          "shade": "0400"
+        },
+        "fg": {
+          "family": "green",
+          "hex": "#bcd2b7",
+          "name": "venom rhizome",
+          "shade": "0300"
+        },
+        "gutter": {
+          "family": "green",
+          "hex": "#577251",
+          "name": "reseda",
+          "shade": "0600"
+        },
+        "muted_fg": {
+          "family": "gray",
+          "hex": "#adb3ac",
+          "name": "fossil",
+          "shade": "0400"
+        },
+        "subtle_bg": {
+          "family": "green",
+          "hex": "#3a4e35",
+          "name": "lichen virus",
+          "shade": "0700"
+        }
+      },
+      "terminal": {
+        "bright_black": "#656b64",
+        "bright_blue": "#95b6cc",
+        "bright_cyan": "#8fbbb7",
+        "bright_green": "#a1b99c",
+        "bright_magenta": "#adaecf",
+        "bright_red": "#cba5b2",
+        "bright_white": "#adb3ac",
+        "bright_yellow": "#bcb18f",
+        "normal_black": "#444943",
+        "normal_blue": "#6892ac",
+        "normal_cyan": "#609893",
+        "normal_green": "#799673",
+        "normal_magenta": "#8788b0",
+        "normal_red": "#ab7d8d",
+        "normal_white": "#888e87",
+        "normal_yellow": "#998b62",
+        "primary_background": "#273823",
+        "primary_foreground": "#bcd2b7"
+      }
+    },
+    "zrdn": {
+      "config": {
+        "bg_family": "gray",
+        "bg_idx": 2,
+        "bright_idx": 7,
+        "contrast": "mid",
+        "fg_family": "gray",
+        "fg_idx": 9,
+        "normal_idx": 6,
+        "polarity": "light"
+      },
+      "roles": {
+        "bg": {
+          "family": "gray",
+          "hex": "#d3d9d2",
+          "name": "ash",
+          "shade": "0200"
+        },
+        "bright_fg": {
+          "family": "gray",
+          "hex": "#1c211b",
+          "name": "obsidian",
+          "shade": "1000"
+        },
+        "comment": {
+          "family": "gray",
+          "hex": "#656b64",
+          "name": "granite",
+          "shade": "0600"
+        },
+        "conceal": {
+          "family": "gray",
+          "hex": "#888e87",
+          "name": "pewter",
+          "shade": "0500"
+        },
+        "deeper_bg": {
+          "family": "gray",
+          "hex": "#e0e7df",
+          "name": "zeolite",
+          "shade": "0100"
+        },
+        "dim_fg": {
+          "family": "gray",
+          "hex": "#30342f",
+          "name": "shale",
+          "shade": "0800"
+        },
+        "fg": {
+          "family": "gray",
+          "hex": "#262a25",
+          "name": "graphite",
+          "shade": "0900"
+        },
+        "gutter": {
+          "family": "gray",
+          "hex": "#adb3ac",
+          "name": "fossil",
+          "shade": "0400"
+        },
+        "muted_fg": {
+          "family": "gray",
+          "hex": "#444943",
+          "name": "hornblende",
+          "shade": "0700"
+        },
+        "subtle_bg": {
+          "family": "gray",
+          "hex": "#c6cdc5",
+          "name": "moonstone",
+          "shade": "0300"
+        }
+      },
+      "terminal": {
+        "bright_black": "#444943",
+        "bright_blue": "#2d4c5e",
+        "bright_cyan": "#26504c",
+        "bright_green": "#3a4e35",
+        "bright_magenta": "#444461",
+        "bright_red": "#5d3d48",
+        "bright_white": "#888e87",
+        "bright_yellow": "#514729",
+        "normal_black": "#656b64",
+        "normal_blue": "#466f87",
+        "normal_cyan": "#3c746f",
+        "normal_green": "#577251",
+        "normal_magenta": "#64648b",
+        "normal_red": "#855a6a",
+        "normal_white": "#adb3ac",
+        "normal_yellow": "#756840",
+        "primary_background": "#d3d9d2",
+        "primary_foreground": "#262a25"
+      }
+    }
+  }
+}

@@ -7,7 +7,10 @@ the typing specification.
 import pytest
 
 from rsdx_rngr.cli import FORMATTERS
+from rsdx_rngr.core import generation
 from rsdx_rngr.formats.base import Formatter
+
+SYSTEM = generation.build_system()
 
 
 @pytest.mark.parametrize("name", sorted(FORMATTERS))
@@ -21,5 +24,9 @@ def test_each_adapter_registers_under_its_own_name(name: str) -> None:
 
 
 @pytest.mark.parametrize("name", sorted(FORMATTERS))
-def test_each_extension_starts_with_a_dot(name: str) -> None:
-    assert FORMATTERS[name].EXTENSION.startswith(".")
+def test_each_adapter_renders_named_files_that_end_in_a_newline(name: str) -> None:
+    files = FORMATTERS[name].render(SYSTEM)
+    assert files
+    for file_name, content in files.items():
+        assert "." in file_name
+        assert content.endswith("\n")

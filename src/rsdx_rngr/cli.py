@@ -4,30 +4,27 @@ import argparse
 import sys
 from pathlib import Path
 
-from rsdx_rngr import rules
 from rsdx_rngr.core import generation
-from rsdx_rngr.formats import alacritty, slack
+from rsdx_rngr.formats import alacritty, json_export, slack
 from rsdx_rngr.formats.base import Formatter
 
 FORMATTERS: dict[str, Formatter] = {
     alacritty.NAME: alacritty,
+    json_export.NAME: json_export,
     slack.NAME: slack,
 }
 
 
 def build(format_name: str, output_root: Path) -> list[Path]:
-    """Generate every variant for one format and return the written paths."""
-    formatter = FORMATTERS[format_name]
-    macro_palette = generation.generate_macro_palette()
+    """Generate one format and return the written paths."""
+    files = FORMATTERS[format_name].render(generation.build_system())
 
     output_dir = output_root / format_name
     output_dir.mkdir(parents=True, exist_ok=True)
 
     written = []
-    for name, config in rules.VARIANTS_CONFIG.items():
-        variant_palette = generation.generate_variant_palette(config, macro_palette)
-        content = formatter.render(name, variant_palette)
-        path = output_dir / f"rsdx-rngr-{name}{formatter.EXTENSION}"
+    for file_name, content in files.items():
+        path = output_dir / file_name
         path.write_text(content, encoding="utf-8")
         written.append(path)
     return written

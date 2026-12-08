@@ -1,108 +1,108 @@
-gray0000 #f6fcf5
-gray0100 #e0e7df
-gray0200 #d3d9d2
-gray0300 #c6cdc5
-gray0400 #adb3ac
-gray0500 #888e87
-gray0600 #656b64
-gray0700 #444943
-gray0800 #30342f
-gray0900 #262a25
-gray1000 #1c211b
-gray1100 #0b0f0a
-red0000 #f9eff2
-red0100 #fadbe5
-red0200 #eecdd8
-red0300 #e3bfcb
-red0400 #cba5b2
-red0500 #ab7d8d
-red0600 #855a6a
-red0700 #5d3d48
-red0800 #452933
-red0900 #392029
-red1000 #2d1820
-red1100 #1b1416
-orange0000 #f9efeb
-orange0100 #faded2
-orange0200 #efd0c3
-orange0300 #e4c2b4
-orange0400 #cca899
-orange0500 #ac816f
-orange0600 #875e4c
-orange0700 #5e3f32
-orange0800 #462b20
-orange0900 #392218
-orange1000 #2e1911
-orange1100 #1b1412
-yellow0000 #f5f2e9
-yellow0100 #ede4ca
-yellow0200 #e1d7ba
-yellow0300 #d5caab
-yellow0400 #bcb18f
-yellow0500 #998b62
-yellow0600 #756840
-yellow0700 #514729
-yellow0800 #3b3217
-yellow0900 #302810
-yellow1000 #251f09
-yellow1100 #181610
-green0000 #eef4ec
-green0100 #d8ebd4
-green0200 #cadec6
-green0300 #bcd2b7
-green0400 #a1b99c
-green0500 #799673
-green0600 #577251
-green0700 #3a4e35
-green0800 #273823
-green0900 #1e2e1b
-green1000 #162313
-green1100 #131712
-cyan0000 #e9f5f3
-cyan0100 #cbede9
-cyan0200 #bbe1dc
-cyan0300 #abd4d0
-cyan0400 #8fbbb7
-cyan0500 #609893
-cyan0600 #3c746f
-cyan0700 #26504c
-cyan0800 #133a37
-cyan0900 #0c2f2c
-cyan1000 #062522
-cyan1100 #101817
-blue0000 #ebf3f9
-blue0100 #cfe9fa
-blue0200 #bfdcef
-blue0300 #b0d0e4
-blue0400 #95b6cc
-blue0500 #6892ac
-blue0600 #466f87
-blue0700 #2d4c5e
-blue0800 #1b3646
-blue0900 #142c3a
-blue1000 #0c222e
-blue1100 #11171b
-magenta0000 #f0f1fa
-magenta0100 #e1e2fd
-magenta0200 #d4d5f2
-magenta0300 #c6c7e7
-magenta0400 #adaecf
-magenta0500 #8788b0
-magenta0600 #64648b
-magenta0700 #444461
-magenta0800 #303049
-magenta0900 #26263c
-magenta1000 #1d1d30
-magenta1100 #15151b
-pink0000 #f7eff5
-pink0100 #f4dcef
-pink0200 #e8cee3
-pink0300 #ddc1d7
-pink0400 #c4a6bf
-pink0500 #a27f9d
-pink0600 #7e5c78
-pink0700 #573e53
-pink0800 #402a3d
-pink0900 #352132
-pink1000 #291927
-pink1100 #191418
+gray0000 #f6fcf5 bonemeal
+gray0100 #e0e7df zeolite
+gray0200 #d3d9d2 ash
+gray0300 #c6cdc5 moonstone
+gray0400 #adb3ac fossil
+gray0500 #888e87 pewter
+gray0600 #656b64 granite
+gray0700 #444943 hornblende
+gray0800 #30342f shale
+gray0900 #262a25 graphite
+gray1000 #1c211b obsidian
+gray1100 #0b0f0a bone smoke
+red0000 #f9eff2 rose blush
+red0100 #fadbe5 rose pearl
+red0200 #eecdd8 rose quartz
+red0300 #e3bfcb rose clay
+red0400 #cba5b2 rose horizon
+red0500 #ab7d8d rose haze
+red0600 #855a6a rose dusk
+red0700 #5d3d48 rose eggplant
+red0800 #452933 rose flare
+red0900 #392029 rose thorn
+red1000 #2d1820 rose gloom
+red1100 #1b1416 rose licorice
+orange0000 #f9efeb shifting veil
+orange0100 #faded2 faded grain
+orange0200 #efd0c3 spice whisper
+orange0300 #e4c2b4 wan mirage
+orange0400 #cca899 pilgrimage shroud
+orange0500 #ac816f bazaar miasma
+orange0600 #875e4c sunset embers
+orange0700 #5e3f32 antumbric bloom
+orange0800 #462b20 penumbric bloom
+orange0900 #392218 umbric bloom
+orange1000 #2e1911 shaded dune
+orange1100 #1b1412 eclipse dune
+yellow0000 #f5f2e9 vapor vulture
+yellow0100 #ede4ca static gecko
+yellow0200 #e1d7ba pulse pangolin
+yellow0300 #d5caab surge scorpion
+yellow0400 #bcb18f jetstream jackal
+yellow0500 #998b62 crash caracal
+yellow0600 #756840 acid axolotl
+yellow0700 #514729 hazard hyena
+yellow0800 #3b3217 rumble hornet
+yellow0900 #302810 matrix mantis
+yellow1000 #251f09 ghost moth
+yellow1100 #181610 blackbox beetle
+green0000 #eef4ec phantom mist
+green0100 #d8ebd4 plasma growth
+green0200 #cadec6 holo spore
+green0300 #bcd2b7 venom rhizome
+green0400 #a1b99c silent terra
+green0500 #799673 ranger
+green0600 #577251 reseda
+green0700 #3a4e35 lichen virus
+green0800 #273823 shell rot
+green0900 #1e2e1b swamp lair
+green1000 #162313 cypher mire
+green1100 #131712 abyssal rift
+cyan0000 #e9f5f3 flashbang
+cyan0100 #cbede9 photic ops
+cyan0200 #bbe1dc pale verdigris
+cyan0300 #abd4d0 arctic camo
+cyan0400 #8fbbb7 battleship
+cyan0500 #609893 field fatigue
+cyan0600 #3c746f feldgrau
+cyan0700 #26504c gunmetal
+cyan0800 #133a37 murk camo
+cyan0900 #0c2f2c trench depths
+cyan1000 #062522 aphotic ops
+cyan1100 #101817 false flag
+blue0000 #ebf3f9 white space
+blue0100 #cfe9fa lunar lander
+blue0200 #bfdcef antimatter
+blue0300 #b0d0e4 uranian
+blue0400 #95b6cc orbit
+blue0500 #6892ac cadet
+blue0600 #466f87 space
+blue0700 #2d4c5e outer space
+blue0800 #1b3646 deep space
+blue0900 #142c3a dead space
+blue1000 #0c222e null moon
+blue1100 #11171b hushed nebula
+magenta0000 #f0f1fa ether violet
+magenta0100 #e1e2fd snow violet
+magenta0200 #d4d5f2 twilight violet
+magenta0300 #c6c7e7 cloud violet
+magenta0400 #adaecf amethyst violet
+magenta0500 #8788b0 hyper violet
+magenta0600 #64648b ultra violet
+magenta0700 #444461 shadow violet
+magenta0800 #303049 cinder violet
+magenta0900 #26263c night violet
+magenta1000 #1d1d30 garnet violet
+magenta1100 #15151b void violet
+pink0000 #f7eff5 ether blush
+pink0100 #f4dcef snow pearl
+pink0200 #e8cee3 twilight quartz
+pink0300 #ddc1d7 cloud clay
+pink0400 #c4a6bf amethyst horizon
+pink0500 #a27f9d hyper haze
+pink0600 #7e5c78 ultra dusk
+pink0700 #573e53 shadow eggplant
+pink0800 #402a3d cinder flare
+pink0900 #352132 night thorn
+pink1000 #291927 garnet gloom
+pink1100 #191418 void licorice

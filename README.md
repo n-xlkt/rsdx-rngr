@@ -32,10 +32,13 @@ The command works from any directory.
 | Format | Status |
 | --- | --- |
 | Alacritty | available |
+| JSON palette export | available |
 | Slack | available |
 | Neovim | see [rsdx-rngr.nvim](https://github.com/n-xlkt/rsdx-rngr.nvim) |
 | Ghostty, kitty, wezterm, Xresources | planned |
-| JSON palette export | planned |
+
+A port reads `dist/json/palette.json`. The file holds the 108 swatches, and
+each variant with its terminal colors and its roles.
 
 ## Variants
 
