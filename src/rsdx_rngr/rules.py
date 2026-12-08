@@ -107,6 +107,11 @@ def _derive_variant(contrast: Contrast, polarity: Polarity) -> VariantConfig:
     }
 
 
+DEFAULT_VARIANT = "rpls"
+
+# An alias helps discovery. It resolves to a codename and never replaces it.
+VARIANT_ALIASES = {"rsdx-rngr-dark": "rpls", "rsdx-rngr-light": "zrdn"}
+
 VARIANTS_CONFIG = {
     codename: _derive_variant(contrast, polarity)
     for (contrast, polarity), codename in VARIANT_CODENAMES.items()
