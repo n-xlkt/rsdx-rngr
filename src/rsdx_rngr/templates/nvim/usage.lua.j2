@@ -1,0 +1,18 @@
+---The usage guide, generated from the factory: the color of each element.
+---
+---Do not edit by hand. Each row names an element by its function, and each
+---variant gives the hex value of that row. tests/run.lua checks the highlight
+---groups against these values.
+---
+---Source: rsdx-rngr/src/rsdx_rngr/usage.py
+
+---@type table<string, table<string, string>>
+return {
+{%- for codename, variant in system.variants.items() %}
+  {{ codename }} = {
+{%- for slot, entry in variant.usage.items() %}
+    ['{{ slot }}'] = '{{ entry.hex }}',
+{%- endfor %}
+  },
+{%- endfor %}
+}
