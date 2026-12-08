@@ -276,6 +276,7 @@ Each document answers one question.
 | Document | Question |
 | --- | --- |
 | [docs/design-principles.md](docs/design-principles.md) | Why do the colors look like this? |
+| [docs/usage.md](docs/usage.md) | Which color does each element use? |
 | [docs/contract.md](docs/contract.md) | What can I depend on? |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | How is the code organized? |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | What rules must I follow to change it? |

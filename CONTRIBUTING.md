@@ -238,12 +238,13 @@ from the rules. `rsdx-rngr.nvim` copies its two data files from `dist/nvim/`.
 uv run rsdx-rngr --format alacritty
 ```
 
-The palette tables in `README.md` come from the `chips` format. A script copies
-them between the two palette markers. CI fails when the README differs.
+The palette tables in `README.md` and the tables in `docs/usage.md` come from the
+`chips` format. A script copies each one between its two markers. CI fails when
+a document differs.
 
 ```bash
 uv run rsdx-rngr --format chips
-uv run python .github/scripts/sync-readme.py
+uv run python .github/scripts/sync-docs.py
 ```
 
 ## Documents
@@ -255,6 +256,7 @@ uv run python .github/scripts/sync-readme.py
 | `CONTRIBUTING.md` | What rules must I follow to change it? |
 | `CHANGELOG.md` | What changed? |
 | `docs/design-principles.md` | Why do the colors look as they do? |
+| `docs/usage.md` | Which color does each element use? |
 | `docs/contract.md` | What can I depend on? |
 
 Rules:

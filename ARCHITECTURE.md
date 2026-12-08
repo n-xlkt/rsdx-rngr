@@ -46,6 +46,7 @@ adds a layer and gives nothing.
 src/rsdx_rngr/
 ├── rules.py          the rules, and the variant table they build
 ├── names.py          the name of each swatch
+├── usage.py          the usage guide: the color of each element
 ├── core/
 │   └── generation.py the palette, the reductions, the roles, the system
 ├── formats/
