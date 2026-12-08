@@ -45,12 +45,14 @@ adds a layer and gives nothing.
 ```text
 src/rsdx_rngr/
 ├── rules.py          the rules, and the variant table they build
+├── names.py          the name of each swatch
 ├── core/
-│   └── generation.py the macro palette, and the variant reduction
+│   └── generation.py the palette, the reductions, the roles, the system
 ├── formats/
 │   ├── base.py       the port every adapter satisfies
 │   ├── _environment.py  the shared Jinja environment
 │   ├── alacritty.py  one output adapter
+│   ├── json_export.py   one output adapter
 │   └── slack.py      one output adapter
 ├── templates/        loaded with importlib.resources, never by path
 └── cli.py            the driver
@@ -63,10 +65,16 @@ tests/
 ```mermaid
 flowchart LR
     R["rules.py"] --> M["macro palette<br/>9 x 12"]
+    N["names.py"] --> M
     R --> V["variant table<br/>6 configs"]
     M --> P["variant palette<br/>16 ANSI + pair"]
+    M --> O["roles<br/>10 per variant"]
     V --> P
-    P --> A["adapter"]
+    V --> O
+    M --> S["system"]
+    P --> S
+    O --> S
+    S --> A["adapter"]
     T["template"] --> A
     A --> F["dist/"]
 ```
@@ -97,9 +105,15 @@ Two properties follow from the structure:
 | Shape | Fields |
 | --- | --- |
 | `VariantConfig` | `contrast`, `polarity`, `bg_family`, `bg_idx`, `fg_family`, `fg_idx`, `normal_idx`, `bright_idx` |
-| `Swatch` | `shade`, `hex` |
+| `Swatch` | `shade`, `hex`, `name`, `oklch` |
 | `MacroPalette` | `family -> list[Swatch]` |
 | `VariantPalette` | 16 ANSI colors, and the primary pair |
+| `RoleSwatch` | `family`, `shade`, `hex`, `name` |
+| `Variant` | `config`, `terminal`, `roles` |
+| `System` | `schema_version`, `families`, `palette`, `variants`, `default`, `aliases` |
+
+Every adapter receives the `System`. A template for one variant reads
+`palette`, `variant`, and `system`.
 
 `VariantConfig` is a `TypedDict`. An index therefore types as an integer.
 
@@ -119,7 +133,7 @@ function.
 Nothing in `core/` changes.
 
 1. Add `src/rsdx_rngr/templates/<format>.<ext>.j2` for a flat format.
-2. Add `src/rsdx_rngr/formats/<format>.py`. Give it `NAME`, `EXTENSION`, and
-   `render(variant_name, palette)`.
+2. Add `src/rsdx_rngr/formats/<format>.py`. Give it `NAME` and
+   `render(system)`. The function returns each file name with its content.
 3. Add the module to `FORMATTERS` in `cli.py`.
 4. Add a golden test.

@@ -37,8 +37,39 @@ differently, this document wins.
 
 - All 108 swatches carry a name, such as `bonemeal`, `ranger`, `reseda`, and
   `abyssal rift`.
-- The factory owns the names. Every export carries them.
-- One file records each name. A rename breaks every consumer.
+- The factory owns the names. `src/rsdx_rngr/names.py` records each name once.
+- The JSON export carries the names.
+- A rename breaks every consumer.
+
+## Roles
+
+Each variant has 10 structural roles. Each role steps away from the variant
+background. The polarity gives the sign of each step.
+
+| Role | Shade |
+| --- | --- |
+| `bg` | the background |
+| `deeper_bg` | 1 step toward the background end |
+| `subtle_bg` | 1 step toward the foreground |
+| `gutter` | 2 steps toward the foreground |
+| `conceal` | 3 steps toward the foreground |
+| `comment` | the normal accent index, always gray |
+| `muted_fg` | 1 step past `comment` |
+| `dim_fg` | 1 step short of the foreground |
+| `fg` | the foreground |
+| `bright_fg` | 1 step past the foreground |
+
+- `comment` and `muted_fg` stay gray in every variant. Use them on `bg` only.
+  Text on a panel needs `dim_fg` or more contrast.
+- A step past the end of the ramp stops at the last shade.
+
+## The JSON export
+
+- The path is `dist/json/palette.json`.
+- The file holds `schema_version`, `families`, `palette`, `variants`, `default`,
+  and `aliases`.
+- Each swatch holds its `shade`, `hex`, `name`, and `oklch` coordinates.
+- Each variant holds its `config`, its 16 `terminal` colors, and its `roles`.
 
 ## Invariants
 
@@ -56,14 +87,17 @@ A test holds each one.
 | Bright holds more contrast in all 8 ANSI slots | `tests/core/test_variant_palette.py` |
 | ANSI black differs from ANSI white | `tests/core/test_variant_palette.py` |
 | All 108 colors sit inside the sRGB gamut | `tests/core/test_palette.py` |
-| The 108 values do not change | `tests/core/golden_macro_palette.txt` |
+| The 108 values and names do not change | `tests/core/golden_macro_palette.txt` |
+| Each name is unique | `tests/core/test_names.py` |
+| A light variant mirrors the roles of its dark partner | `tests/core/test_roles.py` |
+| `bg` and `fg` are the primary pair | `tests/core/test_roles.py` |
 
 ## Not stable
 
 | Item | Reason |
 | --- | --- |
-| The 10 role names | The factory does not own them. |
-| The JSON export format | The version field becomes the contract. |
+| The 10 role names and offsets | The role set can change before `v1.0.0`. |
+| The JSON export format | `schema_version` increases when the format changes. |
 | Any `rsdx_rngr.*` import path | Consume the JSON export or the generated files. |
 | The exact hex values | A ramp change moves them. |
 
