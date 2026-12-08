@@ -6,10 +6,13 @@ from pathlib import Path
 
 from rsdx_rngr import rules
 from rsdx_rngr.core import generation
-from rsdx_rngr.formats import alacritty
+from rsdx_rngr.formats import alacritty, slack
 from rsdx_rngr.formats.base import Formatter
 
-FORMATTERS: dict[str, Formatter] = {alacritty.NAME: alacritty}
+FORMATTERS: dict[str, Formatter] = {
+    alacritty.NAME: alacritty,
+    slack.NAME: slack,
+}
 
 
 def build(format_name: str, output_root: Path) -> list[Path]:

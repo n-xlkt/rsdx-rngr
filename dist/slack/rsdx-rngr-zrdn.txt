@@ -1,0 +1,16 @@
+# rsdx-rngr color system
+# variant: zrdn
+# generated file. do not edit by hand.
+#
+# Slack holds four theme colors. Open Preferences, then Appearance, then Custom
+# theme, and put each value in the field of the same name. A custom theme
+# colors the navigation only, so set the color mode to match the polarity.
+#
+# The navigation takes the variant background. The other three take the bright
+# accent tier, because Slack draws them small: a presence dot, a badge, and a
+# selected row.
+
+System navigation   #d3d9d2
+Selected items      #2d4c5e
+Presence indication #3a4e35
+Notifications       #5d3d48

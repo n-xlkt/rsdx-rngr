@@ -33,10 +33,18 @@ jobs:
         run: uv run deptry .
       - name: vulnerabilities
         run: uv run pip-audit --skip-editable
+      # Read the format list from the registry. A new adapter then reaches this
+      # gate without an edit here.
       - name: the committed output matches the rules
         run: |
-          uv run rsdx-rngr --format alacritty
-          git diff --exit-code dist/
+          formats=$(uv run python -c \
+            'from rsdx_rngr.cli import FORMATTERS; print(" ".join(sorted(FORMATTERS)))')
+          test -n "$formats"
+          for format in $formats; do uv run rsdx-rngr --format "$format"; done
+          # porcelain, not diff. A new format writes an untracked directory,
+          # and git diff cannot see one.
+          dirty=$(git status --porcelain dist/)
+          if [ -n "$dirty" ]; then echo "$dirty"; exit 1; fi
       - name: the command works outside the repository
         run: |
           cd "$(mktemp -d)"
