@@ -58,7 +58,13 @@ pre-push:
     audit:
       run: uv run pip-audit --skip-editable
     generated-output-is-current:
-      # dist/ must match the rules on every push.
+      # dist/ must match the rules on every push. The format list comes from the
+      # registry, and the check reads porcelain because a new format writes an
+      # untracked directory that git diff cannot see.
       run: |
-        uv run rsdx-rngr --format alacritty >/dev/null
-        git diff --exit-code --stat dist/
+        formats=$(uv run python -c \
+          'from rsdx_rngr.cli import FORMATTERS; print(" ".join(sorted(FORMATTERS)))')
+        test -n "$formats"
+        for format in $formats; do uv run rsdx-rngr --format "$format" >/dev/null; done
+        dirty=$(git status --porcelain dist/)
+        if [ -n "$dirty" ]; then echo "$dirty"; exit 1; fi

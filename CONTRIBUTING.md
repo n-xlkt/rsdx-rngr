@@ -181,7 +181,7 @@ Every suppression carries a reason.
 | ruff `CPY001` | A copyright header on each file breaks the comment policy. |
 | ruff `T201` in `cli.py` | A driver reports on stdout. |
 | ruff `S101`, `PLR2004`, `D103`, `INP001` in tests | Standard for a test tree. |
-| `# noqa: S701` in `alacritty.py` | The rule targets HTML. The template emits TOML. Escaping corrupts it. |
+| `# noqa: S701` in `formats/_environment.py` | The rule targets HTML. No adapter emits HTML, and escaping corrupts the formats that do exist. One environment holds the suppression for every adapter. |
 | `indent_size = unset` for Markdown | An ordered-list continuation takes 3 spaces. |
 | ruff `N802` in `formats/base.py` | The port declares `NAME` and `EXTENSION` as read-only properties, so a module satisfies it. |
 

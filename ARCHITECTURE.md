@@ -48,7 +48,10 @@ src/rsdx_rngr/
 ├── core/
 │   └── generation.py the macro palette, and the variant reduction
 ├── formats/
-│   └── alacritty.py  one output adapter
+│   ├── base.py       the port every adapter satisfies
+│   ├── _environment.py  the shared Jinja environment
+│   ├── alacritty.py  one output adapter
+│   └── slack.py      one output adapter
 ├── templates/        loaded with importlib.resources, never by path
 └── cli.py            the driver
 tests/
