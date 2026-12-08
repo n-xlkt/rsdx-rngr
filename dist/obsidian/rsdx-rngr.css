@@ -1,0 +1,602 @@
+/*
+rsdx-rngr color system for Obsidian, on top of the Minimal theme.
+generated file. do not edit by hand.
+
+1. Copy this file to <vault>/.obsidian/snippets/ and enable it in Appearance.
+2. Set the Minimal color scheme to Default in Minimal Theme Settings.
+3. Pick the dark variant and the light variant in Style Settings.
+
+Each variant sets the Minimal background contrast too, so the Minimal contrast
+setting does not change these colors. Pick sknt or sxbx for high contrast.
+*/
+
+/* @settings
+
+name: rsdx-rngr
+id: rsdx-rngr
+settings:
+    -
+        id: rsdx-rngr-dark
+        title: Dark variant
+        description: The variant that dark mode uses.
+        type: class-select
+        allowEmpty: false
+        default: rsdx-rngr-dark-rpls
+        options:
+            -
+                label: sknt (high contrast, gray background)
+                value: rsdx-rngr-dark-sknt
+            -
+                label: rpls (mid contrast, gray background)
+                value: rsdx-rngr-dark-rpls
+            -
+                label: xybr (low contrast, green background)
+                value: rsdx-rngr-dark-xybr
+    -
+        id: rsdx-rngr-light
+        title: Light variant
+        description: The variant that light mode uses.
+        type: class-select
+        allowEmpty: false
+        default: rsdx-rngr-light-zrdn
+        options:
+            -
+                label: sxbx (high contrast, gray background)
+                value: rsdx-rngr-light-sxbx
+            -
+                label: zrdn (mid contrast, gray background)
+                value: rsdx-rngr-light-zrdn
+            -
+                label: kxxn (low contrast, green background)
+                value: rsdx-rngr-light-kxxn
+
+*/
+
+body {
+    --rsdx-gray-0000: #f6fcf5; /* bonemeal */
+    --rsdx-gray-0000-rgb: 246,252,245;
+    --rsdx-gray-0100: #e0e7df; /* zeolite */
+    --rsdx-gray-0100-rgb: 224,231,223;
+    --rsdx-gray-0200: #d3d9d2; /* ash */
+    --rsdx-gray-0200-rgb: 211,217,210;
+    --rsdx-gray-0300: #c6cdc5; /* moonstone */
+    --rsdx-gray-0300-rgb: 198,205,197;
+    --rsdx-gray-0400: #adb3ac; /* fossil */
+    --rsdx-gray-0400-rgb: 173,179,172;
+    --rsdx-gray-0500: #888e87; /* pewter */
+    --rsdx-gray-0500-rgb: 136,142,135;
+    --rsdx-gray-0600: #656b64; /* granite */
+    --rsdx-gray-0600-rgb: 101,107,100;
+    --rsdx-gray-0700: #444943; /* hornblende */
+    --rsdx-gray-0700-rgb: 68,73,67;
+    --rsdx-gray-0800: #30342f; /* shale */
+    --rsdx-gray-0800-rgb: 48,52,47;
+    --rsdx-gray-0900: #262a25; /* graphite */
+    --rsdx-gray-0900-rgb: 38,42,37;
+    --rsdx-gray-1000: #1c211b; /* obsidian */
+    --rsdx-gray-1000-rgb: 28,33,27;
+    --rsdx-gray-1100: #0b0f0a; /* bone smoke */
+    --rsdx-gray-1100-rgb: 11,15,10;
+    --rsdx-red-0000: #f9eff2; /* rose blush */
+    --rsdx-red-0000-rgb: 249,239,242;
+    --rsdx-red-0100: #fadbe5; /* rose pearl */
+    --rsdx-red-0100-rgb: 250,219,229;
+    --rsdx-red-0200: #eecdd8; /* rose quartz */
+    --rsdx-red-0200-rgb: 238,205,216;
+    --rsdx-red-0300: #e3bfcb; /* rose clay */
+    --rsdx-red-0300-rgb: 227,191,203;
+    --rsdx-red-0400: #cba5b2; /* rose horizon */
+    --rsdx-red-0400-rgb: 203,165,178;
+    --rsdx-red-0500: #ab7d8d; /* rose haze */
+    --rsdx-red-0500-rgb: 171,125,141;
+    --rsdx-red-0600: #855a6a; /* rose dusk */
+    --rsdx-red-0600-rgb: 133,90,106;
+    --rsdx-red-0700: #5d3d48; /* rose eggplant */
+    --rsdx-red-0700-rgb: 93,61,72;
+    --rsdx-red-0800: #452933; /* rose flare */
+    --rsdx-red-0800-rgb: 69,41,51;
+    --rsdx-red-0900: #392029; /* rose thorn */
+    --rsdx-red-0900-rgb: 57,32,41;
+    --rsdx-red-1000: #2d1820; /* rose gloom */
+    --rsdx-red-1000-rgb: 45,24,32;
+    --rsdx-red-1100: #1b1416; /* rose licorice */
+    --rsdx-red-1100-rgb: 27,20,22;
+    --rsdx-orange-0000: #f9efeb; /* shifting veil */
+    --rsdx-orange-0000-rgb: 249,239,235;
+    --rsdx-orange-0100: #faded2; /* faded grain */
+    --rsdx-orange-0100-rgb: 250,222,210;
+    --rsdx-orange-0200: #efd0c3; /* spice whisper */
+    --rsdx-orange-0200-rgb: 239,208,195;
+    --rsdx-orange-0300: #e4c2b4; /* wan mirage */
+    --rsdx-orange-0300-rgb: 228,194,180;
+    --rsdx-orange-0400: #cca899; /* pilgrimage shroud */
+    --rsdx-orange-0400-rgb: 204,168,153;
+    --rsdx-orange-0500: #ac816f; /* bazaar miasma */
+    --rsdx-orange-0500-rgb: 172,129,111;
+    --rsdx-orange-0600: #875e4c; /* sunset embers */
+    --rsdx-orange-0600-rgb: 135,94,76;
+    --rsdx-orange-0700: #5e3f32; /* antumbric bloom */
+    --rsdx-orange-0700-rgb: 94,63,50;
+    --rsdx-orange-0800: #462b20; /* penumbric bloom */
+    --rsdx-orange-0800-rgb: 70,43,32;
+    --rsdx-orange-0900: #392218; /* umbric bloom */
+    --rsdx-orange-0900-rgb: 57,34,24;
+    --rsdx-orange-1000: #2e1911; /* shaded dune */
+    --rsdx-orange-1000-rgb: 46,25,17;
+    --rsdx-orange-1100: #1b1412; /* eclipse dune */
+    --rsdx-orange-1100-rgb: 27,20,18;
+    --rsdx-yellow-0000: #f5f2e9; /* vapor vulture */
+    --rsdx-yellow-0000-rgb: 245,242,233;
+    --rsdx-yellow-0100: #ede4ca; /* static gecko */
+    --rsdx-yellow-0100-rgb: 237,228,202;
+    --rsdx-yellow-0200: #e1d7ba; /* pulse pangolin */
+    --rsdx-yellow-0200-rgb: 225,215,186;
+    --rsdx-yellow-0300: #d5caab; /* surge scorpion */
+    --rsdx-yellow-0300-rgb: 213,202,171;
+    --rsdx-yellow-0400: #bcb18f; /* jetstream jackal */
+    --rsdx-yellow-0400-rgb: 188,177,143;
+    --rsdx-yellow-0500: #998b62; /* crash caracal */
+    --rsdx-yellow-0500-rgb: 153,139,98;
+    --rsdx-yellow-0600: #756840; /* acid axolotl */
+    --rsdx-yellow-0600-rgb: 117,104,64;
+    --rsdx-yellow-0700: #514729; /* hazard hyena */
+    --rsdx-yellow-0700-rgb: 81,71,41;
+    --rsdx-yellow-0800: #3b3217; /* rumble hornet */
+    --rsdx-yellow-0800-rgb: 59,50,23;
+    --rsdx-yellow-0900: #302810; /* matrix mantis */
+    --rsdx-yellow-0900-rgb: 48,40,16;
+    --rsdx-yellow-1000: #251f09; /* ghost moth */
+    --rsdx-yellow-1000-rgb: 37,31,9;
+    --rsdx-yellow-1100: #181610; /* blackbox beetle */
+    --rsdx-yellow-1100-rgb: 24,22,16;
+    --rsdx-green-0000: #eef4ec; /* phantom mist */
+    --rsdx-green-0000-rgb: 238,244,236;
+    --rsdx-green-0100: #d8ebd4; /* plasma growth */
+    --rsdx-green-0100-rgb: 216,235,212;
+    --rsdx-green-0200: #cadec6; /* holo spore */
+    --rsdx-green-0200-rgb: 202,222,198;
+    --rsdx-green-0300: #bcd2b7; /* venom rhizome */
+    --rsdx-green-0300-rgb: 188,210,183;
+    --rsdx-green-0400: #a1b99c; /* silent terra */
+    --rsdx-green-0400-rgb: 161,185,156;
+    --rsdx-green-0500: #799673; /* ranger */
+    --rsdx-green-0500-rgb: 121,150,115;
+    --rsdx-green-0600: #577251; /* reseda */
+    --rsdx-green-0600-rgb: 87,114,81;
+    --rsdx-green-0700: #3a4e35; /* lichen virus */
+    --rsdx-green-0700-rgb: 58,78,53;
+    --rsdx-green-0800: #273823; /* shell rot */
+    --rsdx-green-0800-rgb: 39,56,35;
+    --rsdx-green-0900: #1e2e1b; /* swamp lair */
+    --rsdx-green-0900-rgb: 30,46,27;
+    --rsdx-green-1000: #162313; /* cypher mire */
+    --rsdx-green-1000-rgb: 22,35,19;
+    --rsdx-green-1100: #131712; /* abyssal rift */
+    --rsdx-green-1100-rgb: 19,23,18;
+    --rsdx-cyan-0000: #e9f5f3; /* flashbang */
+    --rsdx-cyan-0000-rgb: 233,245,243;
+    --rsdx-cyan-0100: #cbede9; /* photic ops */
+    --rsdx-cyan-0100-rgb: 203,237,233;
+    --rsdx-cyan-0200: #bbe1dc; /* pale verdigris */
+    --rsdx-cyan-0200-rgb: 187,225,220;
+    --rsdx-cyan-0300: #abd4d0; /* arctic camo */
+    --rsdx-cyan-0300-rgb: 171,212,208;
+    --rsdx-cyan-0400: #8fbbb7; /* battleship */
+    --rsdx-cyan-0400-rgb: 143,187,183;
+    --rsdx-cyan-0500: #609893; /* field fatigue */
+    --rsdx-cyan-0500-rgb: 96,152,147;
+    --rsdx-cyan-0600: #3c746f; /* feldgrau */
+    --rsdx-cyan-0600-rgb: 60,116,111;
+    --rsdx-cyan-0700: #26504c; /* gunmetal */
+    --rsdx-cyan-0700-rgb: 38,80,76;
+    --rsdx-cyan-0800: #133a37; /* murk camo */
+    --rsdx-cyan-0800-rgb: 19,58,55;
+    --rsdx-cyan-0900: #0c2f2c; /* trench depths */
+    --rsdx-cyan-0900-rgb: 12,47,44;
+    --rsdx-cyan-1000: #062522; /* aphotic ops */
+    --rsdx-cyan-1000-rgb: 6,37,34;
+    --rsdx-cyan-1100: #101817; /* false flag */
+    --rsdx-cyan-1100-rgb: 16,24,23;
+    --rsdx-blue-0000: #ebf3f9; /* white space */
+    --rsdx-blue-0000-rgb: 235,243,249;
+    --rsdx-blue-0100: #cfe9fa; /* lunar lander */
+    --rsdx-blue-0100-rgb: 207,233,250;
+    --rsdx-blue-0200: #bfdcef; /* antimatter */
+    --rsdx-blue-0200-rgb: 191,220,239;
+    --rsdx-blue-0300: #b0d0e4; /* uranian */
+    --rsdx-blue-0300-rgb: 176,208,228;
+    --rsdx-blue-0400: #95b6cc; /* orbit */
+    --rsdx-blue-0400-rgb: 149,182,204;
+    --rsdx-blue-0500: #6892ac; /* cadet */
+    --rsdx-blue-0500-rgb: 104,146,172;
+    --rsdx-blue-0600: #466f87; /* space */
+    --rsdx-blue-0600-rgb: 70,111,135;
+    --rsdx-blue-0700: #2d4c5e; /* outer space */
+    --rsdx-blue-0700-rgb: 45,76,94;
+    --rsdx-blue-0800: #1b3646; /* deep space */
+    --rsdx-blue-0800-rgb: 27,54,70;
+    --rsdx-blue-0900: #142c3a; /* dead space */
+    --rsdx-blue-0900-rgb: 20,44,58;
+    --rsdx-blue-1000: #0c222e; /* null moon */
+    --rsdx-blue-1000-rgb: 12,34,46;
+    --rsdx-blue-1100: #11171b; /* hushed nebula */
+    --rsdx-blue-1100-rgb: 17,23,27;
+    --rsdx-magenta-0000: #f0f1fa; /* ether violet */
+    --rsdx-magenta-0000-rgb: 240,241,250;
+    --rsdx-magenta-0100: #e1e2fd; /* snow violet */
+    --rsdx-magenta-0100-rgb: 225,226,253;
+    --rsdx-magenta-0200: #d4d5f2; /* twilight violet */
+    --rsdx-magenta-0200-rgb: 212,213,242;
+    --rsdx-magenta-0300: #c6c7e7; /* cloud violet */
+    --rsdx-magenta-0300-rgb: 198,199,231;
+    --rsdx-magenta-0400: #adaecf; /* amethyst violet */
+    --rsdx-magenta-0400-rgb: 173,174,207;
+    --rsdx-magenta-0500: #8788b0; /* hyper violet */
+    --rsdx-magenta-0500-rgb: 135,136,176;
+    --rsdx-magenta-0600: #64648b; /* ultra violet */
+    --rsdx-magenta-0600-rgb: 100,100,139;
+    --rsdx-magenta-0700: #444461; /* shadow violet */
+    --rsdx-magenta-0700-rgb: 68,68,97;
+    --rsdx-magenta-0800: #303049; /* cinder violet */
+    --rsdx-magenta-0800-rgb: 48,48,73;
+    --rsdx-magenta-0900: #26263c; /* night violet */
+    --rsdx-magenta-0900-rgb: 38,38,60;
+    --rsdx-magenta-1000: #1d1d30; /* garnet violet */
+    --rsdx-magenta-1000-rgb: 29,29,48;
+    --rsdx-magenta-1100: #15151b; /* void violet */
+    --rsdx-magenta-1100-rgb: 21,21,27;
+    --rsdx-pink-0000: #f7eff5; /* ether blush */
+    --rsdx-pink-0000-rgb: 247,239,245;
+    --rsdx-pink-0100: #f4dcef; /* snow pearl */
+    --rsdx-pink-0100-rgb: 244,220,239;
+    --rsdx-pink-0200: #e8cee3; /* twilight quartz */
+    --rsdx-pink-0200-rgb: 232,206,227;
+    --rsdx-pink-0300: #ddc1d7; /* cloud clay */
+    --rsdx-pink-0300-rgb: 221,193,215;
+    --rsdx-pink-0400: #c4a6bf; /* amethyst horizon */
+    --rsdx-pink-0400-rgb: 196,166,191;
+    --rsdx-pink-0500: #a27f9d; /* hyper haze */
+    --rsdx-pink-0500-rgb: 162,127,157;
+    --rsdx-pink-0600: #7e5c78; /* ultra dusk */
+    --rsdx-pink-0600-rgb: 126,92,120;
+    --rsdx-pink-0700: #573e53; /* shadow eggplant */
+    --rsdx-pink-0700-rgb: 87,62,83;
+    --rsdx-pink-0800: #402a3d; /* cinder flare */
+    --rsdx-pink-0800-rgb: 64,42,61;
+    --rsdx-pink-0900: #352132; /* night thorn */
+    --rsdx-pink-0900-rgb: 53,33,50;
+    --rsdx-pink-1000: #291927; /* garnet gloom */
+    --rsdx-pink-1000-rgb: 41,25,39;
+    --rsdx-pink-1100: #191418; /* void licorice */
+    --rsdx-pink-1100-rgb: 25,20,24;
+}
+
+.theme-dark.rsdx-rngr-dark-sknt,
+.theme-dark.rsdx-rngr-dark-sknt.minimal-dark-tonal,
+.theme-dark.rsdx-rngr-dark-sknt.minimal-dark-contrast,
+.theme-dark.rsdx-rngr-dark-sknt.minimal-dark-black {
+    --base-h: 108;
+    --base-s: 20%;
+    --base-l: 4.9%;
+    --accent-h: 109.66;
+    --accent-s: 17.16%;
+    --accent-l: 66.86%;
+
+    --color-red: #cba5b2;
+    --color-orange: #cca899;
+    --color-yellow: #bcb18f;
+    --color-green: #a1b99c;
+    --color-cyan: #8fbbb7;
+    --color-blue: #95b6cc;
+    --color-purple: #adaecf;
+    --color-pink: #c4a6bf;
+    --color-red-rgb: 203,165,178;
+    --color-orange-rgb: 204,168,153;
+    --color-yellow-rgb: 188,177,143;
+    --color-green-rgb: 161,185,156;
+    --color-cyan-rgb: 143,187,183;
+    --color-blue-rgb: 149,182,204;
+    --color-purple-rgb: 173,174,207;
+    --color-pink-rgb: 196,166,191;
+
+    --bg1: #0b0f0a;
+    --bg2: #131712;
+    --bg3: #262a25;
+    --ui1: #1e2e1b;
+    --ui2: #0c2f2c;
+    --ui3: #142c3a;
+    --tx1: #f6fcf5;
+    --tx2: #adb3ac;
+    --tx3: #888e87;
+    --tx4: #bcd2b7;
+    --ax1: #95b6cc;
+    --ax2: #6892ac;
+    --ax3: #adaecf;
+    --ax4: #8788b0;
+    --hl1: rgba(188,177,143, 0.35);
+    --hl2: rgba(204,168,153, 0.35);
+    --tag-color: var(--ax1);
+}
+.theme-dark.rsdx-rngr-dark-sknt .is-flashing,
+.theme-dark.rsdx-rngr-dark-sknt .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: #181610;
+}
+
+.theme-light.rsdx-rngr-light-sxbx,
+.theme-light.rsdx-rngr-light-sxbx.minimal-light-tonal,
+.theme-light.rsdx-rngr-light-sxbx.minimal-light-contrast,
+.theme-light.rsdx-rngr-light-sxbx.minimal-light-white {
+    --base-h: 111.43;
+    --base-s: 53.85%;
+    --base-l: 97.45%;
+    --accent-h: 108;
+    --accent-s: 19.08%;
+    --accent-l: 25.69%;
+
+    --color-red: #5d3d48;
+    --color-orange: #5e3f32;
+    --color-yellow: #514729;
+    --color-green: #3a4e35;
+    --color-cyan: #26504c;
+    --color-blue: #2d4c5e;
+    --color-purple: #444461;
+    --color-pink: #573e53;
+    --color-red-rgb: 93,61,72;
+    --color-orange-rgb: 94,63,50;
+    --color-yellow-rgb: 81,71,41;
+    --color-green-rgb: 58,78,53;
+    --color-cyan-rgb: 38,80,76;
+    --color-blue-rgb: 45,76,94;
+    --color-purple-rgb: 68,68,97;
+    --color-pink-rgb: 87,62,83;
+
+    --bg1: #f6fcf5;
+    --bg2: #eef4ec;
+    --bg3: #d3d9d2;
+    --ui1: #cadec6;
+    --ui2: #bbe1dc;
+    --ui3: #bfdcef;
+    --tx1: #0b0f0a;
+    --tx2: #444943;
+    --tx3: #656b64;
+    --tx4: #273823;
+    --ax1: #2d4c5e;
+    --ax2: #466f87;
+    --ax3: #444461;
+    --ax4: #64648b;
+    --hl1: rgba(81,71,41, 0.35);
+    --hl2: rgba(94,63,50, 0.35);
+    --tag-color: var(--ax1);
+}
+.theme-light.rsdx-rngr-light-sxbx .is-flashing,
+.theme-light.rsdx-rngr-light-sxbx .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: #f5f2e9;
+}
+
+.theme-dark.rsdx-rngr-dark-rpls,
+.theme-dark.rsdx-rngr-dark-rpls.minimal-dark-tonal,
+.theme-dark.rsdx-rngr-dark-rpls.minimal-dark-contrast,
+.theme-dark.rsdx-rngr-dark-rpls.minimal-dark-black {
+    --base-h: 108;
+    --base-s: 6.33%;
+    --base-l: 15.49%;
+    --accent-h: 109.71;
+    --accent-s: 14.29%;
+    --accent-l: 51.96%;
+
+    --color-red: #ab7d8d;
+    --color-orange: #ac816f;
+    --color-yellow: #998b62;
+    --color-green: #799673;
+    --color-cyan: #609893;
+    --color-blue: #6892ac;
+    --color-purple: #8788b0;
+    --color-pink: #a27f9d;
+    --color-red-rgb: 171,125,141;
+    --color-orange-rgb: 172,129,111;
+    --color-yellow-rgb: 153,139,98;
+    --color-green-rgb: 121,150,115;
+    --color-cyan-rgb: 96,152,147;
+    --color-blue-rgb: 104,146,172;
+    --color-purple-rgb: 135,136,176;
+    --color-pink-rgb: 162,127,157;
+
+    --bg1: #262a25;
+    --bg2: #162313;
+    --bg3: #444943;
+    --ui1: #3a4e35;
+    --ui2: #26504c;
+    --ui3: #2d4c5e;
+    --tx1: #d3d9d2;
+    --tx2: #888e87;
+    --tx3: #656b64;
+    --tx4: #a1b99c;
+    --ax1: #6892ac;
+    --ax2: #466f87;
+    --ax3: #8788b0;
+    --ax4: #64648b;
+    --hl1: rgba(153,139,98, 0.35);
+    --hl2: rgba(172,129,111, 0.35);
+    --tag-color: var(--ax1);
+}
+.theme-dark.rsdx-rngr-dark-rpls .is-flashing,
+.theme-dark.rsdx-rngr-dark-rpls .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: #302810;
+}
+
+.theme-light.rsdx-rngr-light-zrdn,
+.theme-light.rsdx-rngr-light-zrdn.minimal-light-tonal,
+.theme-light.rsdx-rngr-light-zrdn.minimal-light-contrast,
+.theme-light.rsdx-rngr-light-zrdn.minimal-light-white {
+    --base-h: 111.43;
+    --base-s: 8.43%;
+    --base-l: 83.73%;
+    --accent-h: 109.09;
+    --accent-s: 16.92%;
+    --accent-l: 38.24%;
+
+    --color-red: #855a6a;
+    --color-orange: #875e4c;
+    --color-yellow: #756840;
+    --color-green: #577251;
+    --color-cyan: #3c746f;
+    --color-blue: #466f87;
+    --color-purple: #64648b;
+    --color-pink: #7e5c78;
+    --color-red-rgb: 133,90,106;
+    --color-orange-rgb: 135,94,76;
+    --color-yellow-rgb: 117,104,64;
+    --color-green-rgb: 87,114,81;
+    --color-cyan-rgb: 60,116,111;
+    --color-blue-rgb: 70,111,135;
+    --color-purple-rgb: 100,100,139;
+    --color-pink-rgb: 126,92,120;
+
+    --bg1: #d3d9d2;
+    --bg2: #d8ebd4;
+    --bg3: #adb3ac;
+    --ui1: #a1b99c;
+    --ui2: #8fbbb7;
+    --ui3: #95b6cc;
+    --tx1: #262a25;
+    --tx2: #656b64;
+    --tx3: #888e87;
+    --tx4: #3a4e35;
+    --ax1: #466f87;
+    --ax2: #6892ac;
+    --ax3: #64648b;
+    --ax4: #8788b0;
+    --hl1: rgba(117,104,64, 0.35);
+    --hl2: rgba(135,94,76, 0.35);
+    --tag-color: var(--ax1);
+}
+.theme-light.rsdx-rngr-light-zrdn .is-flashing,
+.theme-light.rsdx-rngr-light-zrdn .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: #e1d7ba;
+}
+
+.theme-dark.rsdx-rngr-dark-xybr,
+.theme-dark.rsdx-rngr-dark-xybr.minimal-dark-tonal,
+.theme-dark.rsdx-rngr-dark-xybr.minimal-dark-contrast,
+.theme-dark.rsdx-rngr-dark-xybr.minimal-dark-black {
+    --base-h: 108.57;
+    --base-s: 23.08%;
+    --base-l: 17.84%;
+    --accent-h: 109.71;
+    --accent-s: 14.29%;
+    --accent-l: 51.96%;
+
+    --color-red: #ab7d8d;
+    --color-orange: #ac816f;
+    --color-yellow: #998b62;
+    --color-green: #799673;
+    --color-cyan: #609893;
+    --color-blue: #6892ac;
+    --color-purple: #8788b0;
+    --color-pink: #a27f9d;
+    --color-red-rgb: 171,125,141;
+    --color-orange-rgb: 172,129,111;
+    --color-yellow-rgb: 153,139,98;
+    --color-green-rgb: 121,150,115;
+    --color-cyan-rgb: 96,152,147;
+    --color-blue-rgb: 104,146,172;
+    --color-purple-rgb: 135,136,176;
+    --color-pink-rgb: 162,127,157;
+
+    --bg1: #273823;
+    --bg2: #1e2e1b;
+    --bg3: #577251;
+    --ui1: #577251;
+    --ui2: #3c746f;
+    --ui3: #466f87;
+    --tx1: #bcd2b7;
+    --tx2: #888e87;
+    --tx3: #656b64;
+    --tx4: #a1b99c;
+    --ax1: #6892ac;
+    --ax2: #466f87;
+    --ax3: #8788b0;
+    --ax4: #64648b;
+    --hl1: rgba(153,139,98, 0.35);
+    --hl2: rgba(172,129,111, 0.35);
+    --tag-color: var(--ax1);
+}
+.theme-dark.rsdx-rngr-dark-xybr .is-flashing,
+.theme-dark.rsdx-rngr-dark-xybr .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: #3b3217;
+}
+
+.theme-light.rsdx-rngr-light-kxxn,
+.theme-light.rsdx-rngr-light-kxxn.minimal-light-tonal,
+.theme-light.rsdx-rngr-light-kxxn.minimal-light-contrast,
+.theme-light.rsdx-rngr-light-kxxn.minimal-light-white {
+    --base-h: 108.89;
+    --base-s: 23.08%;
+    --base-l: 77.06%;
+    --accent-h: 109.09;
+    --accent-s: 16.92%;
+    --accent-l: 38.24%;
+
+    --color-red: #855a6a;
+    --color-orange: #875e4c;
+    --color-yellow: #756840;
+    --color-green: #577251;
+    --color-cyan: #3c746f;
+    --color-blue: #466f87;
+    --color-purple: #64648b;
+    --color-pink: #7e5c78;
+    --color-red-rgb: 133,90,106;
+    --color-orange-rgb: 135,94,76;
+    --color-yellow-rgb: 117,104,64;
+    --color-green-rgb: 87,114,81;
+    --color-cyan-rgb: 60,116,111;
+    --color-blue-rgb: 70,111,135;
+    --color-purple-rgb: 100,100,139;
+    --color-pink-rgb: 126,92,120;
+
+    --bg1: #bcd2b7;
+    --bg2: #cadec6;
+    --bg3: #799673;
+    --ui1: #799673;
+    --ui2: #609893;
+    --ui3: #6892ac;
+    --tx1: #273823;
+    --tx2: #656b64;
+    --tx3: #888e87;
+    --tx4: #3a4e35;
+    --ax1: #466f87;
+    --ax2: #6892ac;
+    --ax3: #64648b;
+    --ax4: #8788b0;
+    --hl1: rgba(117,104,64, 0.35);
+    --hl2: rgba(135,94,76, 0.35);
+    --tag-color: var(--ax1);
+}
+.theme-light.rsdx-rngr-light-kxxn .is-flashing,
+.theme-light.rsdx-rngr-light-kxxn .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: #d5caab;
+}
+
+/*
+The sidebars, the tabs, the ribbon, and the status bar take the sidebar
+background, so the editor stands out from the frame around it.
+*/
+body[class*="rsdx-rngr-"] .status-bar,
+body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left,
+body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left:before,
+body[class*="rsdx-rngr-"] .workspace-tabs,
+body[class*="rsdx-rngr-"] .workspace-split,
+body[class*="rsdx-rngr-"] .sidebar-toggle-button,
+body[class*="rsdx-rngr-"] .mod-left-split .workspace-tab-header-container,
+body[class*="rsdx-rngr-"] .mod-right-split .workspace-tab-header-container,
+body[class*="rsdx-rngr-"] .mod-top .workspace-tab-header-container,
+body[class*="rsdx-rngr-"] .workspace-tabs .workspace-leaf,
+body[class*="rsdx-rngr-"] .workspace-sidedock-vault-profile {
+    background-color: var(--bg2) !important;
+}

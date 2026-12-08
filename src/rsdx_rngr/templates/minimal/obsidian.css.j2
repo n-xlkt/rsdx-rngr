@@ -1,0 +1,72 @@
+{%- from "minimal/_scheme.css.j2" import palette_variables, scheme -%}
+/*
+rsdx-rngr color system for Obsidian, on top of the Minimal theme.
+generated file. do not edit by hand.
+
+1. Copy this file to <vault>/.obsidian/snippets/ and enable it in Appearance.
+2. Set the Minimal color scheme to Default in Minimal Theme Settings.
+3. Pick the dark variant and the light variant in Style Settings.
+
+Each variant sets the Minimal background contrast too, so the Minimal contrast
+setting does not change these colors. Pick sknt or sxbx for high contrast.
+*/
+
+/* @settings
+
+name: rsdx-rngr
+id: rsdx-rngr
+settings:
+{%- for mode in ("dark", "light") %}
+    -
+        id: rsdx-rngr-{{ mode }}
+        title: {{ mode | capitalize }} variant
+        description: The variant that {{ mode }} mode uses.
+        type: class-select
+        allowEmpty: false
+        default: rsdx-rngr-{{ mode }}-{{ defaults[mode] }}
+        options:
+{%- for codename, variant in system.variants.items() if variant.config.polarity == mode %}
+            -
+                label: {{ codename }} ({{ variant.config.contrast }} contrast, {{ variant.config.bg_family }} background)
+                value: rsdx-rngr-{{ mode }}-{{ codename }}
+{%- endfor %}
+{%- endfor %}
+
+*/
+
+body {
+    {{- palette_variables(system) }}
+}
+{% for codename, variant in system.variants.items() %}
+{%- set mode = variant.config.polarity %}
+{%- set selector = ".theme-" ~ mode ~ ".rsdx-rngr-" ~ mode ~ "-" ~ codename %}
+{{ selector }},
+{%- for modifier in modifiers[mode] %}
+{{ selector }}.minimal-{{ mode }}-{{ modifier }}{{ "," if not loop.last else " {" }}
+{%- endfor %}
+    {{- scheme(variant, system) }}
+}
+{%- set tint = system.palette.yellow[variant.config.bg_idx].hex %}
+{{ selector }} .is-flashing,
+{{ selector }} .search-result-file-matched-text {
+    background-color: var(--color-yellow);
+    color: {{ tint }};
+}
+{% endfor %}
+/*
+The sidebars, the tabs, the ribbon, and the status bar take the sidebar
+background, so the editor stands out from the frame around it.
+*/
+body[class*="rsdx-rngr-"] .status-bar,
+body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left,
+body[class*="rsdx-rngr-"] .workspace-ribbon.mod-left:before,
+body[class*="rsdx-rngr-"] .workspace-tabs,
+body[class*="rsdx-rngr-"] .workspace-split,
+body[class*="rsdx-rngr-"] .sidebar-toggle-button,
+body[class*="rsdx-rngr-"] .mod-left-split .workspace-tab-header-container,
+body[class*="rsdx-rngr-"] .mod-right-split .workspace-tab-header-container,
+body[class*="rsdx-rngr-"] .mod-top .workspace-tab-header-container,
+body[class*="rsdx-rngr-"] .workspace-tabs .workspace-leaf,
+body[class*="rsdx-rngr-"] .workspace-sidedock-vault-profile {
+    background-color: var(--bg2) !important;
+}
