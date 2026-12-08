@@ -6,11 +6,11 @@
 # theme, and put each value in the field of the same name. A custom theme
 # colors the navigation only, so set the color mode to match the polarity.
 #
-# The navigation takes the variant background. The other three take the bright
-# accent tier, because Slack draws them small: a presence dot, a badge, and a
-# selected row.
+# Each value comes from its row in the usage guide, docs/usage.md. The
+# navigation is a secondary pane. The selected item is the current
+# conversation, so it takes the color of the link to the current page.
 
-System navigation   #f6fcf5
-Selected items      #1b3646
+System navigation   #e0e7df
+Selected items      #303049
 Presence indication #273823
 Notifications       #452933

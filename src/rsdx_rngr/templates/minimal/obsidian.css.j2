@@ -1,4 +1,4 @@
-{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings, callout_types -%}
 /*
 rsdx-rngr color system for Obsidian, on top of the Minimal theme.
 generated file. do not edit by hand.
@@ -55,6 +55,8 @@ contrast classes, so it outranks the Minimal color schemes.
 {%- endfor %}
     {{- mapping() }}
 }
+
+{{ callout_types('body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] ') }}
 
 body.colorful-headings[class*="rsdx-rngr-"] {
     {{- headings() }}

@@ -41,3 +41,22 @@ def test_each_variant_resolves_every_row_to_a_swatch(codename: str) -> None:
 def test_an_unknown_color_name_raises() -> None:
     with pytest.raises(KeyError):
         generation.generate_usage(DEFAULT["roles"], {"normal": {}})
+
+
+# Rule 9: render-markdown.nvim sorts each callout type, and each sort takes the
+# row of the same meaning.
+CALLOUT_SORTS = {
+    "callout.info": "status.info",
+    "callout.success": "status.success",
+    "callout.hint": "status.hint",
+    "callout.warning": "status.warning",
+    "callout.error": "status.error",
+    "callout.quote": "markup.quote",
+}
+
+
+def test_each_callout_sort_takes_the_row_of_the_same_meaning() -> None:
+    color = {use.slot: use.color for use in rows()}
+    assert {slot for slot in color if slot.startswith("callout.")} == set(CALLOUT_SORTS)
+    for callout, meaning in CALLOUT_SORTS.items():
+        assert color[callout] == color[meaning]

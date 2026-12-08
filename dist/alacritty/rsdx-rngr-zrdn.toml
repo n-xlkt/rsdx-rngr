@@ -8,9 +8,26 @@
 #   [general]
 #   import = ["~/.config/alacritty/themes/rsdx-rngr-zrdn.toml"]
 
+# The element colors come from the usage guide, docs/usage.md.
 [colors.primary]
 background = "#d3d9d2"
 foreground = "#262a25"
+
+[colors.cursor]
+text = "#d3d9d2"
+cursor = "#262a25"
+
+[colors.selection]
+text = "#262a25"
+background = "#a1b99c"
+
+[colors.search.matches]
+foreground = "#262a25"
+background = "#bcb18f"
+
+[colors.search.focused_match]
+foreground = "#adb3ac"
+background = "#5e3f32"
 
 [colors.normal]
 black   = "#656b64"

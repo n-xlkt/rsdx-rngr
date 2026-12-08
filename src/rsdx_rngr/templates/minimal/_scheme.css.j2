@@ -112,6 +112,34 @@
     --code-punctuation: {{ "syntax.punctuation" | token }};
     --code-tag: {{ "syntax.tag" | token }};
     --code-important: {{ "syntax.special" | token }};
+
+    --callout-default: {{ "callout.quote" | token }};
+    --callout-info: {{ "callout.info" | token }};
+    --callout-summary: {{ "callout.info" | token }};
+    --callout-todo: {{ "callout.info" | token }};
+    --callout-tip: {{ "callout.success" | token }};
+    --callout-success: {{ "callout.success" | token }};
+    --callout-important: {{ "callout.hint" | token }};
+    --callout-example: {{ "callout.hint" | token }};
+    --callout-warning: {{ "callout.warning" | token }};
+    --callout-question: {{ "callout.warning" | token }};
+    --callout-fail: {{ "callout.error" | token }};
+    --callout-error: {{ "callout.error" | token }};
+    --callout-bug: {{ "callout.error" | token }};
+    --callout-quote: {{ "callout.quote" | token }};
+{%- endmacro %}
+
+{#- Obsidian draws a note and a callout of an unknown type from one variable,
+    --callout-default, and a caution from --callout-warning. render-markdown.nvim
+    sorts a note as info and a caution as error, so these two types get a rule. -#}
+{%- macro callout_types(prefix) %}
+{{ prefix }}.callout[data-callout="note"] {
+    --callout-color: {{ "callout.info" | token }};
+}
+
+{{ prefix }}.callout[data-callout="caution"] {
+    --callout-color: {{ "callout.error" | token }};
+}
 {%- endmacro %}
 
 {#- The heading colors and the title. Minimal sets them only when its colorful

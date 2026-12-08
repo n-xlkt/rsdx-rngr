@@ -114,6 +114,11 @@ Two properties follow from the structure:
 Every adapter receives the `System`. A template for one variant reads
 `palette`, `variant`, and `system`.
 
+A template reads each element color from a row of the usage guide,
+`docs/usage.md`. The `token` filter gives a row as a CSS token, and the `use`
+filter gives it as a hex value. A template does not read a role or an accent for
+an element. The 16 ANSI colors come from `palette`, the terminal palette.
+
 `VariantConfig` is a `TypedDict`. An index therefore types as an integer.
 
 ## Output rules
@@ -131,8 +136,13 @@ function.
 
 Nothing in `core/` changes.
 
-1. Add `src/rsdx_rngr/templates/<format>.<ext>.j2` for a flat format.
-2. Add `src/rsdx_rngr/formats/<format>.py`. Give it `NAME` and
+1. Add `src/rsdx_rngr/templates/<format>.<ext>.j2` for a flat format. Read
+   each element color from a row of the usage guide.
+2. Add `src/rsdx_rngr/formats/<format>.py`. Give it `NAME`, `UNMAPPED`, and
    `render(system)`. The function returns each file name with its content.
-3. Add the module to `FORMATTERS` in `cli.py`.
+   `UNMAPPED` lists the rows, or the sections, that the format has no element
+   for.
+3. Add the module to `FORMATTERS` in `cli.py`, and to `DRAWING` in
+   `tests/core/test_port_coverage.py`. That test fails until the format maps
+   or lists each row.
 4. Add a golden test.

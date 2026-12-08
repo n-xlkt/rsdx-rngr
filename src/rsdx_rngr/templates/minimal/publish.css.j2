@@ -1,4 +1,4 @@
-{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings, callout_types -%}
 /*
 rsdx-rngr color system for Obsidian Publish, on top of Minimal Publish.
 generated block. do not edit by hand.
@@ -45,6 +45,8 @@ page title, the site name, and the folders take a hue.
     --outline-heading-color-hover: {{ "text.link_hover" | token }};
     --outline-heading-color-active: {{ "text.link_visited" | token }};
 }
+
+{{ callout_types("") }}
 
 /* A visited link takes the visited-link color, as on the rest of the web. */
 .published-container .markdown-rendered a:visited {

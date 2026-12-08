@@ -534,6 +534,30 @@ body.theme-light[class*="rsdx-rngr-light-"].minimal-light-white {
     --code-punctuation: var(--rsdx-muted-fg);
     --code-tag: var(--rsdx-bright-green);
     --code-important: var(--rsdx-normal-pink);
+
+    --callout-default: var(--rsdx-normal-cyan);
+    --callout-info: var(--rsdx-bright-blue);
+    --callout-summary: var(--rsdx-bright-blue);
+    --callout-todo: var(--rsdx-bright-blue);
+    --callout-tip: var(--rsdx-bright-green);
+    --callout-success: var(--rsdx-bright-green);
+    --callout-important: var(--rsdx-bright-cyan);
+    --callout-example: var(--rsdx-bright-cyan);
+    --callout-warning: var(--rsdx-bright-yellow);
+    --callout-question: var(--rsdx-bright-yellow);
+    --callout-fail: var(--rsdx-bright-red);
+    --callout-error: var(--rsdx-bright-red);
+    --callout-bug: var(--rsdx-bright-red);
+    --callout-quote: var(--rsdx-normal-cyan);
+}
+
+
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .callout[data-callout="note"] {
+    --callout-color: var(--rsdx-bright-blue);
+}
+
+body:is(.theme-dark, .theme-light)[class*="rsdx-rngr-"] .callout[data-callout="caution"] {
+    --callout-color: var(--rsdx-bright-red);
 }
 
 body.colorful-headings[class*="rsdx-rngr-"] {
