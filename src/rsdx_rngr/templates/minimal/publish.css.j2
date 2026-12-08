@@ -16,3 +16,8 @@ these variables. Other rules can read the --rsdx-* tokens.
 .theme-light {
     {{- mapping() }}
 }
+
+/* A visited link takes the visited-link color, as on the rest of the web. */
+.published-container .markdown-rendered a:visited {
+    color: {{ "text.link_visited" | token }};
+}
