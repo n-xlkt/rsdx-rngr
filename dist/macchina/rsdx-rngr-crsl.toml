@@ -1,9 +1,9 @@
 # rsdx-rngr color system
-# variant: xybr
+# variant: crsl
 # generated file. do not edit by hand.
 #
 # `rsdx-rngr --install` copies this file to ~/.config/macchina/themes/. Then
-# set `theme = "rsdx-rngr-xybr"` in macchina.toml.
+# set `theme = "rsdx-rngr-crsl"` in macchina.toml.
 
 spacing            =       1
 padding            =       0

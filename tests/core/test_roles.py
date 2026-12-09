@@ -22,7 +22,7 @@ ROLE_NAMES = [
     "fg",
     "bright_fg",
 ]
-TIER_PAIRS = [("sknt", "sxbx"), ("rpls", "zrdn"), ("xybr", "kxxn")]
+TIER_PAIRS = [("dggr", "sxbx"), ("rpls", "zrdn"), ("crsl", "kxxn")]
 
 
 def _roles(codename: str) -> dict[str, generation.RoleSwatch]:

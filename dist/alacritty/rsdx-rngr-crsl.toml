@@ -1,32 +1,32 @@
 # rsdx-rngr color system
-# variant: sknt
+# variant: crsl
 # generated file. do not edit by hand.
 #
 # `rsdx-rngr --install` copies this file to ~/.config/alacritty/themes/. Then
 # import it in alacritty.toml:
 #
 #   [general]
-#   import = ["~/.config/alacritty/themes/rsdx-rngr-sknt.toml"]
+#   import = ["~/.config/alacritty/themes/rsdx-rngr-crsl.toml"]
 
 # The element colors come from the usage guide, docs/usage.md.
 [colors.primary]
-background = "#0b0f0a"
-foreground = "#f6fcf5"
+background = "#253921"
+foreground = "#bbd3b5"
 
 [colors.cursor]
-text = "#0b0f0a"
-cursor = "#f6fcf5"
+text = "#253921"
+cursor = "#bbd3b5"
 
 [colors.selection]
-text = "#f6fcf5"
-background = "#1e2e1b"
+text = "#bbd3b5"
+background = "#577251"
 
 [colors.search.matches]
-foreground = "#f6fcf5"
-background = "#2f2910"
+foreground = "#bbd3b5"
+background = "#736940"
 
 [colors.search.focused_match]
-foreground = "#262a25"
+foreground = "#577251"
 background = "#cfa891"
 
 [colors.normal]

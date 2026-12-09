@@ -8,7 +8,7 @@
 
 ---@type table<string, table<string, string>>
 return {
-  sknt = {
+  dggr = {
     ['background.pane'] = '#0b0f0a',
     ['background.secondary'] = '#1c211b',
     ['background.raised'] = '#262a25',
@@ -336,7 +336,7 @@ return {
     ['diff.changed_words'] = '#1e524b',
     ['diff.text'] = '#adb3ac',
   },
-  xybr = {
+  crsl = {
     ['background.pane'] = '#253921',
     ['background.secondary'] = '#374f32',
     ['background.raised'] = '#577251',

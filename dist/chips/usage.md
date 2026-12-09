@@ -4,7 +4,7 @@
 
 ### Backgrounds
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Background pane | `bg` | <img src="../dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="../dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="../dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="../dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="../dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #253921"> | <img src="../dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bbd3b5"> |
 | Secondary panes: sidebars, inactive splits, status bars, menus | `subtle_bg` | <img src="../dist/chips/gray-1000.svg" width="20" height="20" alt="obsidian #1c211b"> | <img src="../dist/chips/gray-0100.svg" width="20" height="20" alt="zeolite #e0e7df"> | <img src="../dist/chips/gray-0800.svg" width="20" height="20" alt="shale #30342f"> | <img src="../dist/chips/gray-0300.svg" width="20" height="20" alt="moonstone #c6cdc5"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> |
@@ -18,7 +18,7 @@
 
 ### Borders
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Separators between panes | `gutter` | <img src="../dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="../dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="../dist/chips/gray-0700.svg" width="20" height="20" alt="hornblende #444943"> | <img src="../dist/chips/gray-0400.svg" width="20" height="20" alt="fossil #adb3ac"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> |
 | Popup borders | `normal cyan` | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> |
@@ -27,7 +27,7 @@
 
 ### Typography
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | The title of a pane or a floating window | `bright_fg` | <img src="../dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="../dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="../dist/chips/gray-0100.svg" width="20" height="20" alt="zeolite #e0e7df"> | <img src="../dist/chips/gray-1000.svg" width="20" height="20" alt="obsidian #1c211b"> | <img src="../dist/chips/green-0200.svg" width="20" height="20" alt="holo spore #cadec6"> | <img src="../dist/chips/green-0900.svg" width="20" height="20" alt="swamp lair #1e2e1b"> |
 | Body copy | `fg` | <img src="../dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="../dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="../dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="../dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="../dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bbd3b5"> | <img src="../dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #253921"> |
@@ -47,7 +47,7 @@
 
 ### Status
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Success | `bright green` | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> |
 | Warnings | `bright yellow` | <img src="../dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bbb289"> | <img src="../dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #514822"> | <img src="../dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bbb289"> | <img src="../dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #514822"> | <img src="../dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bbb289"> | <img src="../dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #514822"> |
@@ -58,7 +58,7 @@
 
 ### Controls
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Buttons and toggles | `normal green` | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
 | Controls under the pointer | `soft green` | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> |
@@ -69,7 +69,7 @@
 
 ### Syntax
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Keywords | `normal green` | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
 | Strings | `normal red` | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> |
@@ -87,7 +87,7 @@
 
 ### Editor
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Line numbers | `conceal` | <img src="../dist/chips/gray-0800.svg" width="20" height="20" alt="shale #30342f"> | <img src="../dist/chips/gray-0300.svg" width="20" height="20" alt="moonstone #c6cdc5"> | <img src="../dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"> | <img src="../dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
 | Current line number | `bright green` | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> |
@@ -98,7 +98,7 @@
 
 ### Headings
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Heading 1 | `normal red` | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> |
 | Heading 2 | `normal orange` | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> |
@@ -109,7 +109,7 @@
 
 ### Markup
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inline code and code blocks | `normal red` | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> |
 | List markers | `normal cyan` | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> |
@@ -119,7 +119,7 @@
 
 ### Callouts
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Info callouts: note, abstract, summary, info, todo | `bright blue` | <img src="../dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #8cb9cd"> | <img src="../dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #234e5f"> | <img src="../dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #8cb9cd"> | <img src="../dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #234e5f"> | <img src="../dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #8cb9cd"> | <img src="../dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #234e5f"> |
 | Success callouts: tip, hint, success, check, done | `bright green` | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> |
@@ -132,7 +132,7 @@
 
 ### Diff
 
-| Element | Uses | sknt | sxbx | rpls | zrdn | xybr | kxxn |
+| Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Added lines | `normal green` | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
 | Changed lines | `normal blue` | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> |

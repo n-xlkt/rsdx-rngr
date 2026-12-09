@@ -7,7 +7,7 @@ generated file. do not edit by hand.
 3. Pick the dark variant and the light variant in Style Settings.
 
 Each variant sets the Minimal background contrast too, so the Minimal contrast
-setting does not change these colors. Pick sknt or sxbx for high contrast.
+setting does not change these colors. Pick dggr or sxbx for high contrast.
 
 Other CSS can read the --rsdx-* tokens: the 10 roles, such as --rsdx-comment,
 and the accents, such as --rsdx-normal-green. They follow the selected variant.
@@ -27,14 +27,14 @@ settings:
         default: rsdx-rngr-dark-rpls
         options:
             -
-                label: sknt (high contrast, gray background)
-                value: rsdx-rngr-dark-sknt
+                label: dggr (high contrast, gray background)
+                value: rsdx-rngr-dark-dggr
             -
                 label: rpls (mid contrast, gray background)
                 value: rsdx-rngr-dark-rpls
             -
-                label: xybr (low contrast, green background)
-                value: rsdx-rngr-dark-xybr
+                label: crsl (low contrast, green background)
+                value: rsdx-rngr-dark-crsl
     -
         id: rsdx-rngr-light
         title: Light variant
@@ -55,7 +55,7 @@ settings:
 
 */
 
-.theme-dark.rsdx-rngr-dark-sknt {
+.theme-dark.rsdx-rngr-dark-dggr {
     --rsdx-bg: #0b0f0a;
     --rsdx-deeper-bg: #0b0f0a;
     --rsdx-subtle-bg: #1c211b;
@@ -311,7 +311,7 @@ settings:
     --rsdx-accent-l: 38.24%;
 }
 
-.theme-dark.rsdx-rngr-dark-xybr {
+.theme-dark.rsdx-rngr-dark-crsl {
     --rsdx-bg: #253921;
     --rsdx-deeper-bg: #1e2e1b;
     --rsdx-subtle-bg: #374f32;

@@ -1,9 +1,9 @@
 # rsdx-rngr color system
-# variant: sknt
+# variant: dggr
 # generated file. do not edit by hand.
 #
 # `rsdx-rngr --install` copies this file to ~/.config/ghostty/themes/. Then
-# set `theme = rsdx-rngr-sknt` in the Ghostty config.
+# set `theme = rsdx-rngr-dggr` in the Ghostty config.
 # Each element color comes from its row in the usage guide, docs/usage.md.
 
 background = #0b0f0a

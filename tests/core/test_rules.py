@@ -7,9 +7,9 @@ import pytest
 from rsdx_rngr import rules
 
 TIER_PAIRS = [
-    ("high", "sknt", "sxbx"),
+    ("high", "dggr", "sxbx"),
     ("mid", "rpls", "zrdn"),
-    ("low", "xybr", "kxxn"),
+    ("low", "crsl", "kxxn"),
 ]
 CODENAMES = list(rules.VARIANTS_CONFIG)
 

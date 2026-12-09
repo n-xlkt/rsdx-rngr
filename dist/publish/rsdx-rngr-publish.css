@@ -2,7 +2,7 @@
 rsdx-rngr color system for Obsidian Publish, on top of Minimal Publish.
 generated block. do not edit by hand.
 
-Publish has one dark mode and one light mode. Dark uses sknt, and light
+Publish has one dark mode and one light mode. Dark uses dggr, and light
 uses sxbx. Put this block in publish.css, before the rules that read
 these variables. Other rules can read the --rsdx-* tokens.
 */

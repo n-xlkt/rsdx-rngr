@@ -1,5 +1,5 @@
 # rsdx-rngr color system
-# variant: xybr
+# variant: crsl
 # generated file. do not edit by hand.
 #
 # Slack holds four theme colors. Open Preferences, then Appearance, then Custom

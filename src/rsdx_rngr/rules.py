@@ -78,11 +78,11 @@ ACCENT_GAP = 1
 TIER_FAMILY = {"high": "gray", "mid": "gray", "low": "green"}
 
 VARIANT_CODENAMES: dict[tuple[Contrast, Polarity], str] = {
-    ("high", "dark"): "sknt",
+    ("high", "dark"): "dggr",
     ("high", "light"): "sxbx",
     ("mid", "dark"): "rpls",
     ("mid", "light"): "zrdn",
-    ("low", "dark"): "xybr",
+    ("low", "dark"): "crsl",
     ("low", "light"): "kxxn",
 }
 
