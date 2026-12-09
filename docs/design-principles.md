@@ -43,14 +43,14 @@ Six variants come from two decisions.
 
 ```mermaid
 flowchart LR
-    H["high<br/>inset 0"] --> sknt & sxbx
+    H["high<br/>inset 0"] --> dggr & sxbx
     M["mid<br/>inset 2"] --> rpls & zrdn
-    L["low<br/>inset 3"] --> xybr & kxxn
-    sknt["sknt · dark"]
+    L["low<br/>inset 3"] --> crsl & kxxn
+    dggr["dggr · dark"]
     sxbx["sxbx · light"]
     rpls["rpls · dark"]
     zrdn["zrdn · light"]
-    xybr["xybr · dark"]
+    crsl["crsl · dark"]
     kxxn["kxxn · light"]
 ```
 
@@ -84,7 +84,7 @@ black takes the color of white.
 
 ## Chromatic backgrounds
 
-`xybr` and `kxxn` take the background from green, not gray. The low-contrast
+`crsl` and `kxxn` take the background from green, not gray. The low-contrast
 tier suits this. A tinted background at high contrast fights the accents.
 
 ## Gamut

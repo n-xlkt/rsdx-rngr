@@ -33,7 +33,7 @@ UNMAPPED = frozenset(
     }
 )
 
-VARIANTS = {"dark": "sknt", "light": "sxbx"}
+VARIANTS = {"dark": "dggr", "light": "sxbx"}
 
 
 def render(system: System) -> dict[str, str]:

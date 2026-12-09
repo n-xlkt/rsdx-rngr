@@ -1,9 +1,9 @@
 # rsdx-rngr color system
-# variant: sknt
+# variant: dggr
 # generated file. do not edit by hand.
 #
 # `rsdx-rngr --install` copies this file to ~/.config/zathura/themes/. Then add
-# `include themes/rsdx-rngr-sknt` to zathurarc.
+# `include themes/rsdx-rngr-dggr` to zathurarc.
 
 # Each element color comes from its row in the usage guide, docs/usage.md.
 # Zathura draws a search match as a translucent overlay on the page, so the

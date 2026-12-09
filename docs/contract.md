@@ -17,11 +17,11 @@ differently, this document wins.
 
 | Codename | Contrast | Polarity | Background | Foreground |
 | --- | --- | --- | --- | --- |
-| `sknt` | high | dark | `gray1100` `#0b0f0a` | `gray0000` |
+| `dggr` | high | dark | `gray1100` `#0b0f0a` | `gray0000` |
 | `sxbx` | high | light | `gray0000` `#f6fcf5` | `gray1100` |
 | `rpls` | mid | dark | `gray0900` `#262a25` | `gray0200` |
 | `zrdn` | mid | light | `gray0200` `#d3d9d2` | `gray0900` |
-| `xybr` | low | dark | `green0800` `#253921` | `green0300` |
+| `crsl` | low | dark | `green0800` `#253921` | `green0300` |
 | `kxxn` | low | light | `green0300` `#bbd3b5` | `green0800` |
 
 - `rpls` is the default.

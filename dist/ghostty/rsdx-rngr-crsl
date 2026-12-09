@@ -1,9 +1,9 @@
 # rsdx-rngr color system
-# variant: xybr
+# variant: crsl
 # generated file. do not edit by hand.
 #
 # `rsdx-rngr --install` copies this file to ~/.config/ghostty/themes/. Then
-# set `theme = rsdx-rngr-xybr` in the Ghostty config.
+# set `theme = rsdx-rngr-crsl` in the Ghostty config.
 # Each element color comes from its row in the usage guide, docs/usage.md.
 
 background = #253921
