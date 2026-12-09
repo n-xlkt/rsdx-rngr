@@ -11,6 +11,6 @@
 # conversation, so it takes the color of the link to the current page.
 
 System navigation   #3a4e35
-Selected items      #adaecf
+Selected items      #aaaed0
 Presence indication #a1b99c
-Notifications       #cba5b2
+Notifications       #cda5ab

@@ -21,47 +21,47 @@ M.gray = {
 }
 
 M.red = {
-  [0] = '#f9eff2', -- rose blush
-  [1] = '#fadbe5', -- rose pearl
-  [2] = '#eecdd8', -- rose quartz
-  [3] = '#e3bfcb', -- rose clay
-  [4] = '#cba5b2', -- rose horizon
-  [5] = '#ab7d8d', -- rose haze
-  [6] = '#855a6a', -- rose dusk
-  [7] = '#5d3d48', -- rose eggplant
-  [8] = '#452933', -- rose flare
-  [9] = '#392029', -- rose thorn
-  [10] = '#2d1820', -- rose gloom
-  [11] = '#1b1416', -- rose licorice
+  [0] = '#faeff0', -- rose blush
+  [1] = '#fbdbe0', -- rose pearl
+  [2] = '#f0cdd2', -- rose quartz
+  [3] = '#e5bfc5', -- rose clay
+  [4] = '#cda5ab', -- rose horizon
+  [5] = '#ad7d85', -- rose haze
+  [6] = '#875a62', -- rose dusk
+  [7] = '#5e3d43', -- rose eggplant
+  [8] = '#46292e', -- rose flare
+  [9] = '#3a2025', -- rose thorn
+  [10] = '#2e181c', -- rose gloom
+  [11] = '#1b1415', -- rose licorice
 }
 
 M.orange = {
-  [0] = '#f9efeb', -- shifting veil
-  [1] = '#faded2', -- faded grain
-  [2] = '#efd0c3', -- spice whisper
-  [3] = '#e4c2b4', -- wan mirage
-  [4] = '#cca899', -- pilgrimage shroud
-  [5] = '#ac816f', -- bazaar miasma
-  [6] = '#875e4c', -- sunset embers
-  [7] = '#5e3f32', -- antumbric bloom
-  [8] = '#462b20', -- penumbric bloom
-  [9] = '#392218', -- umbric bloom
-  [10] = '#2e1911', -- shaded dune
-  [11] = '#1b1412', -- eclipse dune
+  [0] = '#f9f0eb', -- shifting veil
+  [1] = '#f9dfcf', -- faded grain
+  [2] = '#eed1c0', -- spice whisper
+  [3] = '#e3c3b1', -- wan mirage
+  [4] = '#cba996', -- pilgrimage shroud
+  [5] = '#aa826b', -- bazaar miasma
+  [6] = '#855f49', -- sunset embers
+  [7] = '#5d402f', -- antumbric bloom
+  [8] = '#452c1d', -- penumbric bloom
+  [9] = '#392316', -- umbric bloom
+  [10] = '#2d1a0f', -- shaded dune
+  [11] = '#1b1511', -- eclipse dune
 }
 
 M.yellow = {
-  [0] = '#f5f2e9', -- vapor vulture
-  [1] = '#ede4ca', -- static gecko
-  [2] = '#e1d7ba', -- pulse pangolin
-  [3] = '#d5caab', -- surge scorpion
-  [4] = '#bcb18f', -- jetstream jackal
-  [5] = '#998b62', -- crash caracal
-  [6] = '#756840', -- acid axolotl
-  [7] = '#514729', -- hazard hyena
-  [8] = '#3b3217', -- rumble hornet
-  [9] = '#302810', -- matrix mantis
-  [10] = '#251f09', -- ghost moth
+  [0] = '#f4f2e9', -- vapor vulture
+  [1] = '#ebe5ca', -- static gecko
+  [2] = '#dfd8bb', -- pulse pangolin
+  [3] = '#d3cbab', -- surge scorpion
+  [4] = '#bab28f', -- jetstream jackal
+  [5] = '#978c62', -- crash caracal
+  [6] = '#736940', -- acid axolotl
+  [7] = '#4f4829', -- hazard hyena
+  [8] = '#393317', -- rumble hornet
+  [9] = '#2f2910', -- matrix mantis
+  [10] = '#241f0a', -- ghost moth
   [11] = '#181610', -- blackbox beetle
 }
 
@@ -81,63 +81,63 @@ M.green = {
 }
 
 M.cyan = {
-  [0] = '#e9f5f3', -- flashbang
-  [1] = '#cbede9', -- photic ops
-  [2] = '#bbe1dc', -- pale verdigris
-  [3] = '#abd4d0', -- arctic camo
-  [4] = '#8fbbb7', -- battleship
-  [5] = '#609893', -- field fatigue
-  [6] = '#3c746f', -- feldgrau
-  [7] = '#26504c', -- gunmetal
-  [8] = '#133a37', -- murk camo
-  [9] = '#0c2f2c', -- trench depths
-  [10] = '#062522', -- aphotic ops
+  [0] = '#eaf5f3', -- flashbang
+  [1] = '#cbede7', -- photic ops
+  [2] = '#bbe1da', -- pale verdigris
+  [3] = '#acd4ce', -- arctic camo
+  [4] = '#8fbcb4', -- battleship
+  [5] = '#619890', -- field fatigue
+  [6] = '#3d746d', -- feldgrau
+  [7] = '#26504b', -- gunmetal
+  [8] = '#143a35', -- murk camo
+  [9] = '#0d2f2b', -- trench depths
+  [10] = '#072521', -- aphotic ops
   [11] = '#101817', -- false flag
 }
 
 M.blue = {
-  [0] = '#ebf3f9', -- white space
-  [1] = '#cfe9fa', -- lunar lander
-  [2] = '#bfdcef', -- antimatter
-  [3] = '#b0d0e4', -- uranian
-  [4] = '#95b6cc', -- orbit
-  [5] = '#6892ac', -- cadet
-  [6] = '#466f87', -- space
-  [7] = '#2d4c5e', -- outer space
-  [8] = '#1b3646', -- deep space
-  [9] = '#142c3a', -- dead space
-  [10] = '#0c222e', -- null moon
-  [11] = '#11171b', -- hushed nebula
+  [0] = '#eaf4f8', -- white space
+  [1] = '#cdeaf8', -- lunar lander
+  [2] = '#bddded', -- antimatter
+  [3] = '#aed1e1', -- uranian
+  [4] = '#92b8c9', -- orbit
+  [5] = '#6594a9', -- cadet
+  [6] = '#427084', -- space
+  [7] = '#2a4d5c', -- outer space
+  [8] = '#183744', -- deep space
+  [9] = '#112d38', -- dead space
+  [10] = '#0a232d', -- null moon
+  [11] = '#10171a', -- hushed nebula
 }
 
 M.magenta = {
   [0] = '#f0f1fa', -- ether violet
-  [1] = '#e1e2fd', -- snow violet
-  [2] = '#d4d5f2', -- twilight violet
-  [3] = '#c6c7e7', -- cloud violet
-  [4] = '#adaecf', -- amethyst violet
-  [5] = '#8788b0', -- hyper violet
-  [6] = '#64648b', -- ultra violet
-  [7] = '#444461', -- shadow violet
-  [8] = '#303049', -- cinder violet
-  [9] = '#26263c', -- night violet
-  [10] = '#1d1d30', -- garnet violet
-  [11] = '#15151b', -- void violet
+  [1] = '#dfe3fd', -- snow violet
+  [2] = '#d2d5f2', -- twilight violet
+  [3] = '#c4c8e8', -- cloud violet
+  [4] = '#aaaed0', -- amethyst violet
+  [5] = '#8489b1', -- hyper violet
+  [6] = '#62658b', -- ultra violet
+  [7] = '#424561', -- shadow violet
+  [8] = '#2e3049', -- cinder violet
+  [9] = '#25273c', -- night violet
+  [10] = '#1c1d30', -- garnet violet
+  [11] = '#15161c', -- void violet
 }
 
 M.pink = {
-  [0] = '#f7eff5', -- ether blush
-  [1] = '#f4dcef', -- snow pearl
-  [2] = '#e8cee3', -- twilight quartz
-  [3] = '#ddc1d7', -- cloud clay
-  [4] = '#c4a6bf', -- amethyst horizon
-  [5] = '#a27f9d', -- hyper haze
-  [6] = '#7e5c78', -- ultra dusk
-  [7] = '#573e53', -- shadow eggplant
-  [8] = '#402a3d', -- cinder flare
-  [9] = '#352132', -- night thorn
-  [10] = '#291927', -- garnet gloom
-  [11] = '#191418', -- void licorice
+  [0] = '#f6eff6', -- ether blush
+  [1] = '#f1ddf2', -- snow pearl
+  [2] = '#e5cfe7', -- twilight quartz
+  [3] = '#d9c1db', -- cloud clay
+  [4] = '#c1a7c3', -- amethyst horizon
+  [5] = '#9f80a1', -- hyper haze
+  [6] = '#7a5d7d', -- ultra dusk
+  [7] = '#553f56', -- shadow eggplant
+  [8] = '#3e2b40', -- cinder flare
+  [9] = '#332234', -- night thorn
+  [10] = '#281929', -- garnet gloom
+  [11] = '#191419', -- void licorice
 }
 
 return M

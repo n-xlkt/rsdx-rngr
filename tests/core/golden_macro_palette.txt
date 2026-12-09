@@ -10,41 +10,41 @@ gray0800 #30342f shale
 gray0900 #262a25 graphite
 gray1000 #1c211b obsidian
 gray1100 #0b0f0a bone smoke
-red0000 #f9eff2 rose blush
-red0100 #fadbe5 rose pearl
-red0200 #eecdd8 rose quartz
-red0300 #e3bfcb rose clay
-red0400 #cba5b2 rose horizon
-red0500 #ab7d8d rose haze
-red0600 #855a6a rose dusk
-red0700 #5d3d48 rose eggplant
-red0800 #452933 rose flare
-red0900 #392029 rose thorn
-red1000 #2d1820 rose gloom
-red1100 #1b1416 rose licorice
-orange0000 #f9efeb shifting veil
-orange0100 #faded2 faded grain
-orange0200 #efd0c3 spice whisper
-orange0300 #e4c2b4 wan mirage
-orange0400 #cca899 pilgrimage shroud
-orange0500 #ac816f bazaar miasma
-orange0600 #875e4c sunset embers
-orange0700 #5e3f32 antumbric bloom
-orange0800 #462b20 penumbric bloom
-orange0900 #392218 umbric bloom
-orange1000 #2e1911 shaded dune
-orange1100 #1b1412 eclipse dune
-yellow0000 #f5f2e9 vapor vulture
-yellow0100 #ede4ca static gecko
-yellow0200 #e1d7ba pulse pangolin
-yellow0300 #d5caab surge scorpion
-yellow0400 #bcb18f jetstream jackal
-yellow0500 #998b62 crash caracal
-yellow0600 #756840 acid axolotl
-yellow0700 #514729 hazard hyena
-yellow0800 #3b3217 rumble hornet
-yellow0900 #302810 matrix mantis
-yellow1000 #251f09 ghost moth
+red0000 #faeff0 rose blush
+red0100 #fbdbe0 rose pearl
+red0200 #f0cdd2 rose quartz
+red0300 #e5bfc5 rose clay
+red0400 #cda5ab rose horizon
+red0500 #ad7d85 rose haze
+red0600 #875a62 rose dusk
+red0700 #5e3d43 rose eggplant
+red0800 #46292e rose flare
+red0900 #3a2025 rose thorn
+red1000 #2e181c rose gloom
+red1100 #1b1415 rose licorice
+orange0000 #f9f0eb shifting veil
+orange0100 #f9dfcf faded grain
+orange0200 #eed1c0 spice whisper
+orange0300 #e3c3b1 wan mirage
+orange0400 #cba996 pilgrimage shroud
+orange0500 #aa826b bazaar miasma
+orange0600 #855f49 sunset embers
+orange0700 #5d402f antumbric bloom
+orange0800 #452c1d penumbric bloom
+orange0900 #392316 umbric bloom
+orange1000 #2d1a0f shaded dune
+orange1100 #1b1511 eclipse dune
+yellow0000 #f4f2e9 vapor vulture
+yellow0100 #ebe5ca static gecko
+yellow0200 #dfd8bb pulse pangolin
+yellow0300 #d3cbab surge scorpion
+yellow0400 #bab28f jetstream jackal
+yellow0500 #978c62 crash caracal
+yellow0600 #736940 acid axolotl
+yellow0700 #4f4829 hazard hyena
+yellow0800 #393317 rumble hornet
+yellow0900 #2f2910 matrix mantis
+yellow1000 #241f0a ghost moth
 yellow1100 #181610 blackbox beetle
 green0000 #eef4ec phantom mist
 green0100 #d8ebd4 plasma growth
@@ -58,51 +58,51 @@ green0800 #273823 shell rot
 green0900 #1e2e1b swamp lair
 green1000 #162313 cypher mire
 green1100 #131712 abyssal rift
-cyan0000 #e9f5f3 flashbang
-cyan0100 #cbede9 photic ops
-cyan0200 #bbe1dc pale verdigris
-cyan0300 #abd4d0 arctic camo
-cyan0400 #8fbbb7 battleship
-cyan0500 #609893 field fatigue
-cyan0600 #3c746f feldgrau
-cyan0700 #26504c gunmetal
-cyan0800 #133a37 murk camo
-cyan0900 #0c2f2c trench depths
-cyan1000 #062522 aphotic ops
+cyan0000 #eaf5f3 flashbang
+cyan0100 #cbede7 photic ops
+cyan0200 #bbe1da pale verdigris
+cyan0300 #acd4ce arctic camo
+cyan0400 #8fbcb4 battleship
+cyan0500 #619890 field fatigue
+cyan0600 #3d746d feldgrau
+cyan0700 #26504b gunmetal
+cyan0800 #143a35 murk camo
+cyan0900 #0d2f2b trench depths
+cyan1000 #072521 aphotic ops
 cyan1100 #101817 false flag
-blue0000 #ebf3f9 white space
-blue0100 #cfe9fa lunar lander
-blue0200 #bfdcef antimatter
-blue0300 #b0d0e4 uranian
-blue0400 #95b6cc orbit
-blue0500 #6892ac cadet
-blue0600 #466f87 space
-blue0700 #2d4c5e outer space
-blue0800 #1b3646 deep space
-blue0900 #142c3a dead space
-blue1000 #0c222e null moon
-blue1100 #11171b hushed nebula
+blue0000 #eaf4f8 white space
+blue0100 #cdeaf8 lunar lander
+blue0200 #bddded antimatter
+blue0300 #aed1e1 uranian
+blue0400 #92b8c9 orbit
+blue0500 #6594a9 cadet
+blue0600 #427084 space
+blue0700 #2a4d5c outer space
+blue0800 #183744 deep space
+blue0900 #112d38 dead space
+blue1000 #0a232d null moon
+blue1100 #10171a hushed nebula
 magenta0000 #f0f1fa ether violet
-magenta0100 #e1e2fd snow violet
-magenta0200 #d4d5f2 twilight violet
-magenta0300 #c6c7e7 cloud violet
-magenta0400 #adaecf amethyst violet
-magenta0500 #8788b0 hyper violet
-magenta0600 #64648b ultra violet
-magenta0700 #444461 shadow violet
-magenta0800 #303049 cinder violet
-magenta0900 #26263c night violet
-magenta1000 #1d1d30 garnet violet
-magenta1100 #15151b void violet
-pink0000 #f7eff5 ether blush
-pink0100 #f4dcef snow pearl
-pink0200 #e8cee3 twilight quartz
-pink0300 #ddc1d7 cloud clay
-pink0400 #c4a6bf amethyst horizon
-pink0500 #a27f9d hyper haze
-pink0600 #7e5c78 ultra dusk
-pink0700 #573e53 shadow eggplant
-pink0800 #402a3d cinder flare
-pink0900 #352132 night thorn
-pink1000 #291927 garnet gloom
-pink1100 #191418 void licorice
+magenta0100 #dfe3fd snow violet
+magenta0200 #d2d5f2 twilight violet
+magenta0300 #c4c8e8 cloud violet
+magenta0400 #aaaed0 amethyst violet
+magenta0500 #8489b1 hyper violet
+magenta0600 #62658b ultra violet
+magenta0700 #424561 shadow violet
+magenta0800 #2e3049 cinder violet
+magenta0900 #25273c night violet
+magenta1000 #1c1d30 garnet violet
+magenta1100 #15161c void violet
+pink0000 #f6eff6 ether blush
+pink0100 #f1ddf2 snow pearl
+pink0200 #e5cfe7 twilight quartz
+pink0300 #d9c1db cloud clay
+pink0400 #c1a7c3 amethyst horizon
+pink0500 #9f80a1 hyper haze
+pink0600 #7a5d7d ultra dusk
+pink0700 #553f56 shadow eggplant
+pink0800 #3e2b40 cinder flare
+pink0900 #332234 night thorn
+pink1000 #281929 garnet gloom
+pink1100 #191419 void licorice

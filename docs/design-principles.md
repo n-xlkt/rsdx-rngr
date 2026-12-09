@@ -10,13 +10,15 @@ in OKLCH.
 
 | Rule | Form | Detail |
 | --- | --- | --- |
-| Hue chain | each hue sits a fixed interval below the last | green starts at 140; the interval is 48 degrees, and 24 between red and pink |
+| Hue chain | each hue sits a fixed interval below the last | green starts at 140; the interval is 44 degrees, and 52 between magenta and blue |
 | Lightness ramp | a running total | starts at 96; deltas `-4 -4 -4 -8 -12 -12 -12 -8 -4 -4 -4` |
 | Chroma ramp | symmetrical | rises to 0.060 at the middle, falls to 0.012 at both ends |
 
 - Small lightness steps at the ends separate the light and the dark tones.
 - Large lightness steps in the middle keep the mid tones apart.
 - High chroma at an end looks artificial. The ramp therefore drops it there.
+- The hue intervals mirror about the step from magenta to blue. That step is
+  the widest, so magenta does not drift toward blue.
 
 ## Why OKLCH
 

@@ -25,15 +25,17 @@ class VariantConfig(TypedDict):
 
 
 # The chain is sequential: each hue is an interval below the previous one.
+# Around the wheel, the intervals mirror about the step from magenta to blue,
+# the one wide step. tests/core/test_rules.py holds that symmetry.
 HUES = {}
 HUES["green"] = 140
-HUES["yellow"] = HUES["green"] - 48
-HUES["orange"] = HUES["yellow"] - 48
-HUES["red"] = HUES["orange"] - 48
-HUES["pink"] = HUES["red"] - 24
-HUES["magenta"] = HUES["pink"] - 48
-HUES["blue"] = HUES["magenta"] - 48
-HUES["cyan"] = HUES["blue"] - 48
+HUES["yellow"] = HUES["green"] - 44
+HUES["orange"] = HUES["yellow"] - 44
+HUES["red"] = HUES["orange"] - 44
+HUES["pink"] = HUES["red"] - 44
+HUES["magenta"] = HUES["pink"] - 44
+HUES["blue"] = HUES["magenta"] - 52
+HUES["cyan"] = HUES["blue"] - 44
 
 _LIGHTNESS_DELTAS = [-4, -4, -4, -8, -12, -12, -12, -8, -4, -4, -4]
 LIGHTNESS_RAMP_HUES = [

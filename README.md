@@ -81,12 +81,12 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Variant | Background | Foreground | Normal accents |
 | --- | --- | --- | --- |
-| `sknt` | <img src="dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="dist/chips/gray-0400.svg" width="20" height="20" alt="fossil #adb3ac"><img src="dist/chips/red-0400.svg" width="20" height="20" alt="rose horizon #cba5b2"><img src="dist/chips/orange-0400.svg" width="20" height="20" alt="pilgrimage shroud #cca899"><img src="dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bcb18f"><img src="dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #a1b99c"><img src="dist/chips/cyan-0400.svg" width="20" height="20" alt="battleship #8fbbb7"><img src="dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #95b6cc"><img src="dist/chips/magenta-0400.svg" width="20" height="20" alt="amethyst violet #adaecf"><img src="dist/chips/pink-0400.svg" width="20" height="20" alt="amethyst horizon #c4a6bf"> |
-| `sxbx` | <img src="dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="dist/chips/gray-0700.svg" width="20" height="20" alt="hornblende #444943"><img src="dist/chips/red-0700.svg" width="20" height="20" alt="rose eggplant #5d3d48"><img src="dist/chips/orange-0700.svg" width="20" height="20" alt="antumbric bloom #5e3f32"><img src="dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #514729"><img src="dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #3a4e35"><img src="dist/chips/cyan-0700.svg" width="20" height="20" alt="gunmetal #26504c"><img src="dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #2d4c5e"><img src="dist/chips/magenta-0700.svg" width="20" height="20" alt="shadow violet #444461"><img src="dist/chips/pink-0700.svg" width="20" height="20" alt="shadow eggplant #573e53"> |
-| `rpls` | <img src="dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"><img src="dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ab7d8d"><img src="dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #ac816f"><img src="dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #998b62"><img src="dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"><img src="dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #609893"><img src="dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6892ac"><img src="dist/chips/magenta-0500.svg" width="20" height="20" alt="hyper violet #8788b0"><img src="dist/chips/pink-0500.svg" width="20" height="20" alt="hyper haze #a27f9d"> |
-| `zrdn` | <img src="dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"><img src="dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #855a6a"><img src="dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #875e4c"><img src="dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #756840"><img src="dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"><img src="dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3c746f"><img src="dist/chips/blue-0600.svg" width="20" height="20" alt="space #466f87"><img src="dist/chips/magenta-0600.svg" width="20" height="20" alt="ultra violet #64648b"><img src="dist/chips/pink-0600.svg" width="20" height="20" alt="ultra dusk #7e5c78"> |
-| `xybr` | <img src="dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #273823"> | <img src="dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bcd2b7"> | <img src="dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"><img src="dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ab7d8d"><img src="dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #ac816f"><img src="dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #998b62"><img src="dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"><img src="dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #609893"><img src="dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6892ac"><img src="dist/chips/magenta-0500.svg" width="20" height="20" alt="hyper violet #8788b0"><img src="dist/chips/pink-0500.svg" width="20" height="20" alt="hyper haze #a27f9d"> |
-| `kxxn` | <img src="dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bcd2b7"> | <img src="dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #273823"> | <img src="dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"><img src="dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #855a6a"><img src="dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #875e4c"><img src="dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #756840"><img src="dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"><img src="dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3c746f"><img src="dist/chips/blue-0600.svg" width="20" height="20" alt="space #466f87"><img src="dist/chips/magenta-0600.svg" width="20" height="20" alt="ultra violet #64648b"><img src="dist/chips/pink-0600.svg" width="20" height="20" alt="ultra dusk #7e5c78"> |
+| `sknt` | <img src="dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="dist/chips/gray-0400.svg" width="20" height="20" alt="fossil #adb3ac"><img src="dist/chips/red-0400.svg" width="20" height="20" alt="rose horizon #cda5ab"><img src="dist/chips/orange-0400.svg" width="20" height="20" alt="pilgrimage shroud #cba996"><img src="dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bab28f"><img src="dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #a1b99c"><img src="dist/chips/cyan-0400.svg" width="20" height="20" alt="battleship #8fbcb4"><img src="dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #92b8c9"><img src="dist/chips/magenta-0400.svg" width="20" height="20" alt="amethyst violet #aaaed0"><img src="dist/chips/pink-0400.svg" width="20" height="20" alt="amethyst horizon #c1a7c3"> |
+| `sxbx` | <img src="dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="dist/chips/gray-0700.svg" width="20" height="20" alt="hornblende #444943"><img src="dist/chips/red-0700.svg" width="20" height="20" alt="rose eggplant #5e3d43"><img src="dist/chips/orange-0700.svg" width="20" height="20" alt="antumbric bloom #5d402f"><img src="dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #4f4829"><img src="dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #3a4e35"><img src="dist/chips/cyan-0700.svg" width="20" height="20" alt="gunmetal #26504b"><img src="dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #2a4d5c"><img src="dist/chips/magenta-0700.svg" width="20" height="20" alt="shadow violet #424561"><img src="dist/chips/pink-0700.svg" width="20" height="20" alt="shadow eggplant #553f56"> |
+| `rpls` | <img src="dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"><img src="dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"><img src="dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"><img src="dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"><img src="dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"><img src="dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"><img src="dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"><img src="dist/chips/magenta-0500.svg" width="20" height="20" alt="hyper violet #8489b1"><img src="dist/chips/pink-0500.svg" width="20" height="20" alt="hyper haze #9f80a1"> |
+| `zrdn` | <img src="dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"><img src="dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"><img src="dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"><img src="dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"><img src="dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"><img src="dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"><img src="dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"><img src="dist/chips/magenta-0600.svg" width="20" height="20" alt="ultra violet #62658b"><img src="dist/chips/pink-0600.svg" width="20" height="20" alt="ultra dusk #7a5d7d"> |
+| `xybr` | <img src="dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #273823"> | <img src="dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bcd2b7"> | <img src="dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"><img src="dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"><img src="dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"><img src="dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"><img src="dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"><img src="dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"><img src="dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"><img src="dist/chips/magenta-0500.svg" width="20" height="20" alt="hyper violet #8489b1"><img src="dist/chips/pink-0500.svg" width="20" height="20" alt="hyper haze #9f80a1"> |
+| `kxxn` | <img src="dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bcd2b7"> | <img src="dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #273823"> | <img src="dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"><img src="dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"><img src="dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"><img src="dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"><img src="dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"><img src="dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"><img src="dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"><img src="dist/chips/magenta-0600.svg" width="20" height="20" alt="ultra violet #62658b"><img src="dist/chips/pink-0600.svg" width="20" height="20" alt="ultra dusk #7a5d7d"> |
 
 <details>
 <summary>gray</summary>
@@ -113,18 +113,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/red-0000.svg" width="20" height="20" alt="rose blush #f9eff2"> | `0000` | rose blush | `#f9eff2` | `rgb(249, 239, 242)` | `oklch(96% 0.012 356)` |
-| <img src="dist/chips/red-0100.svg" width="20" height="20" alt="rose pearl #fadbe5"> | `0100` | rose pearl | `#fadbe5` | `rgb(250, 219, 229)` | `oklch(92% 0.036 356)` |
-| <img src="dist/chips/red-0200.svg" width="20" height="20" alt="rose quartz #eecdd8"> | `0200` | rose quartz | `#eecdd8` | `rgb(238, 205, 216)` | `oklch(88% 0.04 356)` |
-| <img src="dist/chips/red-0300.svg" width="20" height="20" alt="rose clay #e3bfcb"> | `0300` | rose clay | `#e3bfcb` | `rgb(227, 191, 203)` | `oklch(84% 0.044 356)` |
-| <img src="dist/chips/red-0400.svg" width="20" height="20" alt="rose horizon #cba5b2"> | `0400` | rose horizon | `#cba5b2` | `rgb(203, 165, 178)` | `oklch(76% 0.048 356)` |
-| <img src="dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ab7d8d"> | `0500` | rose haze | `#ab7d8d` | `rgb(171, 125, 141)` | `oklch(64% 0.06 356)` |
-| <img src="dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #855a6a"> | `0600` | rose dusk | `#855a6a` | `rgb(133, 90, 106)` | `oklch(52% 0.06 356)` |
-| <img src="dist/chips/red-0700.svg" width="20" height="20" alt="rose eggplant #5d3d48"> | `0700` | rose eggplant | `#5d3d48` | `rgb(93, 61, 72)` | `oklch(40% 0.048 356)` |
-| <img src="dist/chips/red-0800.svg" width="20" height="20" alt="rose flare #452933"> | `0800` | rose flare | `#452933` | `rgb(69, 41, 51)` | `oklch(32% 0.044 356)` |
-| <img src="dist/chips/red-0900.svg" width="20" height="20" alt="rose thorn #392029"> | `0900` | rose thorn | `#392029` | `rgb(57, 32, 41)` | `oklch(28% 0.04 356)` |
-| <img src="dist/chips/red-1000.svg" width="20" height="20" alt="rose gloom #2d1820"> | `1000` | rose gloom | `#2d1820` | `rgb(45, 24, 32)` | `oklch(24% 0.036 356)` |
-| <img src="dist/chips/red-1100.svg" width="20" height="20" alt="rose licorice #1b1416"> | `1100` | rose licorice | `#1b1416` | `rgb(27, 20, 22)` | `oklch(20% 0.012 356)` |
+| <img src="dist/chips/red-0000.svg" width="20" height="20" alt="rose blush #faeff0"> | `0000` | rose blush | `#faeff0` | `rgb(250, 239, 240)` | `oklch(96% 0.012 8)` |
+| <img src="dist/chips/red-0100.svg" width="20" height="20" alt="rose pearl #fbdbe0"> | `0100` | rose pearl | `#fbdbe0` | `rgb(251, 219, 224)` | `oklch(92% 0.036 8)` |
+| <img src="dist/chips/red-0200.svg" width="20" height="20" alt="rose quartz #f0cdd2"> | `0200` | rose quartz | `#f0cdd2` | `rgb(240, 205, 210)` | `oklch(88% 0.04 8)` |
+| <img src="dist/chips/red-0300.svg" width="20" height="20" alt="rose clay #e5bfc5"> | `0300` | rose clay | `#e5bfc5` | `rgb(229, 191, 197)` | `oklch(84% 0.044 8)` |
+| <img src="dist/chips/red-0400.svg" width="20" height="20" alt="rose horizon #cda5ab"> | `0400` | rose horizon | `#cda5ab` | `rgb(205, 165, 171)` | `oklch(76% 0.048 8)` |
+| <img src="dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | `0500` | rose haze | `#ad7d85` | `rgb(173, 125, 133)` | `oklch(64% 0.06 8)` |
+| <img src="dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | `0600` | rose dusk | `#875a62` | `rgb(135, 90, 98)` | `oklch(52% 0.06 8)` |
+| <img src="dist/chips/red-0700.svg" width="20" height="20" alt="rose eggplant #5e3d43"> | `0700` | rose eggplant | `#5e3d43` | `rgb(94, 61, 67)` | `oklch(40% 0.048 8)` |
+| <img src="dist/chips/red-0800.svg" width="20" height="20" alt="rose flare #46292e"> | `0800` | rose flare | `#46292e` | `rgb(70, 41, 46)` | `oklch(32% 0.044 8)` |
+| <img src="dist/chips/red-0900.svg" width="20" height="20" alt="rose thorn #3a2025"> | `0900` | rose thorn | `#3a2025` | `rgb(58, 32, 37)` | `oklch(28% 0.04 8)` |
+| <img src="dist/chips/red-1000.svg" width="20" height="20" alt="rose gloom #2e181c"> | `1000` | rose gloom | `#2e181c` | `rgb(46, 24, 28)` | `oklch(24% 0.036 8)` |
+| <img src="dist/chips/red-1100.svg" width="20" height="20" alt="rose licorice #1b1415"> | `1100` | rose licorice | `#1b1415` | `rgb(27, 20, 21)` | `oklch(20% 0.012 8)` |
 
 </details>
 
@@ -133,18 +133,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/orange-0000.svg" width="20" height="20" alt="shifting veil #f9efeb"> | `0000` | shifting veil | `#f9efeb` | `rgb(249, 239, 235)` | `oklch(96% 0.012 44)` |
-| <img src="dist/chips/orange-0100.svg" width="20" height="20" alt="faded grain #faded2"> | `0100` | faded grain | `#faded2` | `rgb(250, 222, 210)` | `oklch(92% 0.036 44)` |
-| <img src="dist/chips/orange-0200.svg" width="20" height="20" alt="spice whisper #efd0c3"> | `0200` | spice whisper | `#efd0c3` | `rgb(239, 208, 195)` | `oklch(88% 0.04 44)` |
-| <img src="dist/chips/orange-0300.svg" width="20" height="20" alt="wan mirage #e4c2b4"> | `0300` | wan mirage | `#e4c2b4` | `rgb(228, 194, 180)` | `oklch(84% 0.044 44)` |
-| <img src="dist/chips/orange-0400.svg" width="20" height="20" alt="pilgrimage shroud #cca899"> | `0400` | pilgrimage shroud | `#cca899` | `rgb(204, 168, 153)` | `oklch(76% 0.048 44)` |
-| <img src="dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #ac816f"> | `0500` | bazaar miasma | `#ac816f` | `rgb(172, 129, 111)` | `oklch(64% 0.06 44)` |
-| <img src="dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #875e4c"> | `0600` | sunset embers | `#875e4c` | `rgb(135, 94, 76)` | `oklch(52% 0.06 44)` |
-| <img src="dist/chips/orange-0700.svg" width="20" height="20" alt="antumbric bloom #5e3f32"> | `0700` | antumbric bloom | `#5e3f32` | `rgb(94, 63, 50)` | `oklch(40% 0.048 44)` |
-| <img src="dist/chips/orange-0800.svg" width="20" height="20" alt="penumbric bloom #462b20"> | `0800` | penumbric bloom | `#462b20` | `rgb(70, 43, 32)` | `oklch(32% 0.044 44)` |
-| <img src="dist/chips/orange-0900.svg" width="20" height="20" alt="umbric bloom #392218"> | `0900` | umbric bloom | `#392218` | `rgb(57, 34, 24)` | `oklch(28% 0.04 44)` |
-| <img src="dist/chips/orange-1000.svg" width="20" height="20" alt="shaded dune #2e1911"> | `1000` | shaded dune | `#2e1911` | `rgb(46, 25, 17)` | `oklch(24% 0.036 44)` |
-| <img src="dist/chips/orange-1100.svg" width="20" height="20" alt="eclipse dune #1b1412"> | `1100` | eclipse dune | `#1b1412` | `rgb(27, 20, 18)` | `oklch(20% 0.012 44)` |
+| <img src="dist/chips/orange-0000.svg" width="20" height="20" alt="shifting veil #f9f0eb"> | `0000` | shifting veil | `#f9f0eb` | `rgb(249, 240, 235)` | `oklch(96% 0.012 52)` |
+| <img src="dist/chips/orange-0100.svg" width="20" height="20" alt="faded grain #f9dfcf"> | `0100` | faded grain | `#f9dfcf` | `rgb(249, 223, 207)` | `oklch(92% 0.036 52)` |
+| <img src="dist/chips/orange-0200.svg" width="20" height="20" alt="spice whisper #eed1c0"> | `0200` | spice whisper | `#eed1c0` | `rgb(238, 209, 192)` | `oklch(88% 0.04 52)` |
+| <img src="dist/chips/orange-0300.svg" width="20" height="20" alt="wan mirage #e3c3b1"> | `0300` | wan mirage | `#e3c3b1` | `rgb(227, 195, 177)` | `oklch(84% 0.044 52)` |
+| <img src="dist/chips/orange-0400.svg" width="20" height="20" alt="pilgrimage shroud #cba996"> | `0400` | pilgrimage shroud | `#cba996` | `rgb(203, 169, 150)` | `oklch(76% 0.048 52)` |
+| <img src="dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | `0500` | bazaar miasma | `#aa826b` | `rgb(170, 130, 107)` | `oklch(64% 0.06 52)` |
+| <img src="dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | `0600` | sunset embers | `#855f49` | `rgb(133, 95, 73)` | `oklch(52% 0.06 52)` |
+| <img src="dist/chips/orange-0700.svg" width="20" height="20" alt="antumbric bloom #5d402f"> | `0700` | antumbric bloom | `#5d402f` | `rgb(93, 64, 47)` | `oklch(40% 0.048 52)` |
+| <img src="dist/chips/orange-0800.svg" width="20" height="20" alt="penumbric bloom #452c1d"> | `0800` | penumbric bloom | `#452c1d` | `rgb(69, 44, 29)` | `oklch(32% 0.044 52)` |
+| <img src="dist/chips/orange-0900.svg" width="20" height="20" alt="umbric bloom #392316"> | `0900` | umbric bloom | `#392316` | `rgb(57, 35, 22)` | `oklch(28% 0.04 52)` |
+| <img src="dist/chips/orange-1000.svg" width="20" height="20" alt="shaded dune #2d1a0f"> | `1000` | shaded dune | `#2d1a0f` | `rgb(45, 26, 15)` | `oklch(24% 0.036 52)` |
+| <img src="dist/chips/orange-1100.svg" width="20" height="20" alt="eclipse dune #1b1511"> | `1100` | eclipse dune | `#1b1511` | `rgb(27, 21, 17)` | `oklch(20% 0.012 52)` |
 
 </details>
 
@@ -153,18 +153,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/yellow-0000.svg" width="20" height="20" alt="vapor vulture #f5f2e9"> | `0000` | vapor vulture | `#f5f2e9` | `rgb(245, 242, 233)` | `oklch(96% 0.012 92)` |
-| <img src="dist/chips/yellow-0100.svg" width="20" height="20" alt="static gecko #ede4ca"> | `0100` | static gecko | `#ede4ca` | `rgb(237, 228, 202)` | `oklch(92% 0.036 92)` |
-| <img src="dist/chips/yellow-0200.svg" width="20" height="20" alt="pulse pangolin #e1d7ba"> | `0200` | pulse pangolin | `#e1d7ba` | `rgb(225, 215, 186)` | `oklch(88% 0.04 92)` |
-| <img src="dist/chips/yellow-0300.svg" width="20" height="20" alt="surge scorpion #d5caab"> | `0300` | surge scorpion | `#d5caab` | `rgb(213, 202, 171)` | `oklch(84% 0.044 92)` |
-| <img src="dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bcb18f"> | `0400` | jetstream jackal | `#bcb18f` | `rgb(188, 177, 143)` | `oklch(76% 0.048 92)` |
-| <img src="dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #998b62"> | `0500` | crash caracal | `#998b62` | `rgb(153, 139, 98)` | `oklch(64% 0.06 92)` |
-| <img src="dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #756840"> | `0600` | acid axolotl | `#756840` | `rgb(117, 104, 64)` | `oklch(52% 0.06 92)` |
-| <img src="dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #514729"> | `0700` | hazard hyena | `#514729` | `rgb(81, 71, 41)` | `oklch(40% 0.048 92)` |
-| <img src="dist/chips/yellow-0800.svg" width="20" height="20" alt="rumble hornet #3b3217"> | `0800` | rumble hornet | `#3b3217` | `rgb(59, 50, 23)` | `oklch(32% 0.044 92)` |
-| <img src="dist/chips/yellow-0900.svg" width="20" height="20" alt="matrix mantis #302810"> | `0900` | matrix mantis | `#302810` | `rgb(48, 40, 16)` | `oklch(28% 0.04 92)` |
-| <img src="dist/chips/yellow-1000.svg" width="20" height="20" alt="ghost moth #251f09"> | `1000` | ghost moth | `#251f09` | `rgb(37, 31, 9)` | `oklch(24% 0.036 92)` |
-| <img src="dist/chips/yellow-1100.svg" width="20" height="20" alt="blackbox beetle #181610"> | `1100` | blackbox beetle | `#181610` | `rgb(24, 22, 16)` | `oklch(20% 0.012 92)` |
+| <img src="dist/chips/yellow-0000.svg" width="20" height="20" alt="vapor vulture #f4f2e9"> | `0000` | vapor vulture | `#f4f2e9` | `rgb(244, 242, 233)` | `oklch(96% 0.012 96)` |
+| <img src="dist/chips/yellow-0100.svg" width="20" height="20" alt="static gecko #ebe5ca"> | `0100` | static gecko | `#ebe5ca` | `rgb(235, 229, 202)` | `oklch(92% 0.036 96)` |
+| <img src="dist/chips/yellow-0200.svg" width="20" height="20" alt="pulse pangolin #dfd8bb"> | `0200` | pulse pangolin | `#dfd8bb` | `rgb(223, 216, 187)` | `oklch(88% 0.04 96)` |
+| <img src="dist/chips/yellow-0300.svg" width="20" height="20" alt="surge scorpion #d3cbab"> | `0300` | surge scorpion | `#d3cbab` | `rgb(211, 203, 171)` | `oklch(84% 0.044 96)` |
+| <img src="dist/chips/yellow-0400.svg" width="20" height="20" alt="jetstream jackal #bab28f"> | `0400` | jetstream jackal | `#bab28f` | `rgb(186, 178, 143)` | `oklch(76% 0.048 96)` |
+| <img src="dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | `0500` | crash caracal | `#978c62` | `rgb(151, 140, 98)` | `oklch(64% 0.06 96)` |
+| <img src="dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> | `0600` | acid axolotl | `#736940` | `rgb(115, 105, 64)` | `oklch(52% 0.06 96)` |
+| <img src="dist/chips/yellow-0700.svg" width="20" height="20" alt="hazard hyena #4f4829"> | `0700` | hazard hyena | `#4f4829` | `rgb(79, 72, 41)` | `oklch(40% 0.048 96)` |
+| <img src="dist/chips/yellow-0800.svg" width="20" height="20" alt="rumble hornet #393317"> | `0800` | rumble hornet | `#393317` | `rgb(57, 51, 23)` | `oklch(32% 0.044 96)` |
+| <img src="dist/chips/yellow-0900.svg" width="20" height="20" alt="matrix mantis #2f2910"> | `0900` | matrix mantis | `#2f2910` | `rgb(47, 41, 16)` | `oklch(28% 0.04 96)` |
+| <img src="dist/chips/yellow-1000.svg" width="20" height="20" alt="ghost moth #241f0a"> | `1000` | ghost moth | `#241f0a` | `rgb(36, 31, 10)` | `oklch(24% 0.036 96)` |
+| <img src="dist/chips/yellow-1100.svg" width="20" height="20" alt="blackbox beetle #181610"> | `1100` | blackbox beetle | `#181610` | `rgb(24, 22, 16)` | `oklch(20% 0.012 96)` |
 
 </details>
 
@@ -193,18 +193,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/cyan-0000.svg" width="20" height="20" alt="flashbang #e9f5f3"> | `0000` | flashbang | `#e9f5f3` | `rgb(233, 245, 243)` | `oklch(96% 0.012 188)` |
-| <img src="dist/chips/cyan-0100.svg" width="20" height="20" alt="photic ops #cbede9"> | `0100` | photic ops | `#cbede9` | `rgb(203, 237, 233)` | `oklch(92% 0.036 188)` |
-| <img src="dist/chips/cyan-0200.svg" width="20" height="20" alt="pale verdigris #bbe1dc"> | `0200` | pale verdigris | `#bbe1dc` | `rgb(187, 225, 220)` | `oklch(88% 0.04 188)` |
-| <img src="dist/chips/cyan-0300.svg" width="20" height="20" alt="arctic camo #abd4d0"> | `0300` | arctic camo | `#abd4d0` | `rgb(171, 212, 208)` | `oklch(84% 0.044 188)` |
-| <img src="dist/chips/cyan-0400.svg" width="20" height="20" alt="battleship #8fbbb7"> | `0400` | battleship | `#8fbbb7` | `rgb(143, 187, 183)` | `oklch(76% 0.048 188)` |
-| <img src="dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #609893"> | `0500` | field fatigue | `#609893` | `rgb(96, 152, 147)` | `oklch(64% 0.06 188)` |
-| <img src="dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3c746f"> | `0600` | feldgrau | `#3c746f` | `rgb(60, 116, 111)` | `oklch(52% 0.06 188)` |
-| <img src="dist/chips/cyan-0700.svg" width="20" height="20" alt="gunmetal #26504c"> | `0700` | gunmetal | `#26504c` | `rgb(38, 80, 76)` | `oklch(40% 0.048 188)` |
-| <img src="dist/chips/cyan-0800.svg" width="20" height="20" alt="murk camo #133a37"> | `0800` | murk camo | `#133a37` | `rgb(19, 58, 55)` | `oklch(32% 0.044 188)` |
-| <img src="dist/chips/cyan-0900.svg" width="20" height="20" alt="trench depths #0c2f2c"> | `0900` | trench depths | `#0c2f2c` | `rgb(12, 47, 44)` | `oklch(28% 0.04 188)` |
-| <img src="dist/chips/cyan-1000.svg" width="20" height="20" alt="aphotic ops #062522"> | `1000` | aphotic ops | `#062522` | `rgb(6, 37, 34)` | `oklch(24% 0.036 188)` |
-| <img src="dist/chips/cyan-1100.svg" width="20" height="20" alt="false flag #101817"> | `1100` | false flag | `#101817` | `rgb(16, 24, 23)` | `oklch(20% 0.012 188)` |
+| <img src="dist/chips/cyan-0000.svg" width="20" height="20" alt="flashbang #eaf5f3"> | `0000` | flashbang | `#eaf5f3` | `rgb(234, 245, 243)` | `oklch(96% 0.012 184)` |
+| <img src="dist/chips/cyan-0100.svg" width="20" height="20" alt="photic ops #cbede7"> | `0100` | photic ops | `#cbede7` | `rgb(203, 237, 231)` | `oklch(92% 0.036 184)` |
+| <img src="dist/chips/cyan-0200.svg" width="20" height="20" alt="pale verdigris #bbe1da"> | `0200` | pale verdigris | `#bbe1da` | `rgb(187, 225, 218)` | `oklch(88% 0.04 184)` |
+| <img src="dist/chips/cyan-0300.svg" width="20" height="20" alt="arctic camo #acd4ce"> | `0300` | arctic camo | `#acd4ce` | `rgb(172, 212, 206)` | `oklch(84% 0.044 184)` |
+| <img src="dist/chips/cyan-0400.svg" width="20" height="20" alt="battleship #8fbcb4"> | `0400` | battleship | `#8fbcb4` | `rgb(143, 188, 180)` | `oklch(76% 0.048 184)` |
+| <img src="dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | `0500` | field fatigue | `#619890` | `rgb(97, 152, 144)` | `oklch(64% 0.06 184)` |
+| <img src="dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | `0600` | feldgrau | `#3d746d` | `rgb(61, 116, 109)` | `oklch(52% 0.06 184)` |
+| <img src="dist/chips/cyan-0700.svg" width="20" height="20" alt="gunmetal #26504b"> | `0700` | gunmetal | `#26504b` | `rgb(38, 80, 75)` | `oklch(40% 0.048 184)` |
+| <img src="dist/chips/cyan-0800.svg" width="20" height="20" alt="murk camo #143a35"> | `0800` | murk camo | `#143a35` | `rgb(20, 58, 53)` | `oklch(32% 0.044 184)` |
+| <img src="dist/chips/cyan-0900.svg" width="20" height="20" alt="trench depths #0d2f2b"> | `0900` | trench depths | `#0d2f2b` | `rgb(13, 47, 43)` | `oklch(28% 0.04 184)` |
+| <img src="dist/chips/cyan-1000.svg" width="20" height="20" alt="aphotic ops #072521"> | `1000` | aphotic ops | `#072521` | `rgb(7, 37, 33)` | `oklch(24% 0.036 184)` |
+| <img src="dist/chips/cyan-1100.svg" width="20" height="20" alt="false flag #101817"> | `1100` | false flag | `#101817` | `rgb(16, 24, 23)` | `oklch(20% 0.012 184)` |
 
 </details>
 
@@ -213,18 +213,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/blue-0000.svg" width="20" height="20" alt="white space #ebf3f9"> | `0000` | white space | `#ebf3f9` | `rgb(235, 243, 249)` | `oklch(96% 0.012 236)` |
-| <img src="dist/chips/blue-0100.svg" width="20" height="20" alt="lunar lander #cfe9fa"> | `0100` | lunar lander | `#cfe9fa` | `rgb(207, 233, 250)` | `oklch(92% 0.036 236)` |
-| <img src="dist/chips/blue-0200.svg" width="20" height="20" alt="antimatter #bfdcef"> | `0200` | antimatter | `#bfdcef` | `rgb(191, 220, 239)` | `oklch(88% 0.04 236)` |
-| <img src="dist/chips/blue-0300.svg" width="20" height="20" alt="uranian #b0d0e4"> | `0300` | uranian | `#b0d0e4` | `rgb(176, 208, 228)` | `oklch(84% 0.044 236)` |
-| <img src="dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #95b6cc"> | `0400` | orbit | `#95b6cc` | `rgb(149, 182, 204)` | `oklch(76% 0.048 236)` |
-| <img src="dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6892ac"> | `0500` | cadet | `#6892ac` | `rgb(104, 146, 172)` | `oklch(64% 0.06 236)` |
-| <img src="dist/chips/blue-0600.svg" width="20" height="20" alt="space #466f87"> | `0600` | space | `#466f87` | `rgb(70, 111, 135)` | `oklch(52% 0.06 236)` |
-| <img src="dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #2d4c5e"> | `0700` | outer space | `#2d4c5e` | `rgb(45, 76, 94)` | `oklch(40% 0.048 236)` |
-| <img src="dist/chips/blue-0800.svg" width="20" height="20" alt="deep space #1b3646"> | `0800` | deep space | `#1b3646` | `rgb(27, 54, 70)` | `oklch(32% 0.044 236)` |
-| <img src="dist/chips/blue-0900.svg" width="20" height="20" alt="dead space #142c3a"> | `0900` | dead space | `#142c3a` | `rgb(20, 44, 58)` | `oklch(28% 0.04 236)` |
-| <img src="dist/chips/blue-1000.svg" width="20" height="20" alt="null moon #0c222e"> | `1000` | null moon | `#0c222e` | `rgb(12, 34, 46)` | `oklch(24% 0.036 236)` |
-| <img src="dist/chips/blue-1100.svg" width="20" height="20" alt="hushed nebula #11171b"> | `1100` | hushed nebula | `#11171b` | `rgb(17, 23, 27)` | `oklch(20% 0.012 236)` |
+| <img src="dist/chips/blue-0000.svg" width="20" height="20" alt="white space #eaf4f8"> | `0000` | white space | `#eaf4f8` | `rgb(234, 244, 248)` | `oklch(96% 0.012 228)` |
+| <img src="dist/chips/blue-0100.svg" width="20" height="20" alt="lunar lander #cdeaf8"> | `0100` | lunar lander | `#cdeaf8` | `rgb(205, 234, 248)` | `oklch(92% 0.036 228)` |
+| <img src="dist/chips/blue-0200.svg" width="20" height="20" alt="antimatter #bddded"> | `0200` | antimatter | `#bddded` | `rgb(189, 221, 237)` | `oklch(88% 0.04 228)` |
+| <img src="dist/chips/blue-0300.svg" width="20" height="20" alt="uranian #aed1e1"> | `0300` | uranian | `#aed1e1` | `rgb(174, 209, 225)` | `oklch(84% 0.044 228)` |
+| <img src="dist/chips/blue-0400.svg" width="20" height="20" alt="orbit #92b8c9"> | `0400` | orbit | `#92b8c9` | `rgb(146, 184, 201)` | `oklch(76% 0.048 228)` |
+| <img src="dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | `0500` | cadet | `#6594a9` | `rgb(101, 148, 169)` | `oklch(64% 0.06 228)` |
+| <img src="dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | `0600` | space | `#427084` | `rgb(66, 112, 132)` | `oklch(52% 0.06 228)` |
+| <img src="dist/chips/blue-0700.svg" width="20" height="20" alt="outer space #2a4d5c"> | `0700` | outer space | `#2a4d5c` | `rgb(42, 77, 92)` | `oklch(40% 0.048 228)` |
+| <img src="dist/chips/blue-0800.svg" width="20" height="20" alt="deep space #183744"> | `0800` | deep space | `#183744` | `rgb(24, 55, 68)` | `oklch(32% 0.044 228)` |
+| <img src="dist/chips/blue-0900.svg" width="20" height="20" alt="dead space #112d38"> | `0900` | dead space | `#112d38` | `rgb(17, 45, 56)` | `oklch(28% 0.04 228)` |
+| <img src="dist/chips/blue-1000.svg" width="20" height="20" alt="null moon #0a232d"> | `1000` | null moon | `#0a232d` | `rgb(10, 35, 45)` | `oklch(24% 0.036 228)` |
+| <img src="dist/chips/blue-1100.svg" width="20" height="20" alt="hushed nebula #10171a"> | `1100` | hushed nebula | `#10171a` | `rgb(16, 23, 26)` | `oklch(20% 0.012 228)` |
 
 </details>
 
@@ -233,18 +233,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/magenta-0000.svg" width="20" height="20" alt="ether violet #f0f1fa"> | `0000` | ether violet | `#f0f1fa` | `rgb(240, 241, 250)` | `oklch(96% 0.012 284)` |
-| <img src="dist/chips/magenta-0100.svg" width="20" height="20" alt="snow violet #e1e2fd"> | `0100` | snow violet | `#e1e2fd` | `rgb(225, 226, 253)` | `oklch(92% 0.036 284)` |
-| <img src="dist/chips/magenta-0200.svg" width="20" height="20" alt="twilight violet #d4d5f2"> | `0200` | twilight violet | `#d4d5f2` | `rgb(212, 213, 242)` | `oklch(88% 0.04 284)` |
-| <img src="dist/chips/magenta-0300.svg" width="20" height="20" alt="cloud violet #c6c7e7"> | `0300` | cloud violet | `#c6c7e7` | `rgb(198, 199, 231)` | `oklch(84% 0.044 284)` |
-| <img src="dist/chips/magenta-0400.svg" width="20" height="20" alt="amethyst violet #adaecf"> | `0400` | amethyst violet | `#adaecf` | `rgb(173, 174, 207)` | `oklch(76% 0.048 284)` |
-| <img src="dist/chips/magenta-0500.svg" width="20" height="20" alt="hyper violet #8788b0"> | `0500` | hyper violet | `#8788b0` | `rgb(135, 136, 176)` | `oklch(64% 0.06 284)` |
-| <img src="dist/chips/magenta-0600.svg" width="20" height="20" alt="ultra violet #64648b"> | `0600` | ultra violet | `#64648b` | `rgb(100, 100, 139)` | `oklch(52% 0.06 284)` |
-| <img src="dist/chips/magenta-0700.svg" width="20" height="20" alt="shadow violet #444461"> | `0700` | shadow violet | `#444461` | `rgb(68, 68, 97)` | `oklch(40% 0.048 284)` |
-| <img src="dist/chips/magenta-0800.svg" width="20" height="20" alt="cinder violet #303049"> | `0800` | cinder violet | `#303049` | `rgb(48, 48, 73)` | `oklch(32% 0.044 284)` |
-| <img src="dist/chips/magenta-0900.svg" width="20" height="20" alt="night violet #26263c"> | `0900` | night violet | `#26263c` | `rgb(38, 38, 60)` | `oklch(28% 0.04 284)` |
-| <img src="dist/chips/magenta-1000.svg" width="20" height="20" alt="garnet violet #1d1d30"> | `1000` | garnet violet | `#1d1d30` | `rgb(29, 29, 48)` | `oklch(24% 0.036 284)` |
-| <img src="dist/chips/magenta-1100.svg" width="20" height="20" alt="void violet #15151b"> | `1100` | void violet | `#15151b` | `rgb(21, 21, 27)` | `oklch(20% 0.012 284)` |
+| <img src="dist/chips/magenta-0000.svg" width="20" height="20" alt="ether violet #f0f1fa"> | `0000` | ether violet | `#f0f1fa` | `rgb(240, 241, 250)` | `oklch(96% 0.012 280)` |
+| <img src="dist/chips/magenta-0100.svg" width="20" height="20" alt="snow violet #dfe3fd"> | `0100` | snow violet | `#dfe3fd` | `rgb(223, 227, 253)` | `oklch(92% 0.036 280)` |
+| <img src="dist/chips/magenta-0200.svg" width="20" height="20" alt="twilight violet #d2d5f2"> | `0200` | twilight violet | `#d2d5f2` | `rgb(210, 213, 242)` | `oklch(88% 0.04 280)` |
+| <img src="dist/chips/magenta-0300.svg" width="20" height="20" alt="cloud violet #c4c8e8"> | `0300` | cloud violet | `#c4c8e8` | `rgb(196, 200, 232)` | `oklch(84% 0.044 280)` |
+| <img src="dist/chips/magenta-0400.svg" width="20" height="20" alt="amethyst violet #aaaed0"> | `0400` | amethyst violet | `#aaaed0` | `rgb(170, 174, 208)` | `oklch(76% 0.048 280)` |
+| <img src="dist/chips/magenta-0500.svg" width="20" height="20" alt="hyper violet #8489b1"> | `0500` | hyper violet | `#8489b1` | `rgb(132, 137, 177)` | `oklch(64% 0.06 280)` |
+| <img src="dist/chips/magenta-0600.svg" width="20" height="20" alt="ultra violet #62658b"> | `0600` | ultra violet | `#62658b` | `rgb(98, 101, 139)` | `oklch(52% 0.06 280)` |
+| <img src="dist/chips/magenta-0700.svg" width="20" height="20" alt="shadow violet #424561"> | `0700` | shadow violet | `#424561` | `rgb(66, 69, 97)` | `oklch(40% 0.048 280)` |
+| <img src="dist/chips/magenta-0800.svg" width="20" height="20" alt="cinder violet #2e3049"> | `0800` | cinder violet | `#2e3049` | `rgb(46, 48, 73)` | `oklch(32% 0.044 280)` |
+| <img src="dist/chips/magenta-0900.svg" width="20" height="20" alt="night violet #25273c"> | `0900` | night violet | `#25273c` | `rgb(37, 39, 60)` | `oklch(28% 0.04 280)` |
+| <img src="dist/chips/magenta-1000.svg" width="20" height="20" alt="garnet violet #1c1d30"> | `1000` | garnet violet | `#1c1d30` | `rgb(28, 29, 48)` | `oklch(24% 0.036 280)` |
+| <img src="dist/chips/magenta-1100.svg" width="20" height="20" alt="void violet #15161c"> | `1100` | void violet | `#15161c` | `rgb(21, 22, 28)` | `oklch(20% 0.012 280)` |
 
 </details>
 
@@ -253,18 +253,18 @@ is a contrast tier crossed with a polarity. `rpls` is the default.
 
 | Chip | Shade | Name | Hex | RGB | OKLCH |
 | --- | --- | --- | --- | --- | --- |
-| <img src="dist/chips/pink-0000.svg" width="20" height="20" alt="ether blush #f7eff5"> | `0000` | ether blush | `#f7eff5` | `rgb(247, 239, 245)` | `oklch(96% 0.012 332)` |
-| <img src="dist/chips/pink-0100.svg" width="20" height="20" alt="snow pearl #f4dcef"> | `0100` | snow pearl | `#f4dcef` | `rgb(244, 220, 239)` | `oklch(92% 0.036 332)` |
-| <img src="dist/chips/pink-0200.svg" width="20" height="20" alt="twilight quartz #e8cee3"> | `0200` | twilight quartz | `#e8cee3` | `rgb(232, 206, 227)` | `oklch(88% 0.04 332)` |
-| <img src="dist/chips/pink-0300.svg" width="20" height="20" alt="cloud clay #ddc1d7"> | `0300` | cloud clay | `#ddc1d7` | `rgb(221, 193, 215)` | `oklch(84% 0.044 332)` |
-| <img src="dist/chips/pink-0400.svg" width="20" height="20" alt="amethyst horizon #c4a6bf"> | `0400` | amethyst horizon | `#c4a6bf` | `rgb(196, 166, 191)` | `oklch(76% 0.048 332)` |
-| <img src="dist/chips/pink-0500.svg" width="20" height="20" alt="hyper haze #a27f9d"> | `0500` | hyper haze | `#a27f9d` | `rgb(162, 127, 157)` | `oklch(64% 0.06 332)` |
-| <img src="dist/chips/pink-0600.svg" width="20" height="20" alt="ultra dusk #7e5c78"> | `0600` | ultra dusk | `#7e5c78` | `rgb(126, 92, 120)` | `oklch(52% 0.06 332)` |
-| <img src="dist/chips/pink-0700.svg" width="20" height="20" alt="shadow eggplant #573e53"> | `0700` | shadow eggplant | `#573e53` | `rgb(87, 62, 83)` | `oklch(40% 0.048 332)` |
-| <img src="dist/chips/pink-0800.svg" width="20" height="20" alt="cinder flare #402a3d"> | `0800` | cinder flare | `#402a3d` | `rgb(64, 42, 61)` | `oklch(32% 0.044 332)` |
-| <img src="dist/chips/pink-0900.svg" width="20" height="20" alt="night thorn #352132"> | `0900` | night thorn | `#352132` | `rgb(53, 33, 50)` | `oklch(28% 0.04 332)` |
-| <img src="dist/chips/pink-1000.svg" width="20" height="20" alt="garnet gloom #291927"> | `1000` | garnet gloom | `#291927` | `rgb(41, 25, 39)` | `oklch(24% 0.036 332)` |
-| <img src="dist/chips/pink-1100.svg" width="20" height="20" alt="void licorice #191418"> | `1100` | void licorice | `#191418` | `rgb(25, 20, 24)` | `oklch(20% 0.012 332)` |
+| <img src="dist/chips/pink-0000.svg" width="20" height="20" alt="ether blush #f6eff6"> | `0000` | ether blush | `#f6eff6` | `rgb(246, 239, 246)` | `oklch(96% 0.012 324)` |
+| <img src="dist/chips/pink-0100.svg" width="20" height="20" alt="snow pearl #f1ddf2"> | `0100` | snow pearl | `#f1ddf2` | `rgb(241, 221, 242)` | `oklch(92% 0.036 324)` |
+| <img src="dist/chips/pink-0200.svg" width="20" height="20" alt="twilight quartz #e5cfe7"> | `0200` | twilight quartz | `#e5cfe7` | `rgb(229, 207, 231)` | `oklch(88% 0.04 324)` |
+| <img src="dist/chips/pink-0300.svg" width="20" height="20" alt="cloud clay #d9c1db"> | `0300` | cloud clay | `#d9c1db` | `rgb(217, 193, 219)` | `oklch(84% 0.044 324)` |
+| <img src="dist/chips/pink-0400.svg" width="20" height="20" alt="amethyst horizon #c1a7c3"> | `0400` | amethyst horizon | `#c1a7c3` | `rgb(193, 167, 195)` | `oklch(76% 0.048 324)` |
+| <img src="dist/chips/pink-0500.svg" width="20" height="20" alt="hyper haze #9f80a1"> | `0500` | hyper haze | `#9f80a1` | `rgb(159, 128, 161)` | `oklch(64% 0.06 324)` |
+| <img src="dist/chips/pink-0600.svg" width="20" height="20" alt="ultra dusk #7a5d7d"> | `0600` | ultra dusk | `#7a5d7d` | `rgb(122, 93, 125)` | `oklch(52% 0.06 324)` |
+| <img src="dist/chips/pink-0700.svg" width="20" height="20" alt="shadow eggplant #553f56"> | `0700` | shadow eggplant | `#553f56` | `rgb(85, 63, 86)` | `oklch(40% 0.048 324)` |
+| <img src="dist/chips/pink-0800.svg" width="20" height="20" alt="cinder flare #3e2b40"> | `0800` | cinder flare | `#3e2b40` | `rgb(62, 43, 64)` | `oklch(32% 0.044 324)` |
+| <img src="dist/chips/pink-0900.svg" width="20" height="20" alt="night thorn #332234"> | `0900` | night thorn | `#332234` | `rgb(51, 34, 52)` | `oklch(28% 0.04 324)` |
+| <img src="dist/chips/pink-1000.svg" width="20" height="20" alt="garnet gloom #281929"> | `1000` | garnet gloom | `#281929` | `rgb(40, 25, 41)` | `oklch(24% 0.036 324)` |
+| <img src="dist/chips/pink-1100.svg" width="20" height="20" alt="void licorice #191419"> | `1100` | void licorice | `#191419` | `rgb(25, 20, 25)` | `oklch(20% 0.012 324)` |
 
 </details>
 <!-- palette:end -->

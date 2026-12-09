@@ -98,6 +98,7 @@ A test holds each one.
 | --- | --- |
 | Both lightness ramps decrease at every step | `tests/core/test_rules.py` |
 | The chroma ramp is symmetrical | `tests/core/test_rules.py` |
+| The hue intervals mirror about one axis of the wheel | `tests/core/test_rules.py` |
 | A light variant is the exact mirror of its dark partner | `tests/core/test_rules.py` |
 | Paired variants share their accent offsets | `tests/core/test_rules.py` |
 | The bright accent holds more contrast than the normal accent | `tests/core/test_rules.py` |
