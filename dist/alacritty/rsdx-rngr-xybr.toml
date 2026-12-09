@@ -10,41 +10,41 @@
 
 # The element colors come from the usage guide, docs/usage.md.
 [colors.primary]
-background = "#273823"
-foreground = "#bcd2b7"
+background = "#253921"
+foreground = "#bbd3b5"
 
 [colors.cursor]
-text = "#273823"
-cursor = "#bcd2b7"
+text = "#253921"
+cursor = "#bbd3b5"
 
 [colors.selection]
-text = "#bcd2b7"
+text = "#bbd3b5"
 background = "#577251"
 
 [colors.search.matches]
-foreground = "#bcd2b7"
-background = "#756840"
+foreground = "#bbd3b5"
+background = "#736940"
 
 [colors.search.focused_match]
 foreground = "#577251"
-background = "#cca899"
+background = "#cfa891"
 
 [colors.normal]
 black   = "#444943"
-red     = "#ab7d8d"
+red     = "#ad7d85"
 green   = "#799673"
-yellow  = "#998b62"
-blue    = "#6892ac"
-magenta = "#8788b0"
-cyan    = "#609893"
+yellow  = "#978c62"
+blue    = "#6594a9"
+magenta = "#8489b1"
+cyan    = "#619890"
 white   = "#888e87"
 
 [colors.bright]
 black   = "#656b64"
-red     = "#cba5b2"
-green   = "#a1b99c"
-yellow  = "#bcb18f"
-blue    = "#95b6cc"
-magenta = "#adaecf"
-cyan    = "#8fbbb7"
+red     = "#d2a3aa"
+green   = "#9fba99"
+yellow  = "#bbb289"
+blue    = "#8cb9cd"
+magenta = "#a9aed5"
+cyan    = "#89bdb5"
 white   = "#adb3ac"

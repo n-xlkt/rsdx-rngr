@@ -21,8 +21,8 @@ differently, this document wins.
 | `sxbx` | high | light | `gray0000` `#f6fcf5` | `gray1100` |
 | `rpls` | mid | dark | `gray0900` `#262a25` | `gray0200` |
 | `zrdn` | mid | light | `gray0200` `#d3d9d2` | `gray0900` |
-| `xybr` | low | dark | `green0800` `#273823` | `green0300` |
-| `kxxn` | low | light | `green0300` `#bcd2b7` | `green0800` |
+| `xybr` | low | dark | `green0800` `#253921` | `green0300` |
+| `kxxn` | low | light | `green0300` `#bbd3b5` | `green0800` |
 
 - `rpls` is the default.
 - A codename keeps its meaning.
@@ -98,6 +98,7 @@ A test holds each one.
 | --- | --- |
 | Both lightness ramps decrease at every step | `tests/core/test_rules.py` |
 | The chroma ramp is symmetrical | `tests/core/test_rules.py` |
+| The hue intervals mirror about one axis of the wheel | `tests/core/test_rules.py` |
 | A light variant is the exact mirror of its dark partner | `tests/core/test_rules.py` |
 | Paired variants share their accent offsets | `tests/core/test_rules.py` |
 | The bright accent holds more contrast than the normal accent | `tests/core/test_rules.py` |

@@ -10,13 +10,15 @@ in OKLCH.
 
 | Rule | Form | Detail |
 | --- | --- | --- |
-| Hue chain | each hue sits a fixed interval below the last | green starts at 140; the interval is 48 degrees, and 24 between red and pink |
+| Hue chain | each hue sits a fixed interval below the last | green starts at 140; the interval is 44 degrees, and 52 between magenta and blue |
 | Lightness ramp | a running total | starts at 96; deltas `-4 -4 -4 -8 -12 -12 -12 -8 -4 -4 -4` |
-| Chroma ramp | symmetrical | rises to 0.060 at the middle, falls to 0.012 at both ends |
+| Chroma ramp | symmetrical | rises to 0.060 at the middle, falls to 0.016 at both ends |
 
 - Small lightness steps at the ends separate the light and the dark tones.
 - Large lightness steps in the middle keep the mid tones apart.
 - High chroma at an end looks artificial. The ramp therefore drops it there.
+- The hue intervals mirror about the step from magenta to blue. That step is
+  the widest, so magenta does not drift toward blue.
 
 ## Why OKLCH
 
@@ -62,7 +64,10 @@ hold a transposed pair.
 ## Accents
 
 - The normal accent sits a set depth from the background, toward the
-  foreground: 7 steps at high contrast, 4 at mid, 3 at low.
+  foreground. [../ARCHITECTURE.md](../ARCHITECTURE.md) gives the depths.
+- Each tier puts the normal accent on the middle pair of the ramp: shade 0600
+  in a light variant, 0500 in a dark one. The tiers differ only in their
+  primary pair. The light accents stay light enough to keep their color.
 - The bright accent sits one step further out.
 - The polarity gives the sign. Bright therefore holds more contrast than normal
   in both polarities, with no special case.

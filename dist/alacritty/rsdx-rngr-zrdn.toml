@@ -19,32 +19,32 @@ cursor = "#262a25"
 
 [colors.selection]
 text = "#262a25"
-background = "#a1b99c"
+background = "#9fba99"
 
 [colors.search.matches]
 foreground = "#262a25"
-background = "#bcb18f"
+background = "#bbb289"
 
 [colors.search.focused_match]
 foreground = "#adb3ac"
-background = "#5e3f32"
+background = "#603f2b"
 
 [colors.normal]
 black   = "#656b64"
-red     = "#855a6a"
+red     = "#875a62"
 green   = "#577251"
-yellow  = "#756840"
-blue    = "#466f87"
-magenta = "#64648b"
-cyan    = "#3c746f"
+yellow  = "#736940"
+blue    = "#427084"
+magenta = "#62658b"
+cyan    = "#3d746d"
 white   = "#adb3ac"
 
 [colors.bright]
 black   = "#444943"
-red     = "#5d3d48"
-green   = "#3a4e35"
-yellow  = "#514729"
-blue    = "#2d4c5e"
-magenta = "#444461"
-cyan    = "#26504c"
+red     = "#623b42"
+green   = "#374f32"
+yellow  = "#514822"
+blue    = "#234e5f"
+magenta = "#424466"
+cyan    = "#1e524b"
 white   = "#888e87"

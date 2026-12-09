@@ -12,7 +12,7 @@ prefer_small_ascii =       false
 separator          =       "» "
 # Each color comes from its row in the usage guide, docs/usage.md: a key is a
 # field, the separator is punctuation, and the logo is a title.
-key_color          =       "#26504c"
+key_color          =       "#1e524b"
 separator_color    =       "#444943"
 
 [palette]
@@ -40,7 +40,7 @@ x                  =       4
 y                  =       1
 
 [custom_ascii]
-color              =       "#3c746f"
+color              =       "#3d746d"
 path               =       "~/Pictures/avis/logo.txt"
 
 [randomize]

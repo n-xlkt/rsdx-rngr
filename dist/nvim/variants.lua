@@ -20,8 +20,8 @@ local M = {}
 
 ---@type table<string, RsdxVariantConfig>
 M.configs = {
-  sknt = { contrast = 'high', polarity = 'dark', bg_family = 'gray', bg_idx = 11, fg_family = 'gray', fg_idx = 0, normal_idx = 4, bright_idx = 3 },
-  sxbx = { contrast = 'high', polarity = 'light', bg_family = 'gray', bg_idx = 0, fg_family = 'gray', fg_idx = 11, normal_idx = 7, bright_idx = 8 },
+  sknt = { contrast = 'high', polarity = 'dark', bg_family = 'gray', bg_idx = 11, fg_family = 'gray', fg_idx = 0, normal_idx = 5, bright_idx = 4 },
+  sxbx = { contrast = 'high', polarity = 'light', bg_family = 'gray', bg_idx = 0, fg_family = 'gray', fg_idx = 11, normal_idx = 6, bright_idx = 7 },
   rpls = { contrast = 'mid', polarity = 'dark', bg_family = 'gray', bg_idx = 9, fg_family = 'gray', fg_idx = 2, normal_idx = 5, bright_idx = 4 },
   zrdn = { contrast = 'mid', polarity = 'light', bg_family = 'gray', bg_idx = 2, fg_family = 'gray', fg_idx = 9, normal_idx = 6, bright_idx = 7 },
   xybr = { contrast = 'low', polarity = 'dark', bg_family = 'green', bg_idx = 8, fg_family = 'green', fg_idx = 3, normal_idx = 5, bright_idx = 4 },

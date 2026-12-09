@@ -10,7 +10,7 @@
 # navigation is a secondary pane. The selected item is the current
 # conversation, so it takes the color of the link to the current page.
 
-System navigation   #a1b99c
-Selected items      #444461
-Presence indication #3a4e35
-Notifications       #5d3d48
+System navigation   #9fba99
+Selected items      #424466
+Presence indication #374f32
+Notifications       #623b42

@@ -6,26 +6,26 @@
 # set `theme = rsdx-rngr-kxxn` in the Ghostty config.
 # Each element color comes from its row in the usage guide, docs/usage.md.
 
-background = #bcd2b7
-foreground = #273823
-cursor-color = #273823
-cursor-text = #bcd2b7
+background = #bbd3b5
+foreground = #253921
+cursor-color = #253921
+cursor-text = #bbd3b5
 selection-background = #799673
-selection-foreground = #273823
+selection-foreground = #253921
 
 palette = 0=#656b64
-palette = 1=#855a6a
+palette = 1=#875a62
 palette = 2=#577251
-palette = 3=#756840
-palette = 4=#466f87
-palette = 5=#64648b
-palette = 6=#3c746f
+palette = 3=#736940
+palette = 4=#427084
+palette = 5=#62658b
+palette = 6=#3d746d
 palette = 7=#adb3ac
 palette = 8=#444943
-palette = 9=#5d3d48
-palette = 10=#3a4e35
-palette = 11=#514729
-palette = 12=#2d4c5e
-palette = 13=#444461
-palette = 14=#26504c
+palette = 9=#623b42
+palette = 10=#374f32
+palette = 11=#514822
+palette = 12=#234e5f
+palette = 13=#424466
+palette = 14=#1e524b
 palette = 15=#888e87

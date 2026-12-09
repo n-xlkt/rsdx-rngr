@@ -85,7 +85,7 @@ flowchart LR
 | Constant | Meaning | Values |
 | --- | --- | --- |
 | `TIER_INSET` | inset from both ends of the ramp | 0, 2, 3 |
-| `TIER_NORMAL_DEPTH` | steps from the background to the normal accent | 7, 4, 3 |
+| `TIER_NORMAL_DEPTH` | steps from the background to the normal accent | 6, 4, 3 |
 | `ACCENT_GAP` | further steps to the bright accent | 1 |
 | `TIER_FAMILY` | the family that holds the primary pair | gray, gray, green |
 | `VARIANT_CODENAMES` | maps a tier and a polarity to a codename | 6 entries |

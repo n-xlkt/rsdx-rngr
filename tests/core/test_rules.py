@@ -46,6 +46,21 @@ def test_chroma_ramp_is_a_palindrome() -> None:
     assert ramp == ramp[::-1]
 
 
+def test_hue_wheel_mirrors_about_one_axis() -> None:
+    chain = list(rules.HUES)
+    steps = [
+        (rules.HUES[a] - rules.HUES[b]) % 360 for a, b in pairwise([*chain, chain[0]])
+    ]
+    assert sum(steps) == 360
+    assert any(
+        all(
+            steps[(axis + k) % len(steps)] == steps[(axis - k) % len(steps)]
+            for k in range(1, len(steps) // 2)
+        )
+        for axis in range(len(steps))
+    )
+
+
 def test_every_ramp_covers_one_shade_per_family() -> None:
     for ramp in (
         rules.LIGHTNESS_RAMP_HUES,
