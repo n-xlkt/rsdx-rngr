@@ -27,10 +27,20 @@ background = "#2f2910"
 
 [colors.search.focused_match]
 foreground = "#262a25"
-background = "#e5c3ae"
+background = "#cfa891"
 
 [colors.normal]
-black   = "#30342f"
+black   = "#444943"
+red     = "#ad7d85"
+green   = "#799673"
+yellow  = "#978c62"
+blue    = "#6594a9"
+magenta = "#8489b1"
+cyan    = "#619890"
+white   = "#888e87"
+
+[colors.bright]
+black   = "#656b64"
 red     = "#d2a3aa"
 green   = "#9fba99"
 yellow  = "#bbb289"
@@ -38,13 +48,3 @@ blue    = "#8cb9cd"
 magenta = "#a9aed5"
 cyan    = "#89bdb5"
 white   = "#adb3ac"
-
-[colors.bright]
-black   = "#444943"
-red     = "#e8bec4"
-green   = "#bbd3b5"
-yellow  = "#d4cba8"
-blue    = "#abd1e3"
-magenta = "#c4c8ea"
-cyan    = "#a8d5ce"
-white   = "#c6cdc5"

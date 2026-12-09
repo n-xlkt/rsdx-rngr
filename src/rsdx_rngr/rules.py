@@ -62,12 +62,13 @@ LAST_SHADE = SHADES_PER_FAMILY - 1
 TIER_INSET = {"high": 0, "mid": 2, "low": 3}
 
 # How far the normal accent sits from the background, measured toward the
-# foreground. A high-contrast variant carries its accents further out.
+# foreground. With these depths, every tier puts the normal accent on the
+# middle pair of the ramp.
 #
 # The low tier must not use 2. The mirrored ANSI tier lands on LAST - bright,
 # so a depth that makes normal + bright equal LAST collapses black onto white.
 # tests/core/test_variant_palette.py holds that check.
-TIER_NORMAL_DEPTH = {"high": 7, "mid": 4, "low": 3}
+TIER_NORMAL_DEPTH = {"high": 6, "mid": 4, "low": 3}
 
 # The bright accent always sits one step beyond the normal accent, away from the
 # background. The sign of the step comes from the polarity, so bright always

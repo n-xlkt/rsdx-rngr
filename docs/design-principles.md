@@ -64,7 +64,10 @@ hold a transposed pair.
 ## Accents
 
 - The normal accent sits a set depth from the background, toward the
-  foreground: 7 steps at high contrast, 4 at mid, 3 at low.
+  foreground. [../ARCHITECTURE.md](../ARCHITECTURE.md) gives the depths.
+- Each tier puts the normal accent on the middle pair of the ramp: shade 0600
+  in a light variant, 0500 in a dark one. The tiers differ only in their
+  primary pair. The light accents stay light enough to keep their color.
 - The bright accent sits one step further out.
 - The polarity gives the sign. Bright therefore holds more contrast than normal
   in both polarities, with no special case.
