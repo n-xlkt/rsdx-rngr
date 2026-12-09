@@ -18,21 +18,21 @@
   "palette": {
     "blue": [
       {
-        "hex": "#eaf4f8",
+        "hex": "#e7f4fa",
         "name": "white space",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           -132.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#cdeaf8",
+        "hex": "#d0e9f6",
         "name": "lunar lander",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           -132.0
         ],
         "shade": "0100"
@@ -48,21 +48,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#aed1e1",
+        "hex": "#abd1e3",
         "name": "uranian",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           -132.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#92b8c9",
+        "hex": "#8cb9cd",
         "name": "orbit",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           -132.0
         ],
         "shade": "0400"
@@ -88,21 +88,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#2a4d5c",
+        "hex": "#234e5f",
         "name": "outer space",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           -132.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#183744",
+        "hex": "#143846",
         "name": "deep space",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           -132.0
         ],
         "shade": "0800"
@@ -118,21 +118,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#0a232d",
+        "hex": "#0d222b",
         "name": "null moon",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           -132.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#10171a",
+        "hex": "#0e181c",
         "name": "hushed nebula",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           -132.0
         ],
         "shade": "1100"
@@ -140,21 +140,21 @@
     ],
     "cyan": [
       {
-        "hex": "#eaf5f3",
+        "hex": "#e7f6f3",
         "name": "flashbang",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           -176.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#cbede7",
+        "hex": "#ceece7",
         "name": "photic ops",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           -176.0
         ],
         "shade": "0100"
@@ -170,21 +170,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#acd4ce",
+        "hex": "#a8d5ce",
         "name": "arctic camo",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           -176.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#8fbcb4",
+        "hex": "#89bdb5",
         "name": "battleship",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           -176.0
         ],
         "shade": "0400"
@@ -210,21 +210,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#26504b",
+        "hex": "#1e524b",
         "name": "gunmetal",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           -176.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#143a35",
+        "hex": "#0f3b36",
         "name": "murk camo",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           -176.0
         ],
         "shade": "0800"
@@ -240,21 +240,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#072521",
+        "hex": "#0b2421",
         "name": "aphotic ops",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           -176.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#101817",
+        "hex": "#0e1817",
         "name": "false flag",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           -176.0
         ],
         "shade": "1100"
@@ -384,21 +384,21 @@
     ],
     "green": [
       {
-        "hex": "#eef4ec",
+        "hex": "#ecf5ea",
         "name": "phantom mist",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           140.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#d8ebd4",
+        "hex": "#daead6",
         "name": "plasma growth",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           140.0
         ],
         "shade": "0100"
@@ -414,21 +414,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#bcd2b7",
+        "hex": "#bbd3b5",
         "name": "venom rhizome",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           140.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#a1b99c",
+        "hex": "#9fba99",
         "name": "silent terra",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           140.0
         ],
         "shade": "0400"
@@ -454,21 +454,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#3a4e35",
+        "hex": "#374f32",
         "name": "lichen virus",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           140.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#273823",
+        "hex": "#253921",
         "name": "shell rot",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           140.0
         ],
         "shade": "0800"
@@ -484,21 +484,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#162313",
+        "hex": "#172314",
         "name": "cypher mire",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           140.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#131712",
+        "hex": "#121811",
         "name": "abyssal rift",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           140.0
         ],
         "shade": "1100"
@@ -506,21 +506,21 @@
     ],
     "magenta": [
       {
-        "hex": "#f0f1fa",
+        "hex": "#eff1fd",
         "name": "ether violet",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           -80.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#dfe3fd",
+        "hex": "#e0e3fa",
         "name": "snow violet",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           -80.0
         ],
         "shade": "0100"
@@ -536,21 +536,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#c4c8e8",
+        "hex": "#c4c8ea",
         "name": "cloud violet",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           -80.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#aaaed0",
+        "hex": "#a9aed5",
         "name": "amethyst violet",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           -80.0
         ],
         "shade": "0400"
@@ -576,21 +576,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#424561",
+        "hex": "#424466",
         "name": "shadow violet",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           -80.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#2e3049",
+        "hex": "#2e304b",
         "name": "cinder violet",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           -80.0
         ],
         "shade": "0800"
@@ -606,21 +606,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#1c1d30",
+        "hex": "#1c1e2e",
         "name": "garnet violet",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           -80.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#15161c",
+        "hex": "#14151d",
         "name": "void violet",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           -80.0
         ],
         "shade": "1100"
@@ -628,21 +628,21 @@
     ],
     "orange": [
       {
-        "hex": "#f9f0eb",
+        "hex": "#fbefe8",
         "name": "shifting veil",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           52.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#f9dfcf",
+        "hex": "#f7dfd2",
         "name": "faded grain",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           52.0
         ],
         "shade": "0100"
@@ -658,21 +658,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#e3c3b1",
+        "hex": "#e5c3ae",
         "name": "wan mirage",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           52.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#cba996",
+        "hex": "#cfa891",
         "name": "pilgrimage shroud",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           52.0
         ],
         "shade": "0400"
@@ -698,21 +698,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#5d402f",
+        "hex": "#603f2b",
         "name": "antumbric bloom",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           52.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#452c1d",
+        "hex": "#462c1b",
         "name": "penumbric bloom",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           52.0
         ],
         "shade": "0800"
@@ -728,21 +728,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#2d1a0f",
+        "hex": "#2b1b11",
         "name": "shaded dune",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           52.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#1b1511",
+        "hex": "#1c140f",
         "name": "eclipse dune",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           52.0
         ],
         "shade": "1100"
@@ -750,21 +750,21 @@
     ],
     "pink": [
       {
-        "hex": "#f6eff6",
+        "hex": "#f7eef8",
         "name": "ether blush",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           -36.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#f1ddf2",
+        "hex": "#f0def1",
         "name": "snow pearl",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           -36.0
         ],
         "shade": "0100"
@@ -780,21 +780,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#d9c1db",
+        "hex": "#dbc0dd",
         "name": "cloud clay",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           -36.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#c1a7c3",
+        "hex": "#c3a5c6",
         "name": "amethyst horizon",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           -36.0
         ],
         "shade": "0400"
@@ -820,21 +820,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#553f56",
+        "hex": "#573d59",
         "name": "shadow eggplant",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           -36.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#3e2b40",
+        "hex": "#3f2a41",
         "name": "cinder flare",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           -36.0
         ],
         "shade": "0800"
@@ -850,21 +850,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#281929",
+        "hex": "#271a28",
         "name": "garnet gloom",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           -36.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#191419",
+        "hex": "#1a141a",
         "name": "void licorice",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           -36.0
         ],
         "shade": "1100"
@@ -872,21 +872,21 @@
     ],
     "red": [
       {
-        "hex": "#faeff0",
+        "hex": "#fceef0",
         "name": "rose blush",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           8.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#fbdbe0",
+        "hex": "#f9dce0",
         "name": "rose pearl",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           8.0
         ],
         "shade": "0100"
@@ -902,21 +902,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#e5bfc5",
+        "hex": "#e8bec4",
         "name": "rose clay",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           8.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#cda5ab",
+        "hex": "#d2a3aa",
         "name": "rose horizon",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           8.0
         ],
         "shade": "0400"
@@ -942,21 +942,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#5e3d43",
+        "hex": "#623b42",
         "name": "rose eggplant",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           8.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#46292e",
+        "hex": "#48282e",
         "name": "rose flare",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           8.0
         ],
         "shade": "0800"
@@ -972,21 +972,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#2e181c",
+        "hex": "#2c191c",
         "name": "rose gloom",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           8.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#1b1415",
+        "hex": "#1d1315",
         "name": "rose licorice",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           8.0
         ],
         "shade": "1100"
@@ -994,21 +994,21 @@
     ],
     "yellow": [
       {
-        "hex": "#f4f2e9",
+        "hex": "#f5f2e6",
         "name": "vapor vulture",
         "oklch": [
           0.96,
-          0.012,
+          0.016,
           96.0
         ],
         "shade": "0000"
       },
       {
-        "hex": "#ebe5ca",
+        "hex": "#ebe5cd",
         "name": "static gecko",
         "oklch": [
           0.92,
-          0.036,
+          0.032,
           96.0
         ],
         "shade": "0100"
@@ -1024,21 +1024,21 @@
         "shade": "0200"
       },
       {
-        "hex": "#d3cbab",
+        "hex": "#d4cba8",
         "name": "surge scorpion",
         "oklch": [
           0.84,
-          0.044,
+          0.048,
           96.0
         ],
         "shade": "0300"
       },
       {
-        "hex": "#bab28f",
+        "hex": "#bbb289",
         "name": "jetstream jackal",
         "oklch": [
           0.76,
-          0.048,
+          0.056,
           96.0
         ],
         "shade": "0400"
@@ -1064,21 +1064,21 @@
         "shade": "0600"
       },
       {
-        "hex": "#4f4829",
+        "hex": "#514822",
         "name": "hazard hyena",
         "oklch": [
           0.4,
-          0.048,
+          0.056,
           96.0
         ],
         "shade": "0700"
       },
       {
-        "hex": "#393317",
+        "hex": "#3a3314",
         "name": "rumble hornet",
         "oklch": [
           0.32,
-          0.044,
+          0.048,
           96.0
         ],
         "shade": "0800"
@@ -1094,21 +1094,21 @@
         "shade": "0900"
       },
       {
-        "hex": "#241f0a",
+        "hex": "#241f0d",
         "name": "ghost moth",
         "oklch": [
           0.24,
-          0.036,
+          0.032,
           96.0
         ],
         "shade": "1000"
       },
       {
-        "hex": "#181610",
+        "hex": "#18160e",
         "name": "blackbox beetle",
         "oklch": [
           0.2,
-          0.012,
+          0.016,
           96.0
         ],
         "shade": "1100"
@@ -1120,15 +1120,15 @@
     "kxxn": {
       "accents": {
         "bright": {
-          "blue": "#2a4d5c",
-          "cyan": "#26504b",
+          "blue": "#234e5f",
+          "cyan": "#1e524b",
           "gray": "#444943",
-          "green": "#3a4e35",
-          "magenta": "#424561",
-          "orange": "#5d402f",
-          "pink": "#553f56",
-          "red": "#5e3d43",
-          "yellow": "#4f4829"
+          "green": "#374f32",
+          "magenta": "#424466",
+          "orange": "#603f2b",
+          "pink": "#573d59",
+          "red": "#623b42",
+          "yellow": "#514822"
         },
         "deep": {
           "blue": "#6594a9",
@@ -1177,7 +1177,7 @@
       "roles": {
         "bg": {
           "family": "green",
-          "hex": "#bcd2b7",
+          "hex": "#bbd3b5",
           "name": "venom rhizome",
           "shade": "0300"
         },
@@ -1207,13 +1207,13 @@
         },
         "dim_fg": {
           "family": "green",
-          "hex": "#3a4e35",
+          "hex": "#374f32",
           "name": "lichen virus",
           "shade": "0700"
         },
         "fg": {
           "family": "green",
-          "hex": "#273823",
+          "hex": "#253921",
           "name": "shell rot",
           "shade": "0800"
         },
@@ -1231,20 +1231,20 @@
         },
         "subtle_bg": {
           "family": "green",
-          "hex": "#a1b99c",
+          "hex": "#9fba99",
           "name": "silent terra",
           "shade": "0400"
         }
       },
       "terminal": {
         "bright_black": "#444943",
-        "bright_blue": "#2a4d5c",
-        "bright_cyan": "#26504b",
-        "bright_green": "#3a4e35",
-        "bright_magenta": "#424561",
-        "bright_red": "#5e3d43",
+        "bright_blue": "#234e5f",
+        "bright_cyan": "#1e524b",
+        "bright_green": "#374f32",
+        "bright_magenta": "#424466",
+        "bright_red": "#623b42",
         "bright_white": "#888e87",
-        "bright_yellow": "#4f4829",
+        "bright_yellow": "#514822",
         "normal_black": "#656b64",
         "normal_blue": "#427084",
         "normal_cyan": "#3d746d",
@@ -1253,17 +1253,17 @@
         "normal_red": "#875a62",
         "normal_white": "#adb3ac",
         "normal_yellow": "#736940",
-        "primary_background": "#bcd2b7",
-        "primary_foreground": "#273823"
+        "primary_background": "#bbd3b5",
+        "primary_foreground": "#253921"
       },
       "usage": {
         "background.current_line": {
           "color": "subtle_bg",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "background.current_search": {
           "color": "bright orange",
-          "hex": "#5d402f"
+          "hex": "#603f2b"
         },
         "background.highlight": {
           "color": "deep orange",
@@ -1271,7 +1271,7 @@
         },
         "background.pane": {
           "color": "bg",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "background.raised": {
           "color": "gutter",
@@ -1283,7 +1283,7 @@
         },
         "background.secondary": {
           "color": "subtle_bg",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "background.selected_item": {
           "color": "gutter",
@@ -1295,7 +1295,7 @@
         },
         "border.focus": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "border.hover": {
           "color": "conceal",
@@ -1311,15 +1311,15 @@
         },
         "callout.error": {
           "color": "bright red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "callout.hint": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "callout.info": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "callout.quote": {
           "color": "normal cyan",
@@ -1327,11 +1327,11 @@
         },
         "callout.success": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "callout.warning": {
           "color": "bright yellow",
-          "hex": "#4f4829"
+          "hex": "#514822"
         },
         "control.accent": {
           "color": "normal green",
@@ -1343,11 +1343,11 @@
         },
         "control.cursor": {
           "color": "fg",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "control.cursor_text": {
           "color": "bg",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "diff.added": {
           "color": "normal green",
@@ -1355,7 +1355,7 @@
         },
         "diff.added_background": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "diff.changed": {
           "color": "normal blue",
@@ -1363,11 +1363,11 @@
         },
         "diff.changed_background": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "diff.changed_words": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "diff.removed": {
           "color": "normal red",
@@ -1375,7 +1375,7 @@
         },
         "diff.removed_background": {
           "color": "bright red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "diff.text": {
           "color": "gutter",
@@ -1383,11 +1383,11 @@
         },
         "editor.current_line_number": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "editor.fold": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "editor.line_number": {
           "color": "conceal",
@@ -1443,31 +1443,31 @@
         },
         "status.error": {
           "color": "bright red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "status.hint": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "status.info": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "status.success": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "status.todo": {
           "color": "bright pink",
-          "hex": "#553f56"
+          "hex": "#573d59"
         },
         "status.warning": {
           "color": "bright yellow",
-          "hex": "#4f4829"
+          "hex": "#514822"
         },
         "syntax.character": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "syntax.comment": {
           "color": "comment",
@@ -1487,7 +1487,7 @@
         },
         "syntax.member": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "syntax.operator": {
           "color": "normal blue",
@@ -1507,7 +1507,7 @@
         },
         "syntax.tag": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "syntax.type": {
           "color": "normal magenta",
@@ -1515,11 +1515,11 @@
         },
         "syntax.variable": {
           "color": "bright pink",
-          "hex": "#553f56"
+          "hex": "#573d59"
         },
         "text.body": {
           "color": "fg",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "text.directory": {
           "color": "normal blue",
@@ -1531,7 +1531,7 @@
         },
         "text.link": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "text.link_hover": {
           "color": "normal blue",
@@ -1539,7 +1539,7 @@
         },
         "text.link_visited": {
           "color": "bright magenta",
-          "hex": "#424561"
+          "hex": "#424466"
         },
         "text.nav_minor": {
           "color": "muted_fg",
@@ -1547,7 +1547,7 @@
         },
         "text.on_accent": {
           "color": "bg",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "text.on_bright": {
           "color": "gutter",
@@ -1559,7 +1559,7 @@
         },
         "text.secondary": {
           "color": "dim_fg",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "text.subtle": {
           "color": "comment",
@@ -1567,7 +1567,7 @@
         },
         "text.tag": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "text.title": {
           "color": "normal cyan",
@@ -1575,33 +1575,33 @@
         },
         "text.url": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         }
       }
     },
     "rpls": {
       "accents": {
         "bright": {
-          "blue": "#92b8c9",
-          "cyan": "#8fbcb4",
+          "blue": "#8cb9cd",
+          "cyan": "#89bdb5",
           "gray": "#adb3ac",
-          "green": "#a1b99c",
-          "magenta": "#aaaed0",
-          "orange": "#cba996",
-          "pink": "#c1a7c3",
-          "red": "#cda5ab",
-          "yellow": "#bab28f"
+          "green": "#9fba99",
+          "magenta": "#a9aed5",
+          "orange": "#cfa891",
+          "pink": "#c3a5c6",
+          "red": "#d2a3aa",
+          "yellow": "#bbb289"
         },
         "deep": {
-          "blue": "#2a4d5c",
-          "cyan": "#26504b",
+          "blue": "#234e5f",
+          "cyan": "#1e524b",
           "gray": "#444943",
-          "green": "#3a4e35",
-          "magenta": "#424561",
-          "orange": "#5d402f",
-          "pink": "#553f56",
-          "red": "#5e3d43",
-          "yellow": "#4f4829"
+          "green": "#374f32",
+          "magenta": "#424466",
+          "orange": "#603f2b",
+          "pink": "#573d59",
+          "red": "#623b42",
+          "yellow": "#514822"
         },
         "normal": {
           "blue": "#6594a9",
@@ -1700,13 +1700,13 @@
       },
       "terminal": {
         "bright_black": "#656b64",
-        "bright_blue": "#92b8c9",
-        "bright_cyan": "#8fbcb4",
-        "bright_green": "#a1b99c",
-        "bright_magenta": "#aaaed0",
-        "bright_red": "#cda5ab",
+        "bright_blue": "#8cb9cd",
+        "bright_cyan": "#89bdb5",
+        "bright_green": "#9fba99",
+        "bright_magenta": "#a9aed5",
+        "bright_red": "#d2a3aa",
         "bright_white": "#adb3ac",
-        "bright_yellow": "#bab28f",
+        "bright_yellow": "#bbb289",
         "normal_black": "#444943",
         "normal_blue": "#6594a9",
         "normal_cyan": "#619890",
@@ -1725,11 +1725,11 @@
         },
         "background.current_search": {
           "color": "bright orange",
-          "hex": "#cba996"
+          "hex": "#cfa891"
         },
         "background.highlight": {
           "color": "deep orange",
-          "hex": "#5d402f"
+          "hex": "#603f2b"
         },
         "background.pane": {
           "color": "bg",
@@ -1741,7 +1741,7 @@
         },
         "background.search": {
           "color": "deep yellow",
-          "hex": "#4f4829"
+          "hex": "#514822"
         },
         "background.secondary": {
           "color": "subtle_bg",
@@ -1753,11 +1753,11 @@
         },
         "background.selection": {
           "color": "deep green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "border.focus": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "border.hover": {
           "color": "conceal",
@@ -1773,15 +1773,15 @@
         },
         "callout.error": {
           "color": "bright red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "callout.hint": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "callout.info": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "callout.quote": {
           "color": "normal cyan",
@@ -1789,11 +1789,11 @@
         },
         "callout.success": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "callout.warning": {
           "color": "bright yellow",
-          "hex": "#bab28f"
+          "hex": "#bbb289"
         },
         "control.accent": {
           "color": "normal green",
@@ -1817,7 +1817,7 @@
         },
         "diff.added_background": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "diff.changed": {
           "color": "normal blue",
@@ -1825,11 +1825,11 @@
         },
         "diff.changed_background": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "diff.changed_words": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "diff.removed": {
           "color": "normal red",
@@ -1837,7 +1837,7 @@
         },
         "diff.removed_background": {
           "color": "bright red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "diff.text": {
           "color": "gutter",
@@ -1845,11 +1845,11 @@
         },
         "editor.current_line_number": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "editor.fold": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "editor.line_number": {
           "color": "conceal",
@@ -1905,31 +1905,31 @@
         },
         "status.error": {
           "color": "bright red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "status.hint": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "status.info": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "status.success": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "status.todo": {
           "color": "bright pink",
-          "hex": "#c1a7c3"
+          "hex": "#c3a5c6"
         },
         "status.warning": {
           "color": "bright yellow",
-          "hex": "#bab28f"
+          "hex": "#bbb289"
         },
         "syntax.character": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "syntax.comment": {
           "color": "comment",
@@ -1949,7 +1949,7 @@
         },
         "syntax.member": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "syntax.operator": {
           "color": "normal blue",
@@ -1969,7 +1969,7 @@
         },
         "syntax.tag": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "syntax.type": {
           "color": "normal magenta",
@@ -1977,7 +1977,7 @@
         },
         "syntax.variable": {
           "color": "bright pink",
-          "hex": "#c1a7c3"
+          "hex": "#c3a5c6"
         },
         "text.body": {
           "color": "fg",
@@ -1993,7 +1993,7 @@
         },
         "text.link": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "text.link_hover": {
           "color": "normal blue",
@@ -2001,7 +2001,7 @@
         },
         "text.link_visited": {
           "color": "bright magenta",
-          "hex": "#aaaed0"
+          "hex": "#a9aed5"
         },
         "text.nav_minor": {
           "color": "muted_fg",
@@ -2029,7 +2029,7 @@
         },
         "text.tag": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "text.title": {
           "color": "normal cyan",
@@ -2037,22 +2037,22 @@
         },
         "text.url": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         }
       }
     },
     "sknt": {
       "accents": {
         "bright": {
-          "blue": "#aed1e1",
-          "cyan": "#acd4ce",
+          "blue": "#abd1e3",
+          "cyan": "#a8d5ce",
           "gray": "#c6cdc5",
-          "green": "#bcd2b7",
-          "magenta": "#c4c8e8",
-          "orange": "#e3c3b1",
-          "pink": "#d9c1db",
-          "red": "#e5bfc5",
-          "yellow": "#d3cbab"
+          "green": "#bbd3b5",
+          "magenta": "#c4c8ea",
+          "orange": "#e5c3ae",
+          "pink": "#dbc0dd",
+          "red": "#e8bec4",
+          "yellow": "#d4cba8"
         },
         "deep": {
           "blue": "#112d38",
@@ -2066,15 +2066,15 @@
           "yellow": "#2f2910"
         },
         "normal": {
-          "blue": "#92b8c9",
-          "cyan": "#8fbcb4",
+          "blue": "#8cb9cd",
+          "cyan": "#89bdb5",
           "gray": "#adb3ac",
-          "green": "#a1b99c",
-          "magenta": "#aaaed0",
-          "orange": "#cba996",
-          "pink": "#c1a7c3",
-          "red": "#cda5ab",
-          "yellow": "#bab28f"
+          "green": "#9fba99",
+          "magenta": "#a9aed5",
+          "orange": "#cfa891",
+          "pink": "#c3a5c6",
+          "red": "#d2a3aa",
+          "yellow": "#bbb289"
         },
         "soft": {
           "blue": "#6594a9",
@@ -2162,21 +2162,21 @@
       },
       "terminal": {
         "bright_black": "#444943",
-        "bright_blue": "#aed1e1",
-        "bright_cyan": "#acd4ce",
-        "bright_green": "#bcd2b7",
-        "bright_magenta": "#c4c8e8",
-        "bright_red": "#e5bfc5",
+        "bright_blue": "#abd1e3",
+        "bright_cyan": "#a8d5ce",
+        "bright_green": "#bbd3b5",
+        "bright_magenta": "#c4c8ea",
+        "bright_red": "#e8bec4",
         "bright_white": "#c6cdc5",
-        "bright_yellow": "#d3cbab",
+        "bright_yellow": "#d4cba8",
         "normal_black": "#30342f",
-        "normal_blue": "#92b8c9",
-        "normal_cyan": "#8fbcb4",
-        "normal_green": "#a1b99c",
-        "normal_magenta": "#aaaed0",
-        "normal_red": "#cda5ab",
+        "normal_blue": "#8cb9cd",
+        "normal_cyan": "#89bdb5",
+        "normal_green": "#9fba99",
+        "normal_magenta": "#a9aed5",
+        "normal_red": "#d2a3aa",
         "normal_white": "#adb3ac",
-        "normal_yellow": "#bab28f",
+        "normal_yellow": "#bbb289",
         "primary_background": "#0b0f0a",
         "primary_foreground": "#f6fcf5"
       },
@@ -2187,7 +2187,7 @@
         },
         "background.current_search": {
           "color": "bright orange",
-          "hex": "#e3c3b1"
+          "hex": "#e5c3ae"
         },
         "background.highlight": {
           "color": "deep orange",
@@ -2219,7 +2219,7 @@
         },
         "border.focus": {
           "color": "bright green",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "border.hover": {
           "color": "conceal",
@@ -2227,7 +2227,7 @@
         },
         "border.popup": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "border.separator": {
           "color": "gutter",
@@ -2235,31 +2235,31 @@
         },
         "callout.error": {
           "color": "bright red",
-          "hex": "#e5bfc5"
+          "hex": "#e8bec4"
         },
         "callout.hint": {
           "color": "bright cyan",
-          "hex": "#acd4ce"
+          "hex": "#a8d5ce"
         },
         "callout.info": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         },
         "callout.quote": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "callout.success": {
           "color": "bright green",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "callout.warning": {
           "color": "bright yellow",
-          "hex": "#d3cbab"
+          "hex": "#d4cba8"
         },
         "control.accent": {
           "color": "normal green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "control.accent_hover": {
           "color": "soft green",
@@ -2275,31 +2275,31 @@
         },
         "diff.added": {
           "color": "normal green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "diff.added_background": {
           "color": "bright green",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "diff.changed": {
           "color": "normal blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "diff.changed_background": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         },
         "diff.changed_words": {
           "color": "bright cyan",
-          "hex": "#acd4ce"
+          "hex": "#a8d5ce"
         },
         "diff.removed": {
           "color": "normal red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "diff.removed_background": {
           "color": "bright red",
-          "hex": "#e5bfc5"
+          "hex": "#e8bec4"
         },
         "diff.text": {
           "color": "gutter",
@@ -2307,11 +2307,11 @@
         },
         "editor.current_line_number": {
           "color": "bright green",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "editor.fold": {
           "color": "bright cyan",
-          "hex": "#acd4ce"
+          "hex": "#a8d5ce"
         },
         "editor.line_number": {
           "color": "conceal",
@@ -2319,79 +2319,79 @@
         },
         "editor.matching_bracket": {
           "color": "normal orange",
-          "hex": "#cba996"
+          "hex": "#cfa891"
         },
         "heading.1": {
           "color": "normal red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "heading.2": {
           "color": "normal orange",
-          "hex": "#cba996"
+          "hex": "#cfa891"
         },
         "heading.3": {
           "color": "normal yellow",
-          "hex": "#bab28f"
+          "hex": "#bbb289"
         },
         "heading.4": {
           "color": "normal green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "heading.5": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "heading.6": {
           "color": "normal blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "markup.code": {
           "color": "normal red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "markup.list": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "markup.quote": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "markup.task_done": {
           "color": "normal green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "markup.task_open": {
           "color": "normal blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "status.error": {
           "color": "bright red",
-          "hex": "#e5bfc5"
+          "hex": "#e8bec4"
         },
         "status.hint": {
           "color": "bright cyan",
-          "hex": "#acd4ce"
+          "hex": "#a8d5ce"
         },
         "status.info": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         },
         "status.success": {
           "color": "bright green",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "status.todo": {
           "color": "bright pink",
-          "hex": "#d9c1db"
+          "hex": "#dbc0dd"
         },
         "status.warning": {
           "color": "bright yellow",
-          "hex": "#d3cbab"
+          "hex": "#d4cba8"
         },
         "syntax.character": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         },
         "syntax.comment": {
           "color": "comment",
@@ -2399,23 +2399,23 @@
         },
         "syntax.constant": {
           "color": "normal orange",
-          "hex": "#cba996"
+          "hex": "#cfa891"
         },
         "syntax.function": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "syntax.keyword": {
           "color": "normal green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "syntax.member": {
           "color": "bright cyan",
-          "hex": "#acd4ce"
+          "hex": "#a8d5ce"
         },
         "syntax.operator": {
           "color": "normal blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "syntax.punctuation": {
           "color": "muted_fg",
@@ -2423,23 +2423,23 @@
         },
         "syntax.special": {
           "color": "normal pink",
-          "hex": "#c1a7c3"
+          "hex": "#c3a5c6"
         },
         "syntax.string": {
           "color": "normal red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "syntax.tag": {
           "color": "bright green",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "syntax.type": {
           "color": "normal magenta",
-          "hex": "#aaaed0"
+          "hex": "#a9aed5"
         },
         "syntax.variable": {
           "color": "bright pink",
-          "hex": "#d9c1db"
+          "hex": "#dbc0dd"
         },
         "text.body": {
           "color": "fg",
@@ -2447,7 +2447,7 @@
         },
         "text.directory": {
           "color": "normal blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "text.faint": {
           "color": "conceal",
@@ -2455,15 +2455,15 @@
         },
         "text.link": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         },
         "text.link_hover": {
           "color": "normal blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "text.link_visited": {
           "color": "bright magenta",
-          "hex": "#c4c8e8"
+          "hex": "#c4c8ea"
         },
         "text.nav_minor": {
           "color": "muted_fg",
@@ -2491,30 +2491,30 @@
         },
         "text.tag": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         },
         "text.title": {
           "color": "normal cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "text.url": {
           "color": "bright blue",
-          "hex": "#aed1e1"
+          "hex": "#abd1e3"
         }
       }
     },
     "sxbx": {
       "accents": {
         "bright": {
-          "blue": "#183744",
-          "cyan": "#143a35",
+          "blue": "#143846",
+          "cyan": "#0f3b36",
           "gray": "#30342f",
-          "green": "#273823",
-          "magenta": "#2e3049",
-          "orange": "#452c1d",
-          "pink": "#3e2b40",
-          "red": "#46292e",
-          "yellow": "#393317"
+          "green": "#253921",
+          "magenta": "#2e304b",
+          "orange": "#462c1b",
+          "pink": "#3f2a41",
+          "red": "#48282e",
+          "yellow": "#3a3314"
         },
         "deep": {
           "blue": "#bddded",
@@ -2528,15 +2528,15 @@
           "yellow": "#dfd8bb"
         },
         "normal": {
-          "blue": "#2a4d5c",
-          "cyan": "#26504b",
+          "blue": "#234e5f",
+          "cyan": "#1e524b",
           "gray": "#444943",
-          "green": "#3a4e35",
-          "magenta": "#424561",
-          "orange": "#5d402f",
-          "pink": "#553f56",
-          "red": "#5e3d43",
-          "yellow": "#4f4829"
+          "green": "#374f32",
+          "magenta": "#424466",
+          "orange": "#603f2b",
+          "pink": "#573d59",
+          "red": "#623b42",
+          "yellow": "#514822"
         },
         "soft": {
           "blue": "#427084",
@@ -2624,21 +2624,21 @@
       },
       "terminal": {
         "bright_black": "#30342f",
-        "bright_blue": "#183744",
-        "bright_cyan": "#143a35",
-        "bright_green": "#273823",
-        "bright_magenta": "#2e3049",
-        "bright_red": "#46292e",
+        "bright_blue": "#143846",
+        "bright_cyan": "#0f3b36",
+        "bright_green": "#253921",
+        "bright_magenta": "#2e304b",
+        "bright_red": "#48282e",
         "bright_white": "#adb3ac",
-        "bright_yellow": "#393317",
+        "bright_yellow": "#3a3314",
         "normal_black": "#444943",
-        "normal_blue": "#2a4d5c",
-        "normal_cyan": "#26504b",
-        "normal_green": "#3a4e35",
-        "normal_magenta": "#424561",
-        "normal_red": "#5e3d43",
+        "normal_blue": "#234e5f",
+        "normal_cyan": "#1e524b",
+        "normal_green": "#374f32",
+        "normal_magenta": "#424466",
+        "normal_red": "#623b42",
         "normal_white": "#c6cdc5",
-        "normal_yellow": "#4f4829",
+        "normal_yellow": "#514822",
         "primary_background": "#f6fcf5",
         "primary_foreground": "#0b0f0a"
       },
@@ -2649,7 +2649,7 @@
         },
         "background.current_search": {
           "color": "bright orange",
-          "hex": "#452c1d"
+          "hex": "#462c1b"
         },
         "background.highlight": {
           "color": "deep orange",
@@ -2681,7 +2681,7 @@
         },
         "border.focus": {
           "color": "bright green",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "border.hover": {
           "color": "conceal",
@@ -2689,7 +2689,7 @@
         },
         "border.popup": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "border.separator": {
           "color": "gutter",
@@ -2697,31 +2697,31 @@
         },
         "callout.error": {
           "color": "bright red",
-          "hex": "#46292e"
+          "hex": "#48282e"
         },
         "callout.hint": {
           "color": "bright cyan",
-          "hex": "#143a35"
+          "hex": "#0f3b36"
         },
         "callout.info": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         },
         "callout.quote": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "callout.success": {
           "color": "bright green",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "callout.warning": {
           "color": "bright yellow",
-          "hex": "#393317"
+          "hex": "#3a3314"
         },
         "control.accent": {
           "color": "normal green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "control.accent_hover": {
           "color": "soft green",
@@ -2737,31 +2737,31 @@
         },
         "diff.added": {
           "color": "normal green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "diff.added_background": {
           "color": "bright green",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "diff.changed": {
           "color": "normal blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "diff.changed_background": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         },
         "diff.changed_words": {
           "color": "bright cyan",
-          "hex": "#143a35"
+          "hex": "#0f3b36"
         },
         "diff.removed": {
           "color": "normal red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "diff.removed_background": {
           "color": "bright red",
-          "hex": "#46292e"
+          "hex": "#48282e"
         },
         "diff.text": {
           "color": "gutter",
@@ -2769,11 +2769,11 @@
         },
         "editor.current_line_number": {
           "color": "bright green",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "editor.fold": {
           "color": "bright cyan",
-          "hex": "#143a35"
+          "hex": "#0f3b36"
         },
         "editor.line_number": {
           "color": "conceal",
@@ -2781,79 +2781,79 @@
         },
         "editor.matching_bracket": {
           "color": "normal orange",
-          "hex": "#5d402f"
+          "hex": "#603f2b"
         },
         "heading.1": {
           "color": "normal red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "heading.2": {
           "color": "normal orange",
-          "hex": "#5d402f"
+          "hex": "#603f2b"
         },
         "heading.3": {
           "color": "normal yellow",
-          "hex": "#4f4829"
+          "hex": "#514822"
         },
         "heading.4": {
           "color": "normal green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "heading.5": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "heading.6": {
           "color": "normal blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "markup.code": {
           "color": "normal red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "markup.list": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "markup.quote": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "markup.task_done": {
           "color": "normal green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "markup.task_open": {
           "color": "normal blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "status.error": {
           "color": "bright red",
-          "hex": "#46292e"
+          "hex": "#48282e"
         },
         "status.hint": {
           "color": "bright cyan",
-          "hex": "#143a35"
+          "hex": "#0f3b36"
         },
         "status.info": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         },
         "status.success": {
           "color": "bright green",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "status.todo": {
           "color": "bright pink",
-          "hex": "#3e2b40"
+          "hex": "#3f2a41"
         },
         "status.warning": {
           "color": "bright yellow",
-          "hex": "#393317"
+          "hex": "#3a3314"
         },
         "syntax.character": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         },
         "syntax.comment": {
           "color": "comment",
@@ -2861,23 +2861,23 @@
         },
         "syntax.constant": {
           "color": "normal orange",
-          "hex": "#5d402f"
+          "hex": "#603f2b"
         },
         "syntax.function": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "syntax.keyword": {
           "color": "normal green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "syntax.member": {
           "color": "bright cyan",
-          "hex": "#143a35"
+          "hex": "#0f3b36"
         },
         "syntax.operator": {
           "color": "normal blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "syntax.punctuation": {
           "color": "muted_fg",
@@ -2885,23 +2885,23 @@
         },
         "syntax.special": {
           "color": "normal pink",
-          "hex": "#553f56"
+          "hex": "#573d59"
         },
         "syntax.string": {
           "color": "normal red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "syntax.tag": {
           "color": "bright green",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "syntax.type": {
           "color": "normal magenta",
-          "hex": "#424561"
+          "hex": "#424466"
         },
         "syntax.variable": {
           "color": "bright pink",
-          "hex": "#3e2b40"
+          "hex": "#3f2a41"
         },
         "text.body": {
           "color": "fg",
@@ -2909,7 +2909,7 @@
         },
         "text.directory": {
           "color": "normal blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "text.faint": {
           "color": "conceal",
@@ -2917,15 +2917,15 @@
         },
         "text.link": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         },
         "text.link_hover": {
           "color": "normal blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "text.link_visited": {
           "color": "bright magenta",
-          "hex": "#2e3049"
+          "hex": "#2e304b"
         },
         "text.nav_minor": {
           "color": "muted_fg",
@@ -2953,30 +2953,30 @@
         },
         "text.tag": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         },
         "text.title": {
           "color": "normal cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "text.url": {
           "color": "bright blue",
-          "hex": "#183744"
+          "hex": "#143846"
         }
       }
     },
     "xybr": {
       "accents": {
         "bright": {
-          "blue": "#92b8c9",
-          "cyan": "#8fbcb4",
+          "blue": "#8cb9cd",
+          "cyan": "#89bdb5",
           "gray": "#adb3ac",
-          "green": "#a1b99c",
-          "magenta": "#aaaed0",
-          "orange": "#cba996",
-          "pink": "#c1a7c3",
-          "red": "#cda5ab",
-          "yellow": "#bab28f"
+          "green": "#9fba99",
+          "magenta": "#a9aed5",
+          "orange": "#cfa891",
+          "pink": "#c3a5c6",
+          "red": "#d2a3aa",
+          "yellow": "#bbb289"
         },
         "deep": {
           "blue": "#427084",
@@ -3025,7 +3025,7 @@
       "roles": {
         "bg": {
           "family": "green",
-          "hex": "#273823",
+          "hex": "#253921",
           "name": "shell rot",
           "shade": "0800"
         },
@@ -3055,13 +3055,13 @@
         },
         "dim_fg": {
           "family": "green",
-          "hex": "#a1b99c",
+          "hex": "#9fba99",
           "name": "silent terra",
           "shade": "0400"
         },
         "fg": {
           "family": "green",
-          "hex": "#bcd2b7",
+          "hex": "#bbd3b5",
           "name": "venom rhizome",
           "shade": "0300"
         },
@@ -3079,20 +3079,20 @@
         },
         "subtle_bg": {
           "family": "green",
-          "hex": "#3a4e35",
+          "hex": "#374f32",
           "name": "lichen virus",
           "shade": "0700"
         }
       },
       "terminal": {
         "bright_black": "#656b64",
-        "bright_blue": "#92b8c9",
-        "bright_cyan": "#8fbcb4",
-        "bright_green": "#a1b99c",
-        "bright_magenta": "#aaaed0",
-        "bright_red": "#cda5ab",
+        "bright_blue": "#8cb9cd",
+        "bright_cyan": "#89bdb5",
+        "bright_green": "#9fba99",
+        "bright_magenta": "#a9aed5",
+        "bright_red": "#d2a3aa",
         "bright_white": "#adb3ac",
-        "bright_yellow": "#bab28f",
+        "bright_yellow": "#bbb289",
         "normal_black": "#444943",
         "normal_blue": "#6594a9",
         "normal_cyan": "#619890",
@@ -3101,17 +3101,17 @@
         "normal_red": "#ad7d85",
         "normal_white": "#888e87",
         "normal_yellow": "#978c62",
-        "primary_background": "#273823",
-        "primary_foreground": "#bcd2b7"
+        "primary_background": "#253921",
+        "primary_foreground": "#bbd3b5"
       },
       "usage": {
         "background.current_line": {
           "color": "subtle_bg",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "background.current_search": {
           "color": "bright orange",
-          "hex": "#cba996"
+          "hex": "#cfa891"
         },
         "background.highlight": {
           "color": "deep orange",
@@ -3119,7 +3119,7 @@
         },
         "background.pane": {
           "color": "bg",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "background.raised": {
           "color": "gutter",
@@ -3131,7 +3131,7 @@
         },
         "background.secondary": {
           "color": "subtle_bg",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "background.selected_item": {
           "color": "gutter",
@@ -3143,7 +3143,7 @@
         },
         "border.focus": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "border.hover": {
           "color": "conceal",
@@ -3159,15 +3159,15 @@
         },
         "callout.error": {
           "color": "bright red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "callout.hint": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "callout.info": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "callout.quote": {
           "color": "normal cyan",
@@ -3175,11 +3175,11 @@
         },
         "callout.success": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "callout.warning": {
           "color": "bright yellow",
-          "hex": "#bab28f"
+          "hex": "#bbb289"
         },
         "control.accent": {
           "color": "normal green",
@@ -3191,11 +3191,11 @@
         },
         "control.cursor": {
           "color": "fg",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "control.cursor_text": {
           "color": "bg",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "diff.added": {
           "color": "normal green",
@@ -3203,7 +3203,7 @@
         },
         "diff.added_background": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "diff.changed": {
           "color": "normal blue",
@@ -3211,11 +3211,11 @@
         },
         "diff.changed_background": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "diff.changed_words": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "diff.removed": {
           "color": "normal red",
@@ -3223,7 +3223,7 @@
         },
         "diff.removed_background": {
           "color": "bright red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "diff.text": {
           "color": "gutter",
@@ -3231,11 +3231,11 @@
         },
         "editor.current_line_number": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "editor.fold": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "editor.line_number": {
           "color": "conceal",
@@ -3291,31 +3291,31 @@
         },
         "status.error": {
           "color": "bright red",
-          "hex": "#cda5ab"
+          "hex": "#d2a3aa"
         },
         "status.hint": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "status.info": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "status.success": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "status.todo": {
           "color": "bright pink",
-          "hex": "#c1a7c3"
+          "hex": "#c3a5c6"
         },
         "status.warning": {
           "color": "bright yellow",
-          "hex": "#bab28f"
+          "hex": "#bbb289"
         },
         "syntax.character": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "syntax.comment": {
           "color": "comment",
@@ -3335,7 +3335,7 @@
         },
         "syntax.member": {
           "color": "bright cyan",
-          "hex": "#8fbcb4"
+          "hex": "#89bdb5"
         },
         "syntax.operator": {
           "color": "normal blue",
@@ -3355,7 +3355,7 @@
         },
         "syntax.tag": {
           "color": "bright green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "syntax.type": {
           "color": "normal magenta",
@@ -3363,11 +3363,11 @@
         },
         "syntax.variable": {
           "color": "bright pink",
-          "hex": "#c1a7c3"
+          "hex": "#c3a5c6"
         },
         "text.body": {
           "color": "fg",
-          "hex": "#bcd2b7"
+          "hex": "#bbd3b5"
         },
         "text.directory": {
           "color": "normal blue",
@@ -3379,7 +3379,7 @@
         },
         "text.link": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "text.link_hover": {
           "color": "normal blue",
@@ -3387,7 +3387,7 @@
         },
         "text.link_visited": {
           "color": "bright magenta",
-          "hex": "#aaaed0"
+          "hex": "#a9aed5"
         },
         "text.nav_minor": {
           "color": "muted_fg",
@@ -3395,7 +3395,7 @@
         },
         "text.on_accent": {
           "color": "bg",
-          "hex": "#273823"
+          "hex": "#253921"
         },
         "text.on_bright": {
           "color": "gutter",
@@ -3407,7 +3407,7 @@
         },
         "text.secondary": {
           "color": "dim_fg",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "text.subtle": {
           "color": "comment",
@@ -3415,7 +3415,7 @@
         },
         "text.tag": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         },
         "text.title": {
           "color": "normal cyan",
@@ -3423,33 +3423,33 @@
         },
         "text.url": {
           "color": "bright blue",
-          "hex": "#92b8c9"
+          "hex": "#8cb9cd"
         }
       }
     },
     "zrdn": {
       "accents": {
         "bright": {
-          "blue": "#2a4d5c",
-          "cyan": "#26504b",
+          "blue": "#234e5f",
+          "cyan": "#1e524b",
           "gray": "#444943",
-          "green": "#3a4e35",
-          "magenta": "#424561",
-          "orange": "#5d402f",
-          "pink": "#553f56",
-          "red": "#5e3d43",
-          "yellow": "#4f4829"
+          "green": "#374f32",
+          "magenta": "#424466",
+          "orange": "#603f2b",
+          "pink": "#573d59",
+          "red": "#623b42",
+          "yellow": "#514822"
         },
         "deep": {
-          "blue": "#92b8c9",
-          "cyan": "#8fbcb4",
+          "blue": "#8cb9cd",
+          "cyan": "#89bdb5",
           "gray": "#adb3ac",
-          "green": "#a1b99c",
-          "magenta": "#aaaed0",
-          "orange": "#cba996",
-          "pink": "#c1a7c3",
-          "red": "#cda5ab",
-          "yellow": "#bab28f"
+          "green": "#9fba99",
+          "magenta": "#a9aed5",
+          "orange": "#cfa891",
+          "pink": "#c3a5c6",
+          "red": "#d2a3aa",
+          "yellow": "#bbb289"
         },
         "normal": {
           "blue": "#427084",
@@ -3548,13 +3548,13 @@
       },
       "terminal": {
         "bright_black": "#444943",
-        "bright_blue": "#2a4d5c",
-        "bright_cyan": "#26504b",
-        "bright_green": "#3a4e35",
-        "bright_magenta": "#424561",
-        "bright_red": "#5e3d43",
+        "bright_blue": "#234e5f",
+        "bright_cyan": "#1e524b",
+        "bright_green": "#374f32",
+        "bright_magenta": "#424466",
+        "bright_red": "#623b42",
         "bright_white": "#888e87",
-        "bright_yellow": "#4f4829",
+        "bright_yellow": "#514822",
         "normal_black": "#656b64",
         "normal_blue": "#427084",
         "normal_cyan": "#3d746d",
@@ -3573,11 +3573,11 @@
         },
         "background.current_search": {
           "color": "bright orange",
-          "hex": "#5d402f"
+          "hex": "#603f2b"
         },
         "background.highlight": {
           "color": "deep orange",
-          "hex": "#cba996"
+          "hex": "#cfa891"
         },
         "background.pane": {
           "color": "bg",
@@ -3589,7 +3589,7 @@
         },
         "background.search": {
           "color": "deep yellow",
-          "hex": "#bab28f"
+          "hex": "#bbb289"
         },
         "background.secondary": {
           "color": "subtle_bg",
@@ -3601,11 +3601,11 @@
         },
         "background.selection": {
           "color": "deep green",
-          "hex": "#a1b99c"
+          "hex": "#9fba99"
         },
         "border.focus": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "border.hover": {
           "color": "conceal",
@@ -3621,15 +3621,15 @@
         },
         "callout.error": {
           "color": "bright red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "callout.hint": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "callout.info": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "callout.quote": {
           "color": "normal cyan",
@@ -3637,11 +3637,11 @@
         },
         "callout.success": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "callout.warning": {
           "color": "bright yellow",
-          "hex": "#4f4829"
+          "hex": "#514822"
         },
         "control.accent": {
           "color": "normal green",
@@ -3665,7 +3665,7 @@
         },
         "diff.added_background": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "diff.changed": {
           "color": "normal blue",
@@ -3673,11 +3673,11 @@
         },
         "diff.changed_background": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "diff.changed_words": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "diff.removed": {
           "color": "normal red",
@@ -3685,7 +3685,7 @@
         },
         "diff.removed_background": {
           "color": "bright red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "diff.text": {
           "color": "gutter",
@@ -3693,11 +3693,11 @@
         },
         "editor.current_line_number": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "editor.fold": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "editor.line_number": {
           "color": "conceal",
@@ -3753,31 +3753,31 @@
         },
         "status.error": {
           "color": "bright red",
-          "hex": "#5e3d43"
+          "hex": "#623b42"
         },
         "status.hint": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "status.info": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "status.success": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "status.todo": {
           "color": "bright pink",
-          "hex": "#553f56"
+          "hex": "#573d59"
         },
         "status.warning": {
           "color": "bright yellow",
-          "hex": "#4f4829"
+          "hex": "#514822"
         },
         "syntax.character": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "syntax.comment": {
           "color": "comment",
@@ -3797,7 +3797,7 @@
         },
         "syntax.member": {
           "color": "bright cyan",
-          "hex": "#26504b"
+          "hex": "#1e524b"
         },
         "syntax.operator": {
           "color": "normal blue",
@@ -3817,7 +3817,7 @@
         },
         "syntax.tag": {
           "color": "bright green",
-          "hex": "#3a4e35"
+          "hex": "#374f32"
         },
         "syntax.type": {
           "color": "normal magenta",
@@ -3825,7 +3825,7 @@
         },
         "syntax.variable": {
           "color": "bright pink",
-          "hex": "#553f56"
+          "hex": "#573d59"
         },
         "text.body": {
           "color": "fg",
@@ -3841,7 +3841,7 @@
         },
         "text.link": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "text.link_hover": {
           "color": "normal blue",
@@ -3849,7 +3849,7 @@
         },
         "text.link_visited": {
           "color": "bright magenta",
-          "hex": "#424561"
+          "hex": "#424466"
         },
         "text.nav_minor": {
           "color": "muted_fg",
@@ -3877,7 +3877,7 @@
         },
         "text.tag": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         },
         "text.title": {
           "color": "normal cyan",
@@ -3885,7 +3885,7 @@
         },
         "text.url": {
           "color": "bright blue",
-          "hex": "#2a4d5c"
+          "hex": "#234e5f"
         }
       }
     }

@@ -12,7 +12,7 @@ prefer_small_ascii =       false
 separator          =       "» "
 # Each color comes from its row in the usage guide, docs/usage.md: a key is a
 # field, the separator is punctuation, and the logo is a title.
-key_color          =       "#8fbcb4"
+key_color          =       "#89bdb5"
 separator_color    =       "#adb3ac"
 
 [palette]

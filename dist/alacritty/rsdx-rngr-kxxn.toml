@@ -10,24 +10,24 @@
 
 # The element colors come from the usage guide, docs/usage.md.
 [colors.primary]
-background = "#bcd2b7"
-foreground = "#273823"
+background = "#bbd3b5"
+foreground = "#253921"
 
 [colors.cursor]
-text = "#bcd2b7"
-cursor = "#273823"
+text = "#bbd3b5"
+cursor = "#253921"
 
 [colors.selection]
-text = "#273823"
+text = "#253921"
 background = "#799673"
 
 [colors.search.matches]
-foreground = "#273823"
+foreground = "#253921"
 background = "#978c62"
 
 [colors.search.focused_match]
 foreground = "#799673"
-background = "#5d402f"
+background = "#603f2b"
 
 [colors.normal]
 black   = "#656b64"
@@ -41,10 +41,10 @@ white   = "#adb3ac"
 
 [colors.bright]
 black   = "#444943"
-red     = "#5e3d43"
-green   = "#3a4e35"
-yellow  = "#4f4829"
-blue    = "#2a4d5c"
-magenta = "#424561"
-cyan    = "#26504b"
+red     = "#623b42"
+green   = "#374f32"
+yellow  = "#514822"
+blue    = "#234e5f"
+magenta = "#424466"
+cyan    = "#1e524b"
 white   = "#888e87"

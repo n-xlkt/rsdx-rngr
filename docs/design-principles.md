@@ -12,7 +12,7 @@ in OKLCH.
 | --- | --- | --- |
 | Hue chain | each hue sits a fixed interval below the last | green starts at 140; the interval is 44 degrees, and 52 between magenta and blue |
 | Lightness ramp | a running total | starts at 96; deltas `-4 -4 -4 -8 -12 -12 -12 -8 -4 -4 -4` |
-| Chroma ramp | symmetrical | rises to 0.060 at the middle, falls to 0.012 at both ends |
+| Chroma ramp | symmetrical | rises to 0.060 at the middle, falls to 0.016 at both ends |
 
 - Small lightness steps at the ends separate the light and the dark tones.
 - Large lightness steps in the middle keep the mid tones apart.

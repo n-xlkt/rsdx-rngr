@@ -43,7 +43,7 @@ LIGHTNESS_RAMP_HUES = [
 ]
 
 # The chroma ramp is a palindrome: it rises to the mid tones and falls back.
-_CHROMA_HALF_RAMP = [12, 36, 40, 44, 48, 60]
+_CHROMA_HALF_RAMP = [16, 32, 40, 48, 56, 60]
 CHROMA_RAMP_HUES = [
     value / 1000.0 for value in _CHROMA_HALF_RAMP + _CHROMA_HALF_RAMP[::-1]
 ]
