@@ -1,4 +1,4 @@
-{%- from "minimal/_scheme.css.j2" import tokens, mapping, headings, callout_types -%}
+{%- from "minimal/_scheme.css.j2" import tokens, mapping, callout_types -%}
 /*
 rsdx-rngr color system for Obsidian Publish, on top of Minimal Publish.
 generated block. do not edit by hand.
@@ -18,29 +18,39 @@ these variables. Other rules can read the --rsdx-* tokens.
 }
 
 /*
-Titles and headings take a hue. A rule later in publish.css can change these
-variables for the whole site.
+A site is a rendered view, so a heading and a title are emphasis text: rule 8 of
+docs/usage.md gives them the `fg` role, and size and weight carry the level. A
+hue belongs to a source view, such as Neovim or the Obsidian editor. A rule
+later in publish.css can change these variables for the whole site.
 */
 .theme-dark,
 .theme-light {
-    {{- headings() }}
+    --h1-color: {{ "text.body" | token }};
+    --h2-color: {{ "text.body" | token }};
+    --h3-color: {{ "text.body" | token }};
+    --h4-color: {{ "text.body" | token }};
+    --h5-color: {{ "text.body" | token }};
+    --h6-color: {{ "text.body" | token }};
+    --inline-title-color: {{ "text.body" | token }};
 }
 
 /*
 Publish declares the variables for its own elements on .published-container.
 A variable on that element wins over the same variable on .theme-dark, so this
-block sets them there. Rule 8 of docs/usage.md gives the text roles, and the
-page title, the site name, and the folders take a hue.
+block sets them there. Rule 8 of docs/usage.md gives the text roles. The page
+title, the site name, and the title of each panel take `fg`. The folders in
+the navigation are navigation text, so they take `dim_fg`. A link under the
+pointer or a visited link is semantic text, so it keeps its hue.
 */
 .published-container {
-    --component-title-color: {{ "text.pane_title" | token }};
-    --page-title-color: {{ "text.title" | token }};
-    --site-name-color: {{ "text.title" | token }};
+    --component-title-color: {{ "text.body" | token }};
+    --page-title-color: {{ "text.body" | token }};
+    --site-name-color: {{ "text.body" | token }};
     --site-name-color-hover: {{ "text.link_hover" | token }};
     --nav-item-color: {{ "text.secondary" | token }};
     --nav-item-color-hover: {{ "text.link_hover" | token }};
     --nav-item-color-active: {{ "text.link_visited" | token }};
-    --nav-parent-item-color: {{ "text.directory" | token }};
+    --nav-parent-item-color: {{ "text.secondary" | token }};
     --outline-heading-color: {{ "text.nav_minor" | token }};
     --outline-heading-color-hover: {{ "text.link_hover" | token }};
     --outline-heading-color-active: {{ "text.link_visited" | token }};

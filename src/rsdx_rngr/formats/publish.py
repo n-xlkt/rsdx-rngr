@@ -14,13 +14,19 @@ NAME = "publish"
 # fails when a row is neither read by the template nor listed here.
 # Publish has no variable for these elements: the current line, search
 # matches, info, hint, and to-do text, text under the cursor, three syntax
-# kinds, the editor gutter, and diffs.
+# kinds, the editor gutter, and diffs. A site is a rendered view, so rule 8 of
+# docs/usage.md gives its headings, titles, and folders a neutral role. The
+# source-view rows for headings and titles, the directory row, and the title of
+# an editor's active pane stay unread.
 UNMAPPED = frozenset(
     {
         "background.current_line",
         "background.search",
         "background.current_search",
         "text.on_bright",
+        "text.title",
+        "text.directory",
+        "text.pane_title",
         "status.info",
         "status.hint",
         "status.todo",
@@ -28,6 +34,7 @@ UNMAPPED = frozenset(
         "syntax.character",
         "syntax.variable",
         "syntax.type",
+        "Headings",
         "Editor",
         "Diff",
     }

@@ -239,35 +239,39 @@ these variables. Other rules can read the --rsdx-* tokens.
 }
 
 /*
-Titles and headings take a hue. A rule later in publish.css can change these
-variables for the whole site.
+A site is a rendered view, so a heading and a title are emphasis text: rule 8 of
+docs/usage.md gives them the `fg` role, and size and weight carry the level. A
+hue belongs to a source view, such as Neovim or the Obsidian editor. A rule
+later in publish.css can change these variables for the whole site.
 */
 .theme-dark,
 .theme-light {
-    --h1-color: var(--rsdx-normal-red);
-    --h2-color: var(--rsdx-normal-orange);
-    --h3-color: var(--rsdx-normal-yellow);
-    --h4-color: var(--rsdx-normal-green);
-    --h5-color: var(--rsdx-normal-cyan);
-    --h6-color: var(--rsdx-normal-blue);
-    --inline-title-color: var(--rsdx-normal-cyan);
+    --h1-color: var(--rsdx-fg);
+    --h2-color: var(--rsdx-fg);
+    --h3-color: var(--rsdx-fg);
+    --h4-color: var(--rsdx-fg);
+    --h5-color: var(--rsdx-fg);
+    --h6-color: var(--rsdx-fg);
+    --inline-title-color: var(--rsdx-fg);
 }
 
 /*
 Publish declares the variables for its own elements on .published-container.
 A variable on that element wins over the same variable on .theme-dark, so this
-block sets them there. Rule 8 of docs/usage.md gives the text roles, and the
-page title, the site name, and the folders take a hue.
+block sets them there. Rule 8 of docs/usage.md gives the text roles. The page
+title, the site name, and the title of each panel take `fg`. The folders in
+the navigation are navigation text, so they take `dim_fg`. A link under the
+pointer or a visited link is semantic text, so it keeps its hue.
 */
 .published-container {
-    --component-title-color: var(--rsdx-bright-fg);
-    --page-title-color: var(--rsdx-normal-cyan);
-    --site-name-color: var(--rsdx-normal-cyan);
+    --component-title-color: var(--rsdx-fg);
+    --page-title-color: var(--rsdx-fg);
+    --site-name-color: var(--rsdx-fg);
     --site-name-color-hover: var(--rsdx-normal-blue);
     --nav-item-color: var(--rsdx-dim-fg);
     --nav-item-color-hover: var(--rsdx-normal-blue);
     --nav-item-color-active: var(--rsdx-bright-magenta);
-    --nav-parent-item-color: var(--rsdx-normal-blue);
+    --nav-parent-item-color: var(--rsdx-dim-fg);
     --outline-heading-color: var(--rsdx-muted-fg);
     --outline-heading-color-hover: var(--rsdx-normal-blue);
     --outline-heading-color-active: var(--rsdx-bright-magenta);
