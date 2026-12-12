@@ -65,7 +65,7 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
                 "Secondary navigation, such as the outline of a page",
                 "muted_fg",
             ),
-            Use("text.title", "Titles", "normal cyan"),
+            Use("text.title", "Title (source view)", "normal cyan"),
             Use("text.subtle", "Subtle text", "comment"),
             Use("text.faint", "Faint text: line numbers, hidden characters", "conceal"),
             Use("text.on_accent", "Text on an accent background", "bg"),
@@ -129,12 +129,12 @@ USAGE: dict[str, dict[str, tuple[Use, ...]]] = {
     },
     "Writing": {
         "Headings": (
-            Use("heading.1", "Heading 1", "normal red"),
-            Use("heading.2", "Heading 2", "normal orange"),
-            Use("heading.3", "Heading 3", "normal yellow"),
-            Use("heading.4", "Heading 4", "normal green"),
-            Use("heading.5", "Heading 5", "normal cyan"),
-            Use("heading.6", "Heading 6", "normal blue"),
+            Use("heading.1", "Heading 1 (source view)", "normal red"),
+            Use("heading.2", "Heading 2 (source view)", "normal orange"),
+            Use("heading.3", "Heading 3 (source view)", "normal yellow"),
+            Use("heading.4", "Heading 4 (source view)", "normal green"),
+            Use("heading.5", "Heading 5 (source view)", "normal cyan"),
+            Use("heading.6", "Heading 6 (source view)", "normal blue"),
         ),
         "Markup": (
             Use("markup.code", "Inline code and code blocks", "normal red"),

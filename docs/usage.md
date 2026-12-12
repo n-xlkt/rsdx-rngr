@@ -37,7 +37,8 @@ extends its palette in the same way.
    - magenta: a visited link, and the link to the current page
    - green: active and done, such as the current line number, a checked task,
      and controls
-   - cyan: structure, such as titles, list markers, and borders
+   - cyan: structure, such as the titles of a source view, list markers, and
+     borders
    - yellow and orange: attention, such as search matches, warnings, and
      highlights
    - red: errors and removals
@@ -53,21 +54,51 @@ extends its palette in the same way.
 5. Give a neutral element a role, not an accent. A secondary pane uses
    `subtle_bg`, and faint text uses `conceal`.
 6. Give a ranked set the hue order: red, orange, yellow, green, cyan, blue,
-   magenta, pink. Heading levels follow it.
+   magenta, pink. Heading levels in a source view follow it.
 7. Give a hover state one step less contrast than its element: `bright` goes
    to `normal`, and `normal` goes to `soft`.
-8. Give text the role for its prominence, from the most prominent to the
-   least:
-   - `bright_fg` for the title of a pane
-   - `fg` for body text
-   - `dim_fg` for text in a secondary pane, such as the main navigation
-   - `muted_fg` for secondary navigation, such as the outline of a page
-   - `comment` for subtle text
+8. Every text is one of two kinds. Decide the kind first.
+   - Emphasis text sets only how prominent it is. It is body text, a heading,
+     a title, a label, navigation, a caption, or a value. It takes a neutral
+     role from the ladder below, never a hue. Size and weight carry the
+     hierarchy. The role adds at most one step.
+     - Primary is `fg`: body text, headings and titles in a rendered view, the
+       name of the current item, and the label or value of a selected control
+       or of the control under the pointer.
+     - Secondary is `dim_fg`: labels and values of controls at rest, the main
+       navigation, and status text.
+     - Tertiary is `muted_fg`: details about another text, such as a caption,
+       a note, helper text, a code beside a name, a unit, a footer, and
+       secondary navigation such as the outline of a page.
+     - Disabled is `conceal`: an inactive control. WCAG
+       [1.4.3](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+       exempts inactive controls. A source view also gives `conceal` to text
+       that a reader can skip, such as line numbers and hidden characters.
+     - `bright_fg` keeps one job: the title of the active pane in an editor.
+     - `comment` is for a source view only, such as the comments in source
+       code. In a rendered view, do not give it to text: it falls below 4.5:1
+       in rpls, zrdn, crsl, and kxxn.
+   - Semantic text carries information in its color. It takes the row of its
+     meaning, by rules 1 to 3. These texts are semantic:
+     - links (blue), and the visited link or the link to the current page
+       (magenta)
+     - a status: error, warning, success, or info
+     - diffs, search matches, and selections
+     - the tokens of syntax and markup
+
+     Semantic text also needs a second cue that is not color. WCAG
+     [1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
+     requires it. Use an underline on a link. Use an icon or a word with a
+     status. Use a `+` or `-` on a diff. Use the `#` marks of a Markdown
+     heading.
+   - A heading level or a title takes a hue in a source view only, such as
+     Neovim or the Obsidian editor. There it is a markup token, and the `#`
+     marks are the second cue. In a rendered view, such as a website or an app,
+     a heading or a title is emphasis text. It takes `fg`, with size and
+     weight.
 
    Neovim gives an inactive window `dim_fg` and the active window `fg`. Use
-   `muted_fg` and `comment` on the `bg` background only. Structure is not on
-   this scale: titles, headings, directories, and list markers take a hue, by
-   rules 2, 3, and 6.
+   `muted_fg` and `comment` on the `bg` background only.
 9. Give each member of an unranked set, such as the types of a callout, the
    color of the row with the same meaning. If an upstream puts the members of
    the set into sorts, use its sorts. The Neovim port draws callouts with
@@ -113,7 +144,7 @@ extends its palette in the same way.
 | Body copy | `fg` | <img src="../dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="../dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="../dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="../dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="../dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bbd3b5"> | <img src="../dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #253921"> |
 | Text in a secondary pane | `dim_fg` | <img src="../dist/chips/gray-0100.svg" width="20" height="20" alt="zeolite #e0e7df"> | <img src="../dist/chips/gray-1000.svg" width="20" height="20" alt="obsidian #1c211b"> | <img src="../dist/chips/gray-0300.svg" width="20" height="20" alt="moonstone #c6cdc5"> | <img src="../dist/chips/gray-0800.svg" width="20" height="20" alt="shale #30342f"> | <img src="../dist/chips/green-0400.svg" width="20" height="20" alt="silent terra #9fba99"> | <img src="../dist/chips/green-0700.svg" width="20" height="20" alt="lichen virus #374f32"> |
 | Secondary navigation, such as the outline of a page | `muted_fg` | <img src="../dist/chips/gray-0400.svg" width="20" height="20" alt="fossil #adb3ac"> | <img src="../dist/chips/gray-0700.svg" width="20" height="20" alt="hornblende #444943"> | <img src="../dist/chips/gray-0400.svg" width="20" height="20" alt="fossil #adb3ac"> | <img src="../dist/chips/gray-0700.svg" width="20" height="20" alt="hornblende #444943"> | <img src="../dist/chips/gray-0400.svg" width="20" height="20" alt="fossil #adb3ac"> | <img src="../dist/chips/gray-0700.svg" width="20" height="20" alt="hornblende #444943"> |
-| Titles | `normal cyan` | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> |
+| Title (source view) | `normal cyan` | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> |
 | Subtle text | `comment` | <img src="../dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"> | <img src="../dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"> | <img src="../dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"> | <img src="../dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"> | <img src="../dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"> | <img src="../dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"> |
 | Faint text: line numbers, hidden characters | `conceal` | <img src="../dist/chips/gray-0800.svg" width="20" height="20" alt="shale #30342f"> | <img src="../dist/chips/gray-0300.svg" width="20" height="20" alt="moonstone #c6cdc5"> | <img src="../dist/chips/gray-0600.svg" width="20" height="20" alt="granite #656b64"> | <img src="../dist/chips/gray-0500.svg" width="20" height="20" alt="pewter #888e87"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
 | Text on an accent background | `bg` | <img src="../dist/chips/gray-1100.svg" width="20" height="20" alt="bone smoke #0b0f0a"> | <img src="../dist/chips/gray-0000.svg" width="20" height="20" alt="bonemeal #f6fcf5"> | <img src="../dist/chips/gray-0900.svg" width="20" height="20" alt="graphite #262a25"> | <img src="../dist/chips/gray-0200.svg" width="20" height="20" alt="ash #d3d9d2"> | <img src="../dist/chips/green-0800.svg" width="20" height="20" alt="shell rot #253921"> | <img src="../dist/chips/green-0300.svg" width="20" height="20" alt="venom rhizome #bbd3b5"> |
@@ -180,12 +211,12 @@ extends its palette in the same way.
 
 | Element | Uses | dggr | sxbx | rpls | zrdn | crsl | kxxn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Heading 1 | `normal red` | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> |
-| Heading 2 | `normal orange` | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> |
-| Heading 3 | `normal yellow` | <img src="../dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | <img src="../dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> | <img src="../dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | <img src="../dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> | <img src="../dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | <img src="../dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> |
-| Heading 4 | `normal green` | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
-| Heading 5 | `normal cyan` | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> |
-| Heading 6 | `normal blue` | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> |
+| Heading 1 (source view) | `normal red` | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> | <img src="../dist/chips/red-0500.svg" width="20" height="20" alt="rose haze #ad7d85"> | <img src="../dist/chips/red-0600.svg" width="20" height="20" alt="rose dusk #875a62"> |
+| Heading 2 (source view) | `normal orange` | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> | <img src="../dist/chips/orange-0500.svg" width="20" height="20" alt="bazaar miasma #aa826b"> | <img src="../dist/chips/orange-0600.svg" width="20" height="20" alt="sunset embers #855f49"> |
+| Heading 3 (source view) | `normal yellow` | <img src="../dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | <img src="../dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> | <img src="../dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | <img src="../dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> | <img src="../dist/chips/yellow-0500.svg" width="20" height="20" alt="crash caracal #978c62"> | <img src="../dist/chips/yellow-0600.svg" width="20" height="20" alt="acid axolotl #736940"> |
+| Heading 4 (source view) | `normal green` | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> | <img src="../dist/chips/green-0500.svg" width="20" height="20" alt="ranger #799673"> | <img src="../dist/chips/green-0600.svg" width="20" height="20" alt="reseda #577251"> |
+| Heading 5 (source view) | `normal cyan` | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> | <img src="../dist/chips/cyan-0500.svg" width="20" height="20" alt="field fatigue #619890"> | <img src="../dist/chips/cyan-0600.svg" width="20" height="20" alt="feldgrau #3d746d"> |
+| Heading 6 (source view) | `normal blue` | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> | <img src="../dist/chips/blue-0500.svg" width="20" height="20" alt="cadet #6594a9"> | <img src="../dist/chips/blue-0600.svg" width="20" height="20" alt="space #427084"> |
 
 ### Markup
 
